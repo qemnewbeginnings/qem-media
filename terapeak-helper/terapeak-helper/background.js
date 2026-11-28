@@ -3,10 +3,20 @@
 const QBASE = 'https://raw.githubusercontent.com/qemnewbeginnings/qem-media/refs/heads/claude/project-thread-blxg8i/terapeak-queue/';
 // Christina's items first, then Brand research's brands (separate files so they never overwrite each other).
 const QUEUE_URLS = [QBASE + 'queue.json', QBASE + 'brands.json'];
-const CHECK_MIN = 15;
-const GAP_MIN = 40, GAP_MAX = 100;   // seconds between look-ups, so eBay sees a normal pace
+const CHECK_MIN = 1;                 // checks the clock every minute; the pacing plan below decides when to search
+const GAP_MIN = 40, GAP_MAX = 100;   // seconds between look-ups when YOU click "Check list now"
 const DEFAULT_CAP = 80;              // look-ups a day (Christina + 25 brands)
-const OPEN_FROM = 7*60, OPEN_TO = 22*60; // 7am to 10pm
+// HUMAN PACING for Auto (D 11-28): searches only 10am-3pm (start time random 10:00-10:25), one at a time,
+// 4-8 min apart (random), a break after every 7-10 look-ups (first break 25-35 min, later ones 30-40 min),
+// and leftovers in the evening starting at a random time 6:45-7:15pm (for about 90 minutes).
+const rnd = (a, b) => a + Math.random() * (b - a);
+const DAY_END = 15 * 60;
+function newPlan() {
+  const ds = Math.round(rnd(600, 625)), es = Math.round(rnd(1125, 1155));
+  return { date: today(), dayStart: ds, eveStart: es, eveEnd: es + 90, groupSize: Math.round(rnd(7, 10)), inGroup: 0, pauses: 0, nextAt: 0 };
+}
+const hhmm = m => { const h = Math.floor(m / 60), mm = String(m % 60).padStart(2, '0'); return ((h + 11) % 12 + 1) + ':' + mm + (h < 12 ? 'am' : 'pm'); };
+const clock = t => new Date(t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 // Google Form "QEM Terapeak Results" (one paragraph question) -> sheet "QEM Terapeak Results (Responses)" 1ainVsVy3g_ASEJ3Nkg6VWSSMa2WPFIZM-lMMzUoocjY.
 const FORM_POST = 'https://docs.google.com/forms/d/e/1FAIpQLSe1Xrqewr9kJiN37-hsoSxxIWZtXSiWVkSJUqs6qDd87EYNZg/formResponse';
 const FORM_ENTRY = 'entry.1035360603';
@@ -21,7 +31,19 @@ function researchUrl(it, tab) {
   return 'https://www.ebay.com/sh/research?' + p.toString();
 }
 const mins = d => d.getHours()*60 + d.getMinutes();
-const quietReason = (d = new Date()) => (mins(d) < OPEN_FROM || mins(d) >= OPEN_TO) ? 'outside Terapeak hours (7am to 10pm)' : '';
+function quietReason(plan, d = new Date()) {
+  const m = mins(d);
+  if (m >= plan.dayStart && m < DAY_END) return '';
+  if (m >= plan.eveStart && m < plan.eveEnd) return '';
+  if (m < plan.dayStart) return 'starts today about ' + hhmm(plan.dayStart);
+  if (m < plan.eveStart) return 'evening round about ' + hhmm(plan.eveStart);
+  return 'done for today, starts again tomorrow after 10am';
+}
+async function getPlan() {
+  const s = await chrome.storage.local.get(['plan']);
+  if (s.plan && s.plan.date === today()) return s.plan;
+  const p = newPlan(); await chrome.storage.local.set({ plan: p }); return p;
+}
 const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth()+1) + '-' + d.getDate(); };
 const setStatus = status => chrome.storage.local.set({ status });
 let tabId = null, winId = null;
@@ -33,8 +55,12 @@ async function report(row) {
 async function checkQueue(manual) {
   const s = await chrome.storage.local.get(['auto', 'running', 'doneIds', 'failedIds', 'day', 'cap']);
   if ((!s.auto && !manual) || s.running) return;
-  const why = quietReason();
-  if (why && !manual) { await setStatus('Auto is on. Waiting: ' + why + '.'); return; }
+  const plan = await getPlan();
+  if (!manual) {
+    const why = quietReason(plan);
+    if (why) { await setStatus('Auto is on. Waiting: ' + why + '.'); return; }
+    if (Date.now() < (plan.nextAt || 0)) { await setStatus('Auto is on. Next look-up about ' + clock(plan.nextAt) + '.'); return; }
+  }
   const cap = s.cap || DEFAULT_CAP;
   const day = (s.day && s.day.date === today()) ? s.day : { date: today(), n: 0 };
   const left = cap - day.n;
@@ -54,7 +80,7 @@ async function checkQueue(manual) {
   const q = list.filter(it => it.id && it.query && !skip.has(it.id)).slice(0, left);
   const stamp = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
   if (!q.length) { await setStatus('Auto is on. No Terapeak look-ups waiting (checked ' + stamp + ').'); return; }
-  await start(q, day, true);
+  await start(manual ? q : q.slice(0, 1), day, !manual);   // Auto does ONE look-up, then waits its random gap
 }
 async function start(q, day, auto) {
   await chrome.storage.local.set({ queue: q, running: true, auto_run: auto, day: day || { date: today(), n: 0 }, cur: null });
@@ -99,6 +125,21 @@ async function finish(row, sender) {
     // Signed out, a "verify you're human" page, or the page layout changed: stop and turn Auto off.
     await chrome.storage.local.set({ running: false, auto: false }); await closeWindow();
     await setStatus('Stopped: ' + row.note + ' Auto is now OFF. Tap "Copy report".'); return;
+  }
+  if (s.auto_run) {
+    // Human pacing: close the window, then wait 4-8 min, or take a longer break after a group of 7-10.
+    await chrome.storage.local.set({ running: false, queue: [], cur: null }); await closeWindow();
+    const plan = await getPlan();
+    let gapMin;
+    plan.inGroup = (plan.inGroup || 0) + 1;
+    if (plan.inGroup >= plan.groupSize) {
+      gapMin = plan.pauses ? rnd(30, 40) : rnd(25, 35);
+      plan.pauses = (plan.pauses || 0) + 1; plan.inGroup = 0; plan.groupSize = Math.round(rnd(7, 10));
+    } else gapMin = rnd(4, 8);
+    plan.nextAt = Date.now() + Math.round(gapMin * 60000);
+    await chrome.storage.local.set({ plan });
+    await setStatus((row.ok ? 'Done: ' : 'Skipped: ') + (row.sku || row.query) + '. Next look-up about ' + clock(plan.nextAt) + (gapMin > 20 ? ' (break).' : '.'));
+    return;
   }
   if (!q.length) { await next(); return; }
   const wait = GAP_MIN + Math.floor(Math.random() * (GAP_MAX - GAP_MIN));
