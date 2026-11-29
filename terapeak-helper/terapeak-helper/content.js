@@ -86,7 +86,7 @@
     // Wait for the summary numbers (or a clear "no results") to load.
     const got = await waitFor(() => noResults() || (Object.keys(metrics()).length >= 2 ? true : null), 60000);
     const p2 = problem(); if (p2) return send({ type: 'page', ok: false, fatal: true, note: p2 });
-    if (!got) return send({ type: 'page', ok: false, fatal: true, note: 'Terapeak numbers never showed on the ' + tab + ' tab within 60 seconds (page layout may have changed). Seen: ' + scout().slice(0, 400) });
+    if (!got) return send({ type: 'page', ok: false, fatal: false, note: 'Skipped (slow page): Terapeak numbers never showed on the ' + tab + ' tab within 60 seconds (page layout may have changed). Seen: ' + scout().slice(0, 400) });
     await sleep(1500);
     const q = tab === 'SOLD' && !noResults() ? qtySum() : null;
     const data = noResults() ? { metrics: { none: 'no results' }, rows: [] } : { metrics: metrics(), rows: rows(tab === 'SOLD' ? 15 : 5), qtySum: q && q.sum, qtyRows: q && q.n };

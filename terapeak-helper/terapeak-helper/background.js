@@ -47,14 +47,26 @@ async function getPlan() {
 const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth()+1) + '-' + d.getDate(); };
 const setStatus = status => chrome.storage.local.set({ status });
 let tabId = null, winId = null;
+async function loadIds() { if (tabId === null || winId === null) { const s = await chrome.storage.local.get(['jobTab', 'jobWin']); if (tabId === null && s.jobTab != null) tabId = s.jobTab; if (winId === null && s.jobWin != null) winId = s.jobWin; } }
+const STUCK_MIN = 4;   // a look-up that takes longer than this is skipped so the day keeps going
 
 async function report(row) {
   if (!FORM_POST || !FORM_ENTRY) return;
   try { await fetch(FORM_POST, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ [FORM_ENTRY]: JSON.stringify(row) }) }); } catch (e) {}
 }
 async function checkQueue(manual) {
-  const s = await chrome.storage.local.get(['auto', 'running', 'doneIds', 'failedIds', 'day', 'cap']);
-  if ((!s.auto && !manual) || s.running) return;
+  const s = await chrome.storage.local.get(['auto', 'running', 'doneIds', 'failedIds', 'day', 'cap', 'cur', 'queue', 'runSince']);
+  if (s.running) {
+    // Watchdog: if one look-up has hung (page never answered, or Chrome put the add-on to sleep mid-way), skip it and carry on.
+    const since = (s.cur && s.cur.since) || s.runSince || 0;
+    if (!since || Date.now() - since < STUCK_MIN * 60000) return;
+    const it = (s.queue || [])[0];
+    if (it) await finish({ id: it.id, sku: it.sku || '', item: it.item || '', batch: it.batch || '', query: it.query, condition: it.condition || '',
+      days: it.days || 90, at: new Date().toISOString(), ok: false, fatal: false, step: (s.cur && s.cur.tab) || '', note: 'Look-up hung for ' + STUCK_MIN + ' minutes, skipped.' }, {});
+    else { await chrome.storage.local.set({ running: false, cur: null, queue: [] }); await closeWindow(); }
+    return;
+  }
+  if (!s.auto && !manual) return;
   const plan = await getPlan();
   if (!manual) {
     const why = quietReason(plan);
@@ -83,7 +95,7 @@ async function checkQueue(manual) {
   await start(manual ? q : q.slice(0, 1), day, !manual);   // Auto does ONE look-up, then waits its random gap
 }
 async function start(q, day, auto) {
-  await chrome.storage.local.set({ queue: q, running: true, auto_run: auto, day: day || { date: today(), n: 0 }, cur: null });
+  await chrome.storage.local.set({ runSince: Date.now(), queue: q, running: true, auto_run: auto, day: day || { date: today(), n: 0 }, cur: null });
   await next();
 }
 const ensureAlarm = () => chrome.alarms.create('tpQueue', { periodInMinutes: CHECK_MIN });
@@ -92,14 +104,17 @@ chrome.runtime.onStartup.addListener(ensureAlarm);
 chrome.alarms.onAlarm.addListener(a => { if (a.name === 'tpQueue') checkQueue(false); });
 
 async function closeWindow() {
+  await loadIds(); await chrome.storage.local.remove(['jobTab', 'jobWin']);
   if (winId !== null) { try { await chrome.windows.remove(winId); } catch (e) {} winId = null; tabId = null; }
 }
 async function openTab(url, msg) {
   await setStatus(msg);
-  if (tabId !== null) { try { await chrome.tabs.update(tabId, { url }); return; } catch (e) { tabId = null; } }
+  await loadIds();
+  if (tabId !== null) { try { await chrome.tabs.update(tabId, { url }); return; } catch (e) { tabId = null; winId = null; } }
   // Its own window behind yours, so it never takes over the screen.
   const w = await chrome.windows.create({ url, focused: false, width: 1900, height: 1000 });
   winId = w.id; tabId = w.tabs[0].id;
+  await chrome.storage.local.set({ jobTab: tabId, jobWin: winId });
 }
 async function next() {
   const s = await chrome.storage.local.get(['queue', 'running']);
@@ -107,7 +122,7 @@ async function next() {
   const q = s.queue || [];
   if (!q.length) { await chrome.storage.local.set({ running: false, cur: null }); await closeWindow(); await setStatus('All Terapeak look-ups done.'); return; }
   const it = q[0];
-  await chrome.storage.local.set({ cur: { id: it.id, tab: 'SOLD', sold: null } });
+  await chrome.storage.local.set({ cur: { id: it.id, tab: 'SOLD', sold: null, since: Date.now() } });
   await openTab(researchUrl(it, 'SOLD'), 'Terapeak sold: ' + (it.sku ? it.sku + ' ' : '') + it.query);
 }
 async function finish(row, sender) {
@@ -161,6 +176,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     if (msg.type === 'getJob') {
       const s = await chrome.storage.local.get(['queue', 'running', 'cur']);
       const it = s.running && (s.queue || [])[0];
+      await loadIds();
       if (!it || !s.cur || s.cur.id !== it.id || !sender.tab || sender.tab.id !== tabId) { reply({ job: null }); return; }
       reply({ job: it, tab: s.cur.tab }); return;
     }
@@ -172,7 +188,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
         condition: it.condition || '', days: it.days || 90, at: new Date().toISOString() };
       if (!msg.ok) { await finish({ ...base, ok: false, fatal: !!msg.fatal, step: s.cur.tab, note: msg.note }, sender); reply({}); return; }
       if (s.cur.tab === 'SOLD') {
-        await chrome.storage.local.set({ cur: { id: it.id, tab: 'ACTIVE', sold: msg.data } });
+        await chrome.storage.local.set({ cur: { id: it.id, tab: 'ACTIVE', sold: msg.data, since: (s.cur && s.cur.since) || Date.now() } });
         await openTab(researchUrl(it, 'ACTIVE'), 'Terapeak active: ' + (it.sku ? it.sku + ' ' : '') + it.query);
         reply({}); return;
       }
@@ -190,7 +206,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
         activeListings: (act.rows || []).slice(0, 5), url: researchUrl(it, 'SOLD') };
       await finish(row, sender); reply({}); return;
     }
-    if (msg.type === 'next') { if (sender.tab) tabId = sender.tab.id; await next(); reply({}); return; }
+    if (msg.type === 'next') { if (sender.tab) { tabId = sender.tab.id; await chrome.storage.local.set({ jobTab: tabId }); } await next(); reply({}); return; }
   })();
   return true;
 });
