@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1128-10",
-   "query": "Converse Chuck Taylor",
-   "condition": "used",
-   "item": "Converse (C, Shoes)",
-   "batch": "C video picks 11-28",
-   "days": 90
-  },
-  {
    "id": "br-1128-11",
    "query": "Chinese Laundry shoes",
    "condition": "used",
