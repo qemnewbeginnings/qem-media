@@ -143,6 +143,54 @@
    "item": "Chaps (C, Leave behind)",
    "batch": "C video picks 11-28",
    "days": 90
+  },
+  {
+   "id": "br-1129-01",
+   "query": "Chaco sandals",
+   "condition": "used",
+   "item": "Chaco (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-02",
+   "query": "Cotopaxi fleece jacket",
+   "condition": "used",
+   "item": "Cotopaxi (C, Clothing)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-03",
+   "query": "Comme des Garcons Play shirt",
+   "condition": "used",
+   "item": "Comme des Garcons (C, Clothing)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-04",
+   "query": "Chippewa boots",
+   "condition": "used",
+   "item": "Chippewa (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-05",
+   "query": "Corral boots women",
+   "condition": "used",
+   "item": "Corral (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-06",
+   "query": "Coldwater Creek top",
+   "condition": "used",
+   "item": "Coldwater Creek (C, Leave behind)",
+   "batch": "C video swaps 11-29",
+   "days": 90
   }
  ]
 }
