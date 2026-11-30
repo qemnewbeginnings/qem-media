@@ -1,51 +1,6 @@
 {
  "items": [
   {
-   "item": "Resin gold angel figurine playing horn, gold feathered wings; D price check 11-29 10:14pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d13",
-   "query": "resin gold angel figurine playing horn"
-  },
-  {
-   "item": "Pair of white bisque cherub angels kneeling on pedestals; D price check 11-29 10:14pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d14",
-   "query": "pair white bisque cherub angel pedestal figurines"
-  },
-  {
-   "item": "University Games 50 State Quarters Collectors Map, sealed; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d15",
-   "query": "University Games 50 state quarters collectors map sealed"
-  },
-  {
-   "item": "Brown woven wicker/rattan vase, about 12in; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d16",
-   "query": "vintage wicker rattan vase brown"
-  },
-  {
-   "item": "Pair of ceramic cherub wall plaques with gold drapes, hand painted; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d17",
-   "query": "vintage ceramic cherub wall plaques pair gold"
-  },
-  {
    "item": "Pair of clear pressed glass candlesticks, hexagonal stem; D price check 11-29 10:19pm",
    "batch": "D ask 11-29 night",
    "condition": "",
@@ -143,6 +98,42 @@
    "days": 90,
    "id": "tp-1129-d12r",
    "query": "bisque girl figurine flower basket"
+  },
+  {
+   "item": "Resin gold angel playing horn; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d13r",
+   "query": "gold angel figurine horn resin"
+  },
+  {
+   "item": "Pair of white bisque cherubs on pedestals; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d14r",
+   "query": "bisque cherub pedestal figurine pair"
+  },
+  {
+   "item": "University Games 50 State Quarters Collectors Map sealed; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d15r",
+   "query": "50 state quarters collectors map"
+  },
+  {
+   "item": "Brown wicker rattan vase; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d16r",
+   "query": "wicker vase vintage"
   }
  ]
 }
