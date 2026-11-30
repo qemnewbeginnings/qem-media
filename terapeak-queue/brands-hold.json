@@ -1,0 +1,180 @@
+{
+ "items": [
+  {
+   "id": "br-1128-11",
+   "query": "Chinese Laundry shoes",
+   "condition": "used",
+   "item": "Chinese Laundry (C, Leave behind)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-12",
+   "query": "Coach leather handbag",
+   "condition": "used",
+   "item": "Coach (C, Handbags)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-13",
+   "query": "Chloe handbag",
+   "condition": "used",
+   "item": "Chloe (C, Handbags)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-14",
+   "query": "Clare V clutch",
+   "condition": "used",
+   "item": "Clare V. (C, Handbags)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-15",
+   "query": "Cole Haan handbag",
+   "condition": "used",
+   "item": "Cole Haan (C, Handbags)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-16",
+   "query": "Charming Charlie purse",
+   "condition": "used",
+   "item": "Charming Charlie (C, Leave behind)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-17",
+   "query": "Citizens of Humanity jeans",
+   "condition": "used",
+   "item": "Citizens of Humanity (C, Jeans)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-18",
+   "query": "Carhartt double knee pants",
+   "condition": "used",
+   "item": "Carhartt (C, Jeans)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-19",
+   "query": "Cruel Girl jeans",
+   "condition": "used",
+   "item": "Cruel Girl (C, Jeans)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-20",
+   "query": "Cinch jeans",
+   "condition": "used",
+   "item": "Cinch (C, Jeans)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-21",
+   "query": "Cato jeans",
+   "condition": "used",
+   "item": "Cato (C, Leave behind)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-22",
+   "query": "Canada Goose parka",
+   "condition": "used",
+   "item": "Canada Goose (C, Coats)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-23",
+   "query": "Carhartt jacket",
+   "condition": "used",
+   "item": "Carhartt (C, Coats)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-24",
+   "query": "Columbia jacket women",
+   "condition": "used",
+   "item": "Columbia (C, Coats)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-25",
+   "query": "Cole Haan coat",
+   "condition": "used",
+   "item": "Cole Haan (C, Coats)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1128-26",
+   "query": "Chaps coat",
+   "condition": "used",
+   "item": "Chaps (C, Leave behind)",
+   "batch": "C video picks 11-28",
+   "days": 90
+  },
+  {
+   "id": "br-1129-01",
+   "query": "Chaco sandals",
+   "condition": "used",
+   "item": "Chaco (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-02",
+   "query": "Cotopaxi fleece jacket",
+   "condition": "used",
+   "item": "Cotopaxi (C, Clothing)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-03",
+   "query": "Comme des Garcons Play shirt",
+   "condition": "used",
+   "item": "Comme des Garcons (C, Clothing)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-04",
+   "query": "Chippewa boots",
+   "condition": "used",
+   "item": "Chippewa (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-05",
+   "query": "Corral boots women",
+   "condition": "used",
+   "item": "Corral (C, Shoes)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  },
+  {
+   "id": "br-1129-06",
+   "query": "Coldwater Creek top",
+   "condition": "used",
+   "item": "Coldwater Creek (C, Leave behind)",
+   "batch": "C video swaps 11-29",
+   "days": 90
+  }
+ ]
+}
