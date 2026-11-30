@@ -59,7 +59,8 @@ async function checkQueue(manual) {
   if (s.running) {
     // Watchdog: if one look-up has hung (page never answered, or Chrome put the add-on to sleep mid-way), skip it and carry on.
     const since = (s.cur && s.cur.since) || s.runSince || 0;
-    if (!since || Date.now() - since < STUCK_MIN * 60000) return;
+    if (!since) { await chrome.storage.local.set({ runSince: Date.now() }); return; }   // old stuck run with no start time: start the clock now
+    if (Date.now() - since < STUCK_MIN * 60000) return;
     const it = (s.queue || [])[0];
     if (it) await finish({ id: it.id, sku: it.sku || '', item: it.item || '', batch: it.batch || '', query: it.query, condition: it.condition || '',
       days: it.days || 90, at: new Date().toISOString(), ok: false, fatal: false, step: (s.cur && s.cur.tab) || '', note: 'Look-up hung for ' + STUCK_MIN + ' minutes, skipped.' }, {});
