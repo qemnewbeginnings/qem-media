@@ -1,78 +1,6 @@
 {
  "items": [
   {
-   "item": "Small white ceramic pitcher with pink trim on matching pink-rim saucer/basin; D price check 11-29 10:12pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d05",
-   "query": "small ceramic pitcher basin pink trim"
-  },
-  {
-   "item": "White ceramic two-handled sugar bowl (no lid) with raised fruit, flowers and leaves; D price check 11-29 10:12pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d06",
-   "query": "vintage ceramic sugar bowl embossed fruit flowers"
-  },
-  {
-   "item": "Speckled cream ceramic duck planter, orange beak and feet; D price check 11-29 10:12pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d07",
-   "query": "vintage speckled ceramic duck planter"
-  },
-  {
-   "item": "Large white ceramic duck figurine, open orange beak, orange feet; D price check 11-29 10:12pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d08",
-   "query": "vintage ceramic white duck figurine open beak"
-  },
-  {
-   "item": "Pair of wood wall candle sconces with mirror, brass cups, one glass hurricane chimney; D price check 11-29 10:12pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d09",
-   "query": "wood mirror candle sconce pair hurricane"
-  },
-  {
-   "item": "Hand-painted ceramic angel playing mandolin, pink robe, blue gown, flower crown, about 12in; D price check 11-29 10:14pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d10",
-   "query": "vintage hand painted ceramic angel mandolin figurine"
-  },
-  {
-   "item": "Porcelain Holy Family nativity figurine, Mary Joseph baby Jesus with lambs, pastel glaze; D price check 11-29 10:14pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d11",
-   "query": "porcelain holy family nativity figurine pastel"
-  },
-  {
-   "item": "Bisque porcelain girl figurine with flower basket, green apron, orange skirt; D price check 11-29 10:14pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d12",
-   "query": "vintage bisque porcelain girl figurine flower basket"
-  },
-  {
    "item": "Resin gold angel figurine playing horn, gold feathered wings; D price check 11-29 10:14pm",
    "batch": "D ask 11-29 night",
    "condition": "",
@@ -170,6 +98,51 @@
    "days": 90,
    "id": "tp-1129-d23",
    "query": "milk glass planter embossed flowers vine footed"
+  },
+  {
+   "item": "Small white ceramic pitcher with pink trim on matching saucer; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d05r",
+   "query": "ceramic pitcher saucer pink trim"
+  },
+  {
+   "item": "Speckled cream ceramic duck planter, orange beak and feet; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d07r",
+   "query": "speckled ceramic duck planter"
+  },
+  {
+   "item": "Large white ceramic duck figurine, open orange beak; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d08r",
+   "query": "white ceramic duck figurine"
+  },
+  {
+   "item": "Hand-painted ceramic angel playing mandolin, pink robe, blue gown; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d10r",
+   "query": "ceramic angel mandolin figurine"
+  },
+  {
+   "item": "Bisque porcelain girl figurine with flower basket; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d12r",
+   "query": "bisque girl figurine flower basket"
   }
  ]
 }
