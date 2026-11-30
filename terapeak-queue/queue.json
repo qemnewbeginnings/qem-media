@@ -1,78 +1,6 @@
 {
  "items": [
   {
-   "item": "Pair of clear pressed glass candlesticks, hexagonal stem; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d18",
-   "query": "clear glass candlesticks pair vintage"
-  },
-  {
-   "item": "Pair of avocado green metal candle holders with glass hurricane shades; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d19",
-   "query": "vintage green hurricane candle holders pair"
-  },
-  {
-   "item": "Plush fabric snowman sitting on wood rocking horse Christmas decor; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d20",
-   "query": "snowman rocking horse christmas figure plush"
-  },
-  {
-   "item": "Laser etched 3D crystal glass cube with angel inside; D price check 11-29 10:19pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d21",
-   "query": "3D laser etched crystal angel cube"
-  },
-  {
-   "item": "Spinnerbait fishing lure, green head, silver Colorado + gold willow blades, no skirt; D price check 11-29 10:20pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d22",
-   "query": "vintage spinnerbait lure gold willow blade"
-  },
-  {
-   "item": "White milk glass footed planter/jar with raised flowers and vine, possible hairline crack; D price check 11-29 10:21pm",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d23",
-   "query": "milk glass planter embossed flowers vine footed"
-  },
-  {
-   "item": "Small white ceramic pitcher with pink trim on matching saucer; D price check 11-29 (retry)",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d05r",
-   "query": "ceramic pitcher saucer pink trim"
-  },
-  {
-   "item": "Speckled cream ceramic duck planter, orange beak and feet; D price check 11-29 (retry)",
-   "batch": "D ask 11-29 night",
-   "condition": "",
-   "sku": "",
-   "days": 90,
-   "id": "tp-1129-d07r",
-   "query": "speckled ceramic duck planter"
-  },
-  {
    "item": "Large white ceramic duck figurine, open orange beak; D price check 11-29 (retry)",
    "batch": "D ask 11-29 night",
    "condition": "",
@@ -134,6 +62,69 @@
    "days": 90,
    "id": "tp-1129-d16r",
    "query": "wicker vase vintage"
+  },
+  {
+   "item": "Pair of clear glass candlesticks; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d18r",
+   "query": "clear glass candlesticks pair"
+  },
+  {
+   "item": "Pair of avocado green hurricane candle holders; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d19r",
+   "query": "green hurricane candle holders"
+  },
+  {
+   "item": "Snowman on wood rocking horse; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d20r",
+   "query": "snowman rocking horse"
+  },
+  {
+   "item": "Spinnerbait lure gold willow blade; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d22r",
+   "query": "spinnerbait lure"
+  },
+  {
+   "item": "Milk glass footed planter raised flowers; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d23r",
+   "query": "milk glass planter flowers"
+  },
+  {
+   "item": "Small white pitcher pink trim on saucer; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d05s",
+   "query": "pitcher pink trim"
+  },
+  {
+   "item": "Speckled ceramic duck planter; D price check 11-29 (retry)",
+   "batch": "D ask 11-29 night",
+   "condition": "",
+   "sku": "",
+   "days": 90,
+   "id": "tp-1129-d07s",
+   "query": "duck planter speckled"
   }
  ]
 }
