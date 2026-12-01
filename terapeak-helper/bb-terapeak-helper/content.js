@@ -78,7 +78,7 @@
     if (/terapeak.{0,40}(subscribe|subscription|not available)|you don.t have access/.test(t)) return 'Terapeak says no access.';
     return '';
   }
-  const noResults = () => /no results found|no sold listings|we didn.t find any|0 results/i.test(document.body.innerText || '');
+  const noResults = () => /no results found|no results for|no sold listings|no active listings|no listings found|we didn.t find any|couldn.t find any|try (a )?different (search|keyword)|\b0 results/i.test(document.body.innerText || '');
 
   async function run(job, tab) {
     await sleep(3000);
@@ -86,7 +86,9 @@
     // Wait for the summary numbers (or a clear "no results") to load.
     const got = await waitFor(() => noResults() || (Object.keys(metrics()).length >= 2 ? true : null), 60000);
     const p2 = problem(); if (p2) return send({ type: 'page', ok: false, fatal: true, note: p2 });
-    if (!got) return send({ type: 'page', ok: false, fatal: true, note: 'Terapeak numbers never showed on the ' + tab + ' tab within 60 seconds (page layout may have changed). Seen: ' + scout().slice(0, 400) });
+    // v1.0.1 (12-01): Terapeak shows an empty page when an item has no sales in 90 days. Treat it as "no sales", not an error,
+    // so Auto stays on and Kim gets the "try fewer words" card. (Sign-in and human checks above are still fatal.)
+    if (!got) return send({ type: 'page', ok: true, data: { metrics: { none: 'no numbers after 60s' }, rows: [], empty: true } });
     await sleep(1500);
     const q = tab === 'SOLD' && !noResults() ? qtySum() : null;
     const data = noResults() ? { metrics: { none: 'no results' }, rows: [] } : { metrics: metrics(), rows: rows(tab === 'SOLD' ? 15 : 5), qtySum: q && q.sum, qtyRows: q && q.n };
