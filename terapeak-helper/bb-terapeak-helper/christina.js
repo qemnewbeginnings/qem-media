@@ -21,6 +21,29 @@
     if (st >= 60) return '6 to 8 weeks'; if (st >= 50) return '2 to 3 months'; if (st >= 40) return '3 to 4 months';
     if (st >= 30) return '4 to 7 months'; if (st >= 20) return '7 to 12 months'; if (st >= 10) return '1 to 2 years'; return '2 years or more';
   }
+  // v1.0.2 (12-01): keep only sales whose titles match Kim's words. A style or model number (letters with digits,
+  // or 4+ digits that aren't a year) must be in the title. If none have it, fall back to most-words matches and say so.
+  const STOP = new Set('a an and the of for with in on to from by or used new nwt nwot pre owned preowned vintage womens women mens men size sz'.split(' '));
+  const clean = t => String(t || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ');
+  const squash = t => clean(t).replace(/ /g, '');
+  function matchSales(query, sales) {
+    const words = [...new Set(clean(query).split(/ +/).filter(w => w && !STOP.has(w)))];
+    if (!words.length) return { sales, note: '' };
+    const isYear = w => /^(19|20)\d\d$/.test(w);
+    const isStyle = w => (/\d/.test(w) && /[a-z]/.test(w) && w.length >= 3) || (/^\d{4,}$/.test(w) && !isYear(w));
+    const style = words.filter(isStyle), plain = words.filter(w => !isStyle(w) && !isYear(w));
+    const has = (title, w) => { const c = ' ' + clean(title) + ' '; return c.includes(' ' + w + ' ') || c.includes(' ' + w + 's ') || squash(title).includes(w); };
+    const share = title => plain.length ? plain.filter(w => has(title, w)).length / plain.length : 1;
+    const need = plain.length <= 2 ? 1 : 0.6;
+    if (style.length) {
+      const exact = sales.filter(x => style.every(w => has(x.title, w)) && share(x.title) >= 0.5);
+      if (exact.length) return { sales: exact, note: exact.length < sales.length ? `Only the ${exact.length} sale${exact.length === 1 ? '' : 's'} with your style number ${style.join(' ')} were used.` : '' };
+      const close = sales.filter(x => share(x.title) >= need);
+      return { sales: close, note: close.length ? `No sales had your style number ${style.join(' ')}, so these are the closest matches by your other words. Check they're the same item.` : '' };
+    }
+    const keep = sales.filter(x => share(x.title) >= need);
+    return { sales: keep, note: keep.length && keep.length < sales.length ? `Only the ${keep.length} sale${keep.length === 1 ? '' : 's'} that match your words were used.` : '' };
+  }
   function christinaCard(r, heavy) {
     const at = new Date(r.at || Date.now());
     const title = 'Price check ' + at.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
@@ -28,6 +51,8 @@
     const what = r.query + (r.sku ? ' (sticker #' + r.sku + ')' : '');
     if (!r.ok) return { title, at: when, what, problem: true, summary: "I couldn't check this one on eBay right now. I'll check it for you and put it on your Command Center. - Christina" };
     let sales = (r.soldListings || []).map(x => ({ title: x.title, price: num(x.price), date: x.date, url: x.link })).filter(x => x.price > 0);
+    const allCount = sales.length;
+    const m = matchSales(r.query, sales); sales = m.sales;
     const singles = sales.filter(x => !SKIP.test(x.title));
     if (singles.length >= 3) sales = singles;
     if (!sales.length) return { title, at: when, what, problem: true, summary: "I didn't find any eBay sales for these words in the last 90 days. Try fewer or different words (brand + what it is), or send me a photo on your Command Center. - Christina" };
@@ -47,9 +72,10 @@
     const slow = st < 50;
     const comps = sales.slice().sort((a, b) => Math.abs(a.price - est) - Math.abs(b.price - est)).slice(0, 3);
     const s = r.sold || {}, a = r.active || {};
-    const sold = s.totalSold || (r.soldEstimate ? 'about ' + r.soldEstimate : '');
+    const sold = sales.length < allCount ? String(sales.length) + ' matching' : (s.totalSold || (r.soldEstimate ? 'about ' + r.soldEstimate : ''));
     let why = `From real eBay sales in the last 90 days (Terapeak): ${sold ? sold + ' sold' : 'recent sales'}, most between $${low} and $${high}, the middle one about $${Math.round(q(ps, 0.5))}.`;
     if (a.totalActive) why += ` ${a.totalActive} are listed right now.`;
+    if (m.note) why += ' ' + m.note;
     if (season) why += ` In season (${season}): priced high.`;
     if (sales.length < 3) why += ` Only ${sales.length} sale${sales.length === 1 ? '' : 's'} found, so I'll double-check it.`;
     if (heavy) why += ' Big or heavy, so it goes on Facebook for local pickup.';

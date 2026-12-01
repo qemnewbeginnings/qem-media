@@ -39,12 +39,16 @@
     return out;
   }
   // Listing rows: each has a link to the eBay item. Keep title, price, date, item number.
+  // v1.0.2 (12-01): only links that sit in a row of Terapeak's results table. Links in "you may also like"
+  // boxes, carousels or menus are skipped, so unrelated items never get into Kim's card.
   function rows(n = 15) {
     const seen = new Set(), out = [];
     for (const a of document.querySelectorAll('a[href*="/itm/"]')) {
       const m = a.href.match(/\/itm\/(?:[^/]+\/)?(\d{9,})/); if (!m || seen.has(m[1])) continue;
-      const row = a.closest('tr,[role=row],li,.research-table-row') || a.parentElement;
-      const t = norm(row && row.innerText);
+      if (a.closest('header,nav,footer,aside,[class*=carousel],[class*=recommend],[class*=merch],[class*=sponsor],[class*=similar]')) continue;
+      const row = a.closest('tr,[role=row],li,.research-table-row');
+      if (!row) continue;
+      const t = norm(row.innerText);
       const title = norm(a.innerText) || t.slice(0, 80);
       if (!title) continue;
       seen.add(m[1]);
@@ -83,16 +87,26 @@
   async function run(job, tab) {
     await sleep(3000);
     const p = problem(); if (p) return send({ type: 'page', ok: false, fatal: true, note: p });
-    // Wait for the summary numbers (or a clear "no results") to load.
-    const got = await waitFor(() => noResults() || (Object.keys(metrics()).length >= 2 ? true : null), 60000);
+    // Wait for the summary numbers, sales rows, or a clear "no results" to load.
+    // v1.0.2: rows count too (small searches can show the table before the summary boxes).
+    const ready = () => rows(1).length || Object.keys(metrics()).length >= 2 || noResults();
+    let got = await waitFor(ready, 60000);
     const p2 = problem(); if (p2) return send({ type: 'page', ok: false, fatal: true, note: p2 });
-    // v1.0.1 (12-01): Terapeak shows an empty page when an item has no sales in 90 days. Treat it as "no sales", not an error,
-    // so Auto stays on and Kim gets the "try fewer words" card. (Sign-in and human checks above are still fatal.)
+    // v1.0.2: nothing after a minute? Reload the page once and give it another 45 seconds before calling it "no sales".
+    if (!got) {
+      const k = 'qemTpReload:' + location.href;
+      let tried = false; try { tried = sessionStorage.getItem(k) === '1'; sessionStorage.setItem(k, '1'); } catch (e) {}
+      if (!tried) { location.reload(); return; }
+      got = await waitFor(ready, 45000);
+    }
+    // v1.0.1: an empty page = no sales in 90 days (not an error), so Auto stays on.
     if (!got) return send({ type: 'page', ok: true, data: { metrics: { none: 'no numbers after 60s' }, rows: [], empty: true } });
-    await sleep(1500);
-    const q = tab === 'SOLD' && !noResults() ? qtySum() : null;
-    const data = noResults() ? { metrics: { none: 'no results' }, rows: [] } : { metrics: metrics(), rows: rows(tab === 'SOLD' ? 15 : 5), qtySum: q && q.sum, qtyRows: q && q.n };
-    return send({ type: 'page', ok: true, data });
+    await sleep(2500);
+    const r = rows(tab === 'SOLD' ? 50 : 5);
+    // Real rows win over any "no results" wording elsewhere on the page.
+    if (!r.length && noResults()) return send({ type: 'page', ok: true, data: { metrics: { none: 'no results' }, rows: [] } });
+    const q = tab === 'SOLD' ? qtySum() : null;
+    return send({ type: 'page', ok: true, data: { metrics: metrics(), rows: r, qtySum: q && q.sum, qtyRows: q && q.n } });
   }
   function scout() {
     const lines = ['URL ' + location.href, 'METRICS ' + JSON.stringify(metrics()), 'QTY ' + JSON.stringify(qtySum()), 'PROBLEM ' + (problem() || 'none')];
