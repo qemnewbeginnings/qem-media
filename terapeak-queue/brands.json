@@ -9,54 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1130-15",
-   "query": "Christopher & Banks sweater",
-   "condition": "used",
-   "item": "Christopher & Banks (C, Leave behind)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-16",
-   "query": "Cupshe swimsuit",
-   "condition": "used",
-   "item": "Cupshe (C, Leave behind)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-17",
-   "query": "Chanel handbag",
-   "condition": "used",
-   "item": "Chanel (C, Handbags)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-18",
-   "query": "Celine handbag",
-   "condition": "used",
-   "item": "Celine (C, Handbags)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-19",
-   "query": "Cult Gaia bag",
-   "condition": "used",
-   "item": "Cult Gaia (C, Handbags)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-20",
-   "query": "Current Elliott jeans",
-   "condition": "used",
-   "item": "Current/Elliott (C, Jeans)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
    "id": "br-1130-21",
    "query": "Calvin Klein jeans",
    "condition": "used",
