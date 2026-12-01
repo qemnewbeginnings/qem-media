@@ -7,14 +7,6 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
-  },
-  {
-   "id": "br-1130-25",
-   "query": "Chrome Hearts t-shirt",
-   "condition": "used",
-   "item": "Chrome Hearts (C, Clothing)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
   }
  ]
 }
