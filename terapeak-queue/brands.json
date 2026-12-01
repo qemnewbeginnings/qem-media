@@ -9,38 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1130-21",
-   "query": "Calvin Klein jeans",
-   "condition": "used",
-   "item": "Calvin Klein (C, Jeans)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-22",
-   "query": "Cowgirl Tuff jeans",
-   "condition": "used",
-   "item": "Cowgirl Tuff (C, Jeans)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-23",
-   "query": "Cabela's jacket",
-   "condition": "used",
-   "item": "Cabela's (C, Coats)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-24",
-   "query": "Charter Club cashmere sweater",
-   "condition": "used",
-   "item": "Charter Club (C, Leave behind)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
    "id": "br-1130-25",
    "query": "Chrome Hearts t-shirt",
    "condition": "used",
