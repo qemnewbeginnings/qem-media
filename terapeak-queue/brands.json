@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1130-01",
-   "query": "Chinese Laundry shoes",
-   "condition": "used",
-   "item": "Chinese Laundry (C, Leave behind)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-02",
-   "query": "Chloe handbag",
-   "condition": "used",
-   "item": "Chloe (C, Handbags)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-03",
-   "query": "Cole Haan handbag",
-   "condition": "used",
-   "item": "Cole Haan (C, Handbags)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-04",
-   "query": "Citizens of Humanity jeans",
-   "condition": "used",
-   "item": "Citizens of Humanity (C, Jeans)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
-   "id": "br-1130-05",
-   "query": "Cruel Girl jeans",
-   "condition": "used",
-   "item": "Cruel Girl (C, Jeans)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
-  },
-  {
    "id": "br-1130-06",
    "query": "Cato jeans",
    "condition": "used",
