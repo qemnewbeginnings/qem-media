@@ -133,8 +133,15 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       const it = (s.queue || [])[0];
       if (!it || !s.cur || s.cur.id !== it.id) { reply({}); return; }
       const base = { id: it.id, source: it.source || 'christina', heavy: !!it.heavy, sku: it.sku || '', item: it.item || '', batch: it.batch || '', query: it.query,
-        condition: it.condition || '', days: it.days || 90, at: new Date().toISOString() };
+        condition: it.wasUsed ? 'any (no used sales)' : (it.condition || ''), anyFallback: !!it.wasUsed, days: it.days || 90, at: new Date().toISOString() };
       if (!msg.ok) { await finish({ ...base, ok: false, fatal: !!msg.fatal, step: s.cur.tab, note: msg.note }, sender); reply({}); return; }
+      // v1.0.2 (12-01): Used found no sales? Search again with any condition (D 12-01: the Barbie guitar only sold as New).
+      if (s.cur.tab === 'SOLD' && it.condition === 'used' && !it.wasUsed && !((msg.data || {}).rows || []).length) {
+        const it2 = { ...it, condition: '', wasUsed: true };
+        await chrome.storage.local.set({ queue: [it2].concat((s.queue || []).slice(1)), cur: { id: it.id, tab: 'SOLD', sold: null } });
+        await openTab(researchUrl(it2, 'SOLD'), 'Terapeak sold (any condition): ' + (it.sku ? it.sku + ' ' : '') + it.query);
+        reply({}); return;
+      }
       if (s.cur.tab === 'SOLD') {
         await chrome.storage.local.set({ cur: { id: it.id, tab: 'ACTIVE', sold: msg.data } });
         await openTab(researchUrl(it, 'ACTIVE'), 'Terapeak active: ' + (it.sku ? it.sku + ' ' : '') + it.query);

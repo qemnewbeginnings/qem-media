@@ -76,6 +76,7 @@
     let why = `From real eBay sales in the last 90 days (Terapeak): ${sold ? sold + ' sold' : 'recent sales'}, most between $${low} and $${high}, the middle one about $${Math.round(q(ps, 0.5))}.`;
     if (a.totalActive) why += ` ${a.totalActive} are listed right now.`;
     if (m.note) why += ' ' + m.note;
+    if (r.anyFallback) why += ' No used ones sold in the last 90 days, so these are sales in any condition (some were new). A used one usually sells for a bit less.';
     if (season) why += ` In season (${season}): priced high.`;
     if (sales.length < 3) why += ` Only ${sales.length} sale${sales.length === 1 ? '' : 's'} found, so I'll double-check it.`;
     if (heavy) why += ' Big or heavy, so it goes on Facebook for local pickup.';
