@@ -57,25 +57,40 @@ async function start(q, day, auto) {
 const ensureAlarm = () => chrome.alarms.create('tpQueue', { periodInMinutes: CHECK_MIN });
 chrome.runtime.onInstalled.addListener(ensureAlarm);
 chrome.runtime.onStartup.addListener(ensureAlarm);
-chrome.alarms.onAlarm.addListener(a => { if (a.name === 'tpQueue') checkQueue(false); });
+chrome.alarms.onAlarm.addListener(a => { if (a.name === 'tpQueue') watchdog().then(() => checkQueue(false)); });
+// v1.0.2: a look-up stuck over 4 minutes is skipped (not fatal), so the list keeps moving.
+async function watchdog() {
+  const s = await chrome.storage.local.get(['running', 'cur', 'queue']);
+  if (!s.running) return;
+  const it = (s.queue || [])[0];
+  if (!it) return;
+  if (s.cur && s.cur.t && Date.now() - s.cur.t < 4 * 60000) return;
+  await finish({ id: it.id, source: it.source || 'christina', heavy: !!it.heavy, sku: it.sku || '', item: it.item || '', batch: it.batch || '', query: it.query,
+    condition: it.condition || '', days: it.days || 90, at: new Date().toISOString(), ok: false, step: (s.cur && s.cur.tab) || 'SOLD', note: 'The Terapeak page took too long, so I skipped it.' }, {});
+}
 
 async function closeWindow() {
-  if (winId !== null) { try { await chrome.windows.remove(winId); } catch (e) {} winId = null; tabId = null; }
+  await loadIds();
+  if (winId !== null) { try { await chrome.windows.remove(winId); } catch (e) {} winId = null; tabId = null; await saveIds(); }
 }
 async function openTab(url, msg) {
   await setStatus(msg);
+  await loadIds();
   if (tabId !== null) { try { await chrome.tabs.update(tabId, { url }); return; } catch (e) { tabId = null; } }
   // Its own window behind yours, so it never takes over the screen.
   const w = await chrome.windows.create({ url, focused: false, width: 1900, height: 1000 });
-  winId = w.id; tabId = w.tabs[0].id;
+  winId = w.id; tabId = w.tabs[0].id; await saveIds();
 }
+// v1.0.2: Edge can put the background to sleep during a long page wait, which forgot the look-up window. Keep its ids saved.
+async function saveIds() { await chrome.storage.local.set({ tpTabId: tabId, tpWinId: winId }); }
+async function loadIds() { if (tabId === null) { const s = await chrome.storage.local.get(['tpTabId', 'tpWinId']); if (s.tpTabId != null) tabId = s.tpTabId; if (s.tpWinId != null) winId = s.tpWinId; } }
 async function next() {
   const s = await chrome.storage.local.get(['queue', 'running']);
   if (!s.running) return;
   const q = s.queue || [];
   if (!q.length) { await chrome.storage.local.set({ running: false, cur: null }); await closeWindow(); await setStatus('All Terapeak look-ups done.'); return; }
   const it = q[0];
-  await chrome.storage.local.set({ cur: { id: it.id, tab: 'SOLD', sold: null } });
+  await chrome.storage.local.set({ cur: { id: it.id, tab: 'SOLD', sold: null, t: Date.now() } });
   await openTab(researchUrl(it, 'SOLD'), 'Terapeak sold: ' + (it.sku ? it.sku + ' ' : '') + it.query);
 }
 async function finish(row, sender) {
@@ -123,6 +138,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     if (msg.type === 'setAuto') { await chrome.storage.local.set({ auto: !!msg.on }); ensureAlarm(); if (msg.on) await checkQueue(false); reply({}); return; }
     if (msg.type === 'setStatus') { await setStatus(msg.text); reply({}); return; }
     if (msg.type === 'getJob') {
+      await loadIds();
       const s = await chrome.storage.local.get(['queue', 'running', 'cur']);
       const it = s.running && (s.queue || [])[0];
       if (!it || !s.cur || s.cur.id !== it.id || !sender.tab || sender.tab.id !== tabId) { reply({ job: null }); return; }
@@ -138,12 +154,12 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       // v1.0.2 (12-01): Used found no sales? Search again with any condition (D 12-01: the Barbie guitar only sold as New).
       if (s.cur.tab === 'SOLD' && it.condition === 'used' && !it.wasUsed && !((msg.data || {}).rows || []).length) {
         const it2 = { ...it, condition: '', wasUsed: true };
-        await chrome.storage.local.set({ queue: [it2].concat((s.queue || []).slice(1)), cur: { id: it.id, tab: 'SOLD', sold: null } });
+        await chrome.storage.local.set({ queue: [it2].concat((s.queue || []).slice(1)), cur: { id: it.id, tab: 'SOLD', sold: null, t: Date.now() } });
         await openTab(researchUrl(it2, 'SOLD'), 'Terapeak sold (any condition): ' + (it.sku ? it.sku + ' ' : '') + it.query);
         reply({}); return;
       }
       if (s.cur.tab === 'SOLD') {
-        await chrome.storage.local.set({ cur: { id: it.id, tab: 'ACTIVE', sold: msg.data } });
+        await chrome.storage.local.set({ cur: { id: it.id, tab: 'ACTIVE', sold: msg.data, t: Date.now() } });
         await openTab(researchUrl(it, 'ACTIVE'), 'Terapeak active: ' + (it.sku ? it.sku + ' ' : '') + it.query);
         reply({}); return;
       }
@@ -161,7 +177,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
         activeListings: (act.rows || []).slice(0, 5), url: researchUrl(it, 'SOLD') };
       await finish(row, sender); reply({}); return;
     }
-    if (msg.type === 'next') { if (sender.tab) tabId = sender.tab.id; await next(); reply({}); return; }
+    if (msg.type === 'next') { if (sender.tab) { tabId = sender.tab.id; await saveIds(); } await next(); reply({}); return; }
   })();
   return true;
 });

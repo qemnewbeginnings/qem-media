@@ -82,7 +82,7 @@
     if (/terapeak.{0,40}(subscribe|subscription|not available)|you don.t have access/.test(t)) return 'Terapeak says no access.';
     return '';
   }
-  const noResults = () => /no results found|no results for|no sold listings|no active listings|no listings found|we didn.t find any|couldn.t find any|try (a )?different (search|keyword)|\b0 results/i.test(document.body.innerText || '');
+  const noResults = () => /didn.t return any results|did not return any results|no results found|no results for|no sold listings|no active listings|no listings found|we didn.t find any|couldn.t find any|try (a )?different (search|keyword)|\b0 results/i.test(document.body.innerText || '');
 
   async function run(job, tab) {
     await sleep(3000);
