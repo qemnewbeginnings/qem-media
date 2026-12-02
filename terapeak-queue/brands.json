@@ -9,38 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1201-10",
-   "query": "Crocs clogs",
-   "condition": "used",
-   "item": "Crocs (C, Shoes)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-11",
-   "query": "Charles David shoes",
-   "condition": "used",
-   "item": "Charles David (C, Shoes)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-12",
-   "query": "Cobb Hill shoes",
-   "condition": "used",
-   "item": "Cobb Hill (C, Shoes)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-13",
-   "query": "Calypso St. Barth dress",
-   "condition": "used",
-   "item": "Calypso St. Barth (C, Clothing)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
    "id": "br-1201-14",
    "query": "Cynthia Rowley dress",
    "condition": "used",
