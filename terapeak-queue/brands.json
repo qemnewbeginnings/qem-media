@@ -9,54 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1201-14",
-   "query": "Cynthia Rowley dress",
-   "condition": "used",
-   "item": "Cynthia Rowley (C, Clothing)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-15",
-   "query": "Cache dress",
-   "condition": "used",
-   "item": "Cache (C, Clothing)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-16",
-   "query": "Cross Colours vintage",
-   "condition": "used",
-   "item": "Cross Colours (C, Vintage)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-17",
-   "query": "Crazy Shirts vintage",
-   "condition": "used",
-   "item": "Crazy Shirts (C, Vintage)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-18",
-   "query": "Calpak luggage",
-   "condition": "used",
-   "item": "Calpak (C, Handbags)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-19",
-   "query": "Croft & Barrow sweater",
-   "condition": "used",
-   "item": "Croft & Barrow (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
    "id": "br-1201-20",
    "query": "Cathy Daniels top",
    "condition": "used",
