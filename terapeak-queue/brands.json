@@ -9,38 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1201-06",
-   "query": "Cowgirl Up jeans",
-   "condition": "used",
-   "item": "Cowgirl Up (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-07",
-   "query": "Club Monaco sweater",
-   "condition": "used",
-   "item": "Club Monaco (C, Clothing)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-08",
-   "query": "Cutter & Buck polo",
-   "condition": "used",
-   "item": "Cutter & Buck (C, Clothing)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-09",
-   "query": "Camper shoes",
-   "condition": "used",
-   "item": "Camper (C, Shoes)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
    "id": "br-1201-10",
    "query": "Crocs clogs",
    "condition": "used",
