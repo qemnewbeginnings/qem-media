@@ -9,46 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1201-01",
-   "query": "Cult of Individuality jeans",
-   "condition": "used",
-   "item": "Cult of Individuality (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-02",
-   "query": "Closed jeans",
-   "condition": "used",
-   "item": "Closed (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-03",
-   "query": "Cheap Monday jeans",
-   "condition": "used",
-   "item": "Cheap Monday (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-04",
-   "query": "Chimala jeans",
-   "condition": "used",
-   "item": "Chimala (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-05",
-   "query": "Chip and Pepper jeans",
-   "condition": "used",
-   "item": "Chip & Pepper (C, Jeans)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
    "id": "br-1201-06",
    "query": "Cowgirl Up jeans",
    "condition": "used",
