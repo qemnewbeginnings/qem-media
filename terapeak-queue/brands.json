@@ -7,54 +7,6 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
-  },
-  {
-   "id": "br-1201-20",
-   "query": "Cathy Daniels top",
-   "condition": "used",
-   "item": "Cathy Daniels (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-21",
-   "query": "Coral Bay top",
-   "condition": "used",
-   "item": "Coral Bay (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-22",
-   "query": "Claiborne shirt",
-   "condition": "used",
-   "item": "Claiborne (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-23",
-   "query": "Cherokee top",
-   "condition": "used",
-   "item": "Cherokee (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-24",
-   "query": "Cat & Jack",
-   "condition": "used",
-   "item": "Cat & Jack (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
-  },
-  {
-   "id": "br-1201-25",
-   "query": "Covington top",
-   "condition": "used",
-   "item": "Covington (C, Leave behind)",
-   "batch": "brands 12-01",
-   "days": 90
   }
  ]
 }
