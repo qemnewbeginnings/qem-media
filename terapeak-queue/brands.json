@@ -7,6 +7,206 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
+  },
+  {
+   "id": "br-1202-01",
+   "query": "Charles David shoes",
+   "condition": "used",
+   "item": "Charles David (C, Shoes)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-02",
+   "query": "Cobb Hill shoes",
+   "condition": "used",
+   "item": "Cobb Hill (C, Shoes)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-03",
+   "query": "Cuyana bag",
+   "condition": "used",
+   "item": "Cuyana (C, Handbags)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-04",
+   "query": "Charles & Keith bag",
+   "condition": "used",
+   "item": "Charles & Keith (C, Handbags)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-05",
+   "query": "Coccinelle bag",
+   "condition": "used",
+   "item": "Coccinelle (C, Handbags)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-06",
+   "query": "Capezio shoes",
+   "condition": "used",
+   "item": "Capezio (C, Shoes)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-07",
+   "query": "Church's shoes",
+   "condition": "used",
+   "item": "Church's (C, Shoes)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-08",
+   "query": "Common Projects sneakers",
+   "condition": "used",
+   "item": "Common Projects (C, Shoes)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-09",
+   "query": "Colmar jacket",
+   "condition": "used",
+   "item": "Colmar (C, Coats)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-10",
+   "query": "Craghoppers jacket",
+   "condition": "used",
+   "item": "Craghoppers (C, Coats)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-11",
+   "query": "Catalina vintage",
+   "condition": "used",
+   "item": "Catalina (C, Vintage)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-12",
+   "query": "Chalk Line jacket vintage",
+   "condition": "used",
+   "item": "Chalk Line (C, Vintage)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-13",
+   "query": "Chess King vintage",
+   "condition": "used",
+   "item": "Chess King (C, Vintage)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-14",
+   "query": "Carole Little vintage",
+   "condition": "used",
+   "item": "Carole Little (C, Vintage)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-15",
+   "query": "Christopher Blue jeans",
+   "condition": "used",
+   "item": "Christopher Blue (C, Jeans)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-16",
+   "query": "Carlisle collection",
+   "condition": "used",
+   "item": "Carlisle (C, Clothing)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-17",
+   "query": "Chaser t-shirt",
+   "condition": "used",
+   "item": "Chaser (C, Clothing)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-18",
+   "query": "COS sweater",
+   "condition": "used",
+   "item": "COS (C, Clothing)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-19",
+   "query": "Cable & Gauge sweater",
+   "condition": "used",
+   "item": "Cable & Gauge (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-20",
+   "query": "Charlotte Russe",
+   "condition": "used",
+   "item": "Charlotte Russe (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-21",
+   "query": "Candie's",
+   "condition": "used",
+   "item": "Candie's (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-22",
+   "query": "Cotton On",
+   "condition": "used",
+   "item": "Cotton On (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-23",
+   "query": "Cider top",
+   "condition": "used",
+   "item": "Cider (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-24",
+   "query": "Club Room shirt",
+   "condition": "used",
+   "item": "Club Room (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
+  },
+  {
+   "id": "br-1202-25",
+   "query": "Cuddl Duds",
+   "condition": "used",
+   "item": "Cuddl Duds (C, Leave behind)",
+   "batch": "brands 12-02",
+   "days": 90
   }
  ]
 }
