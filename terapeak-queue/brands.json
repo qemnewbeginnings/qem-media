@@ -7,14 +7,6 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
-  },
-  {
-   "id": "br-1202-25",
-   "query": "Cuddl Duds",
-   "condition": "used",
-   "item": "Cuddl Duds (C, Leave behind)",
-   "batch": "brands 12-02",
-   "days": 90
   }
  ]
 }
