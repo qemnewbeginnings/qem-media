@@ -9,30 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1202-09",
-   "query": "Colmar jacket",
-   "condition": "used",
-   "item": "Colmar (C, Coats)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
-   "id": "br-1202-10",
-   "query": "Craghoppers jacket",
-   "condition": "used",
-   "item": "Craghoppers (C, Coats)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
-   "id": "br-1202-11",
-   "query": "Catalina vintage",
-   "condition": "used",
-   "item": "Catalina (C, Vintage)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
    "id": "br-1202-12",
    "query": "Chalk Line jacket vintage",
    "condition": "used",
