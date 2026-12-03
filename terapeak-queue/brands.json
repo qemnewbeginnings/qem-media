@@ -9,30 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1202-06",
-   "query": "Capezio shoes",
-   "condition": "used",
-   "item": "Capezio (C, Shoes)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
-   "id": "br-1202-07",
-   "query": "Church's shoes",
-   "condition": "used",
-   "item": "Church's (C, Shoes)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
-   "id": "br-1202-08",
-   "query": "Common Projects sneakers",
-   "condition": "used",
-   "item": "Common Projects (C, Shoes)",
-   "batch": "brands 12-02",
-   "days": 90
-  },
-  {
    "id": "br-1202-09",
    "query": "Colmar jacket",
    "condition": "used",
