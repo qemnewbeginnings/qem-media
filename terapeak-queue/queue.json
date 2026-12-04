@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "sku": "UNLISTED 3090",
-   "item": "The Game henley sweatshirt XX-Large",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90,
-   "id": "tp-1203-15-t2",
-   "query": "Game Yankees henley",
-   "condition": "used",
-   "firstQuery": "Game Yankees henley",
-   "tries": 2
-  },
-  {
-   "sku": "UNLISTED 3092",
-   "item": "Nike fleece vest XL",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90,
-   "id": "tp-1203-16-t2",
-   "query": "Niketown fleece vest",
-   "condition": "used",
-   "firstQuery": "Niketown fleece vest",
-   "tries": 2
-  },
-  {
    "sku": "UNLISTED 3126",
    "item": "Lacoste polo shirt 8 (3XL)",
    "batch": "Intake 12-03 #2",
@@ -64,6 +42,28 @@
    "query": "Nick Danger puffer",
    "condition": "",
    "firstQuery": "Nick Danger puffer jacket",
+   "tries": 3
+  },
+  {
+   "sku": "UNLISTED 3090",
+   "item": "The Game henley sweatshirt XX-Large",
+   "batch": "Intake 12-03 #2 b",
+   "days": 90,
+   "id": "tp-1203-15-t3",
+   "query": "Game Yankees henley",
+   "condition": "",
+   "firstQuery": "Game Yankees henley",
+   "tries": 3
+  },
+  {
+   "sku": "UNLISTED 3092",
+   "item": "Nike fleece vest XL",
+   "batch": "Intake 12-03 #2 b",
+   "days": 90,
+   "id": "tp-1203-16-t3",
+   "query": "Niketown fleece vest",
+   "condition": "",
+   "firstQuery": "Niketown fleece vest",
    "tries": 3
   }
  ]
