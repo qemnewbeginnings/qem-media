@@ -167,6 +167,61 @@
    "item": "Call It Spring (C, Leave behind)",
    "batch": "brands 12-03",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Chan Luu (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90,
+   "id": "br-1203-01-t2",
+   "query": "Chan Luu",
+   "condition": "used",
+   "firstQuery": "Chan Luu",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Christian Siriano (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90,
+   "id": "br-1203-02-t2",
+   "query": "Christian Siriano",
+   "condition": "used",
+   "firstQuery": "Christian Siriano",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Cav Empt (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90,
+   "id": "br-1203-03-t2",
+   "query": "Cav Empt",
+   "condition": "used",
+   "firstQuery": "Cav Empt",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Cactus Plant Flea Market (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90,
+   "id": "br-1203-04-t2",
+   "query": "Cactus Plant Flea Market",
+   "condition": "used",
+   "firstQuery": "Cactus Plant Flea Market",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Corteiz (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90,
+   "id": "br-1203-05-t2",
+   "query": "Corteiz",
+   "condition": "used",
+   "firstQuery": "Corteiz",
+   "tries": 2
   }
  ]
 }
