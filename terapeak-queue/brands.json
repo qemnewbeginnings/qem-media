@@ -9,22 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1203-06",
-   "query": "C.P. Company jacket",
-   "condition": "used",
-   "item": "C.P. Company (C, Coats)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-07",
-   "query": "Cerruti 1881 jacket",
-   "condition": "used",
-   "item": "Cerruti 1881 (C, Coats)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
    "id": "br-1203-08",
    "query": "Cloudveil jacket",
    "condition": "used",

@@ -1,68 +1,70 @@
 {
  "items": [
   {
-   "id": "tp-1203-15",
-   "query": "Game Yankees henley",
-   "condition": "used",
    "sku": "UNLISTED 3090",
    "item": "The Game henley sweatshirt XX-Large",
    "batch": "Intake 12-03 #2 b",
    "days": 90,
-   "longQuery": "The Game New York Yankees henley sweatshirt vintage"
+   "id": "tp-1203-15-t2",
+   "query": "Game Yankees henley",
+   "condition": "used",
+   "firstQuery": "Game Yankees henley",
+   "tries": 2
   },
   {
-   "id": "tp-1203-16",
-   "query": "Niketown fleece vest",
-   "condition": "used",
    "sku": "UNLISTED 3092",
    "item": "Nike fleece vest XL",
    "batch": "Intake 12-03 #2 b",
    "days": 90,
-   "longQuery": "Nike Niketown Therma-Fit fleece vest red vintage"
+   "id": "tp-1203-16-t2",
+   "query": "Niketown fleece vest",
+   "condition": "used",
+   "firstQuery": "Niketown fleece vest",
+   "tries": 2
   },
   {
    "sku": "UNLISTED 3126",
    "item": "Lacoste polo shirt 8 (3XL)",
    "batch": "Intake 12-03 #2",
    "days": 90,
-   "id": "tp-1203-05r-t2",
-   "query": "Lacoste Heritage 1933 polo",
-   "condition": "used",
+   "id": "tp-1203-05r-t3",
+   "query": "Lacoste Heritage 1933",
+   "condition": "",
    "firstQuery": "Lacoste Heritage 1933 polo",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "UNLISTED 3096",
    "item": "Fever knit jacket XL",
    "batch": "Intake 12-03 #2",
    "days": 90,
-   "id": "tp-1203-10-t2",
-   "query": "Fever leopard sweater jacket",
-   "condition": "used",
+   "id": "tp-1203-10-t3",
+   "query": "Fever leopard sweater",
+   "condition": "",
    "firstQuery": "Fever leopard sweater jacket",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "UNLISTED 3095",
    "item": "Marina Luna Woman sweater top 1X",
    "batch": "Intake 12-03 #2",
    "days": 90,
-   "id": "tp-1203-11-t2",
-   "query": "Marina Luna floral sweater",
-   "condition": "used",
+   "id": "tp-1203-11-t3",
+   "query": "Marina Luna floral",
+   "condition": "",
    "firstQuery": "Marina Luna floral sweater",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "UNLISTED 3094",
    "item": "Nick Danger hooded puffer jacket XL",
    "batch": "Intake 12-03 #2 b",
    "days": 90,
-   "id": "tp-1203-14-t2",
-   "query": "Nick Danger puffer jacket",
-   "condition": "used",
+   "id": "tp-1203-14-t3",
+   "query": "Nick Danger puffer",
+   "condition": "",
    "firstQuery": "Nick Danger puffer jacket",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
