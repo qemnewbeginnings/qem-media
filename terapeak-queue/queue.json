@@ -1,139 +1,153 @@
 {
- "items": [
-  {
-   "id": "tp-1203-02",
-   "query": "Pronto Uomo striped dress shirt 2X",
-   "condition": "used",
-   "sku": "UNLISTED 3119",
-   "item": "Pronto Uomo dress shirt 2X",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-03",
-   "query": "Jordan Jumpman sleeveless tank jersey black grey",
-   "condition": "used",
-   "sku": "K26-016",
-   "item": "Jordan basketball tank XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-04",
-   "query": "Ruff Ryders Dirty Denim long sleeve shirt Ryde or Die",
-   "condition": "used",
-   "sku": "UNLISTED 3127",
-   "item": "Ruff Ryders long sleeve tee XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-05",
-   "query": "Lacoste Heritage 1933 black pique polo size 8",
-   "condition": "used",
-   "sku": "UNLISTED 3126",
-   "item": "Lacoste polo shirt 8 (3XL)",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-06",
-   "query": "Polo Ralph Lauren Interlock shirt neon yellow XL NWT",
-   "condition": "new",
-   "sku": "K26-017",
-   "item": "Polo Ralph Lauren polo shirt XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-07",
-   "query": "Polo Ralph Lauren lavender pique polo XXL",
-   "condition": "used",
-   "sku": "UNLISTED 3121",
-   "item": "Polo by Ralph Lauren polo shirt XXL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-08",
-   "query": "Majestic Cardinals #9 mesh batting practice jersey made in USA",
-   "condition": "used",
-   "sku": "UNLISTED 3112",
-   "item": "Majestic baseball jersey XL (sheet; tag folded)",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-09",
-   "query": "Kasper royal blue satin tie neck sleeveless blouse XL NWT",
-   "condition": "new",
-   "sku": "UNLISTED 3097",
-   "item": "Kasper blouse XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-10",
-   "query": "Fever leopard knit zip front sweater jacket XL",
-   "condition": "used",
-   "sku": "UNLISTED 3096",
-   "item": "Fever knit jacket XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-11",
-   "query": "Marina Luna Woman floral knit sweater top 1X",
-   "condition": "used",
-   "sku": "UNLISTED 3095",
-   "item": "Marina Luna Woman sweater top 1X",
-   "batch": "Intake 12-03 #2",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-12",
-   "query": "Premise Studio yellow cardigan XL",
-   "condition": "used",
-   "sku": "UNLISTED 3099",
-   "item": "Premise Studio cardigan XL",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-13",
-   "query": "Polo Jeans Co Ralph Lauren hockey jersey shirt XXL",
-   "condition": "used",
-   "sku": "UNLISTED 3093",
-   "item": "Polo Jeans Co Ralph Lauren hockey jersey shirt XXL",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-14",
-   "query": "Nick Danger hooded puffer jacket sweater sleeves XL",
-   "condition": "used",
-   "sku": "UNLISTED 3094",
-   "item": "Nick Danger hooded puffer jacket XL",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-15",
-   "query": "The Game New York Yankees henley sweatshirt vintage",
-   "condition": "used",
-   "sku": "UNLISTED 3090",
-   "item": "The Game henley sweatshirt XX-Large",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1203-16",
-   "query": "Nike Niketown Therma-Fit fleece vest red vintage",
-   "condition": "used",
-   "sku": "UNLISTED 3092",
-   "item": "Nike fleece vest XL",
-   "batch": "Intake 12-03 #2 b",
-   "days": 90
-  }
- ]
+  "items": [
+    {
+      "id": "tp-1203-02",
+      "query": "Pronto Uomo striped dress shirt",
+      "condition": "used",
+      "sku": "UNLISTED 3119",
+      "item": "Pronto Uomo dress shirt 2X",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Pronto Uomo striped dress shirt 2X"
+    },
+    {
+      "id": "tp-1203-03",
+      "query": "Jordan Jumpman sleeveless tank jersey black grey",
+      "condition": "used",
+      "sku": "K26-016",
+      "item": "Jordan basketball tank XL",
+      "batch": "Intake 12-03 #2",
+      "days": 90
+    },
+    {
+      "id": "tp-1203-04r",
+      "query": "Ruff Ryders shirt",
+      "condition": "used",
+      "sku": "UNLISTED 3127",
+      "item": "Ruff Ryders long sleeve tee XL",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Ruff Ryders Dirty Denim long sleeve shirt Ryde or Die"
+    },
+    {
+      "id": "tp-1203-05r",
+      "query": "Lacoste Heritage 1933 polo",
+      "condition": "used",
+      "sku": "UNLISTED 3126",
+      "item": "Lacoste polo shirt 8 (3XL)",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Lacoste Heritage 1933 black pique polo size 8"
+    },
+    {
+      "id": "tp-1203-06r",
+      "query": "Ralph Lauren interlock shirt",
+      "condition": "new",
+      "sku": "K26-017",
+      "item": "Polo Ralph Lauren polo shirt XL",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Polo Ralph Lauren Interlock shirt neon yellow XL NWT"
+    },
+    {
+      "id": "tp-1203-07r",
+      "query": "Ralph Lauren lavender polo",
+      "condition": "used",
+      "sku": "UNLISTED 3121",
+      "item": "Polo by Ralph Lauren polo shirt XXL",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Polo Ralph Lauren lavender pique polo XXL"
+    },
+    {
+      "id": "tp-1203-08",
+      "query": "Majestic Cardinals batting practice jersey",
+      "condition": "used",
+      "sku": "UNLISTED 3112",
+      "item": "Majestic baseball jersey XL (sheet; tag folded)",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Majestic Cardinals #9 mesh batting practice jersey made in USA"
+    },
+    {
+      "id": "tp-1203-09",
+      "query": "Kasper tie neck blouse",
+      "condition": "new",
+      "sku": "UNLISTED 3097",
+      "item": "Kasper blouse XL",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Kasper royal blue satin tie neck sleeveless blouse XL NWT"
+    },
+    {
+      "id": "tp-1203-10",
+      "query": "Fever leopard sweater jacket",
+      "condition": "used",
+      "sku": "UNLISTED 3096",
+      "item": "Fever knit jacket XL",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Fever leopard knit zip front sweater jacket XL"
+    },
+    {
+      "id": "tp-1203-11",
+      "query": "Marina Luna floral sweater",
+      "condition": "used",
+      "sku": "UNLISTED 3095",
+      "item": "Marina Luna Woman sweater top 1X",
+      "batch": "Intake 12-03 #2",
+      "days": 90,
+      "longQuery": "Marina Luna Woman floral knit sweater top 1X"
+    },
+    {
+      "id": "tp-1203-12",
+      "query": "Premise Studio cardigan",
+      "condition": "used",
+      "sku": "UNLISTED 3099",
+      "item": "Premise Studio cardigan XL",
+      "batch": "Intake 12-03 #2 b",
+      "days": 90,
+      "longQuery": "Premise Studio yellow cardigan XL"
+    },
+    {
+      "id": "tp-1203-13",
+      "query": "Polo Jeans hockey jersey",
+      "condition": "used",
+      "sku": "UNLISTED 3093",
+      "item": "Polo Jeans Co Ralph Lauren hockey jersey shirt XXL",
+      "batch": "Intake 12-03 #2 b",
+      "days": 90,
+      "longQuery": "Polo Jeans Co Ralph Lauren hockey jersey shirt XXL"
+    },
+    {
+      "id": "tp-1203-14",
+      "query": "Nick Danger puffer jacket",
+      "condition": "used",
+      "sku": "UNLISTED 3094",
+      "item": "Nick Danger hooded puffer jacket XL",
+      "batch": "Intake 12-03 #2 b",
+      "days": 90,
+      "longQuery": "Nick Danger hooded puffer jacket sweater sleeves XL"
+    },
+    {
+      "id": "tp-1203-15",
+      "query": "Game Yankees henley",
+      "condition": "used",
+      "sku": "UNLISTED 3090",
+      "item": "The Game henley sweatshirt XX-Large",
+      "batch": "Intake 12-03 #2 b",
+      "days": 90,
+      "longQuery": "The Game New York Yankees henley sweatshirt vintage"
+    },
+    {
+      "id": "tp-1203-16",
+      "query": "Niketown fleece vest",
+      "condition": "used",
+      "sku": "UNLISTED 3092",
+      "item": "Nike fleece vest XL",
+      "batch": "Intake 12-03 #2 b",
+      "days": 90,
+      "longQuery": "Nike Niketown Therma-Fit fleece vest red vintage"
+    }
+  ]
 }
