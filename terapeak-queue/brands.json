@@ -9,46 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1203-01",
-   "query": "Chan Luu",
-   "condition": "used",
-   "item": "Chan Luu (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-02",
-   "query": "Christian Siriano",
-   "condition": "used",
-   "item": "Christian Siriano (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-03",
-   "query": "Cav Empt",
-   "condition": "used",
-   "item": "Cav Empt (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-04",
-   "query": "Cactus Plant Flea Market",
-   "condition": "used",
-   "item": "Cactus Plant Flea Market (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-05",
-   "query": "Corteiz",
-   "condition": "used",
-   "item": "Corteiz (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
    "id": "br-1203-06",
    "query": "C.P. Company jacket",
    "condition": "used",
