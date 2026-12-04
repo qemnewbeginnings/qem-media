@@ -7,6 +7,206 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
+  },
+  {
+   "id": "br-1203-01",
+   "query": "Chan Luu",
+   "condition": "used",
+   "item": "Chan Luu (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-02",
+   "query": "Christian Siriano",
+   "condition": "used",
+   "item": "Christian Siriano (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-03",
+   "query": "Cav Empt",
+   "condition": "used",
+   "item": "Cav Empt (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-04",
+   "query": "Cactus Plant Flea Market",
+   "condition": "used",
+   "item": "Cactus Plant Flea Market (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-05",
+   "query": "Corteiz",
+   "condition": "used",
+   "item": "Corteiz (C, Clothing)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-06",
+   "query": "C.P. Company jacket",
+   "condition": "used",
+   "item": "C.P. Company (C, Coats)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-07",
+   "query": "Cerruti 1881 jacket",
+   "condition": "used",
+   "item": "Cerruti 1881 (C, Coats)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-08",
+   "query": "Cloudveil jacket",
+   "condition": "used",
+   "item": "Cloudveil (C, Coats)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-09",
+   "query": "Cariuma shoes",
+   "condition": "used",
+   "item": "Cariuma (C, Shoes)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-10",
+   "query": "Cesare Paciotti shoes",
+   "condition": "used",
+   "item": "Cesare Paciotti (C, Shoes)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-11",
+   "query": "Car Shoe shoes",
+   "condition": "used",
+   "item": "Car Shoe (C, Shoes)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-12",
+   "query": "Chala bag",
+   "condition": "used",
+   "item": "Chala (C, Handbags)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-13",
+   "query": "Campomaggi bag",
+   "condition": "used",
+   "item": "Campomaggi (C, Handbags)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-14",
+   "query": "Carlos Falchi bag",
+   "condition": "used",
+   "item": "Carlos Falchi (C, Handbags)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-15",
+   "query": "Cacharel vintage",
+   "condition": "used",
+   "item": "Cacharel (C, Vintage)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-16",
+   "query": "Coca-Cola vintage",
+   "condition": "used",
+   "item": "Coca-Cola (C, Vintage)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-17",
+   "query": "Chic by H.I.S. jeans",
+   "condition": "used",
+   "item": "Chic by H.I.S. (C, Jeans)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-18",
+   "query": "Cello Jeans jeans",
+   "condition": "used",
+   "item": "Cello Jeans (C, Jeans)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-19",
+   "query": "Colsie",
+   "condition": "used",
+   "item": "Colsie (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-20",
+   "query": "Cloud Island",
+   "condition": "used",
+   "item": "Cloud Island (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-21",
+   "query": "Coofandy",
+   "condition": "used",
+   "item": "Coofandy (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-22",
+   "query": "C9 by Champion",
+   "condition": "used",
+   "item": "C9 by Champion (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-23",
+   "query": "Canyon River Blues",
+   "condition": "used",
+   "item": "Canyon River Blues (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-24",
+   "query": "Celebrity Pink",
+   "condition": "used",
+   "item": "Celebrity Pink (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
+  },
+  {
+   "id": "br-1203-25",
+   "query": "Call It Spring",
+   "condition": "used",
+   "item": "Call It Spring (C, Leave behind)",
+   "batch": "brands 12-03",
+   "days": 90
   }
  ]
 }
