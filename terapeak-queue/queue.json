@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1203-06r",
-   "query": "Ralph Lauren interlock shirt",
-   "condition": "new",
-   "sku": "K26-017",
-   "item": "Polo Ralph Lauren polo shirt XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90,
-   "longQuery": "Polo Ralph Lauren Interlock shirt neon yellow XL NWT"
-  },
-  {
-   "id": "tp-1203-07r",
-   "query": "Ralph Lauren lavender polo",
-   "condition": "used",
-   "sku": "UNLISTED 3121",
-   "item": "Polo by Ralph Lauren polo shirt XXL",
-   "batch": "Intake 12-03 #2",
-   "days": 90,
-   "longQuery": "Polo Ralph Lauren lavender pique polo XXL"
-  },
-  {
-   "id": "tp-1203-08",
-   "query": "Majestic Cardinals batting practice jersey",
-   "condition": "used",
-   "sku": "UNLISTED 3112",
-   "item": "Majestic baseball jersey XL (sheet; tag folded)",
-   "batch": "Intake 12-03 #2",
-   "days": 90,
-   "longQuery": "Majestic Cardinals #9 mesh batting practice jersey made in USA"
-  },
-  {
-   "id": "tp-1203-09",
-   "query": "Kasper tie neck blouse",
-   "condition": "new",
-   "sku": "UNLISTED 3097",
-   "item": "Kasper blouse XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90,
-   "longQuery": "Kasper royal blue satin tie neck sleeveless blouse XL NWT"
-  },
-  {
-   "id": "tp-1203-10",
-   "query": "Fever leopard sweater jacket",
-   "condition": "used",
-   "sku": "UNLISTED 3096",
-   "item": "Fever knit jacket XL",
-   "batch": "Intake 12-03 #2",
-   "days": 90,
-   "longQuery": "Fever leopard knit zip front sweater jacket XL"
-  },
-  {
    "id": "tp-1203-11",
    "query": "Marina Luna floral sweater",
    "condition": "used",
