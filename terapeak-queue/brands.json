@@ -7,17 +7,6 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Chan Luu (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-01-t4",
-   "query": "Chan Luu",
-   "condition": "",
-   "firstQuery": "Chan Luu",
-   "tries": 4
   }
  ]
 }
