@@ -21,6 +21,17 @@
    "condition": "",
    "firstQuery": "Niketown fleece vest",
    "tries": 4
+  },
+  {
+   "sku": "UNLISTED 3119",
+   "item": "Pronto Uomo dress shirt 2X",
+   "batch": "Intake 12-03 #2",
+   "days": 90,
+   "id": "tp-1203-02-t2",
+   "query": "Pronto Uomo striped dress",
+   "condition": "used",
+   "firstQuery": "Pronto Uomo striped dress shirt 2X",
+   "tries": 2
   }
  ]
 }
