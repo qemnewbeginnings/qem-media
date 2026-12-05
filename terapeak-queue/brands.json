@@ -9,203 +9,147 @@
    "days": 90
   },
   {
-   "id": "br-1203-08",
-   "query": "Cloudveil jacket",
-   "condition": "used",
-   "item": "Cloudveil (C, Coats)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-09",
-   "query": "Cariuma shoes",
-   "condition": "used",
+   "sku": "",
    "item": "Cariuma (C, Shoes)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-09-t2",
+   "query": "Cariuma shoes",
+   "condition": "used",
+   "firstQuery": "Cariuma shoes",
+   "tries": 2
   },
   {
-   "id": "br-1203-10",
-   "query": "Cesare Paciotti shoes",
-   "condition": "used",
-   "item": "Cesare Paciotti (C, Shoes)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-11",
-   "query": "Car Shoe shoes",
-   "condition": "used",
+   "sku": "",
    "item": "Car Shoe (C, Shoes)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-11-t2",
+   "query": "Car Shoe shoes",
+   "condition": "used",
+   "firstQuery": "Car Shoe shoes",
+   "tries": 2
   },
   {
-   "id": "br-1203-12",
-   "query": "Chala bag",
-   "condition": "used",
+   "sku": "",
    "item": "Chala (C, Handbags)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-12-t2",
+   "query": "Chala bag",
+   "condition": "used",
+   "firstQuery": "Chala bag",
+   "tries": 2
   },
   {
-   "id": "br-1203-13",
-   "query": "Campomaggi bag",
-   "condition": "used",
-   "item": "Campomaggi (C, Handbags)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-14",
-   "query": "Carlos Falchi bag",
-   "condition": "used",
+   "sku": "",
    "item": "Carlos Falchi (C, Handbags)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-14-t2",
+   "query": "Carlos Falchi bag",
+   "condition": "used",
+   "firstQuery": "Carlos Falchi bag",
+   "tries": 2
   },
   {
-   "id": "br-1203-15",
-   "query": "Cacharel vintage",
-   "condition": "used",
+   "sku": "",
    "item": "Cacharel (C, Vintage)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-15-t2",
+   "query": "Cacharel vintage",
+   "condition": "used",
+   "firstQuery": "Cacharel vintage",
+   "tries": 2
   },
   {
-   "id": "br-1203-16",
-   "query": "Coca-Cola vintage",
-   "condition": "used",
-   "item": "Coca-Cola (C, Vintage)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-17",
-   "query": "Chic by H.I.S. jeans",
-   "condition": "used",
+   "sku": "",
    "item": "Chic by H.I.S. (C, Jeans)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-17-t2",
+   "query": "Chic by H.I.S. jeans",
+   "condition": "used",
+   "firstQuery": "Chic by H.I.S. jeans",
+   "tries": 2
   },
   {
-   "id": "br-1203-18",
-   "query": "Cello Jeans jeans",
-   "condition": "used",
-   "item": "Cello Jeans (C, Jeans)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-19",
-   "query": "Colsie",
-   "condition": "used",
+   "sku": "",
    "item": "Colsie (C, Leave behind)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-19-t2",
+   "query": "Colsie",
+   "condition": "used",
+   "firstQuery": "Colsie",
+   "tries": 2
   },
   {
-   "id": "br-1203-20",
-   "query": "Cloud Island",
-   "condition": "used",
-   "item": "Cloud Island (C, Leave behind)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-21",
-   "query": "Coofandy",
-   "condition": "used",
+   "sku": "",
    "item": "Coofandy (C, Leave behind)",
    "batch": "brands 12-03",
-   "days": 90
+   "days": 90,
+   "id": "br-1203-21-t2",
+   "query": "Coofandy",
+   "condition": "used",
+   "firstQuery": "Coofandy",
+   "tries": 2
   },
   {
-   "id": "br-1203-22",
-   "query": "C9 by Champion",
-   "condition": "used",
-   "item": "C9 by Champion (C, Leave behind)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-23",
-   "query": "Canyon River Blues",
-   "condition": "used",
+   "sku": "",
    "item": "Canyon River Blues (C, Leave behind)",
    "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-24",
-   "query": "Celebrity Pink",
+   "days": 90,
+   "id": "br-1203-23-t2",
+   "query": "Canyon River Blues",
    "condition": "used",
-   "item": "Celebrity Pink (C, Leave behind)",
-   "batch": "brands 12-03",
-   "days": 90
-  },
-  {
-   "id": "br-1203-25",
-   "query": "Call It Spring",
-   "condition": "used",
-   "item": "Call It Spring (C, Leave behind)",
-   "batch": "brands 12-03",
-   "days": 90
+   "firstQuery": "Canyon River Blues",
+   "tries": 2
   },
   {
    "sku": "",
    "item": "Chan Luu (C, Clothing)",
    "batch": "brands 12-03",
    "days": 90,
-   "id": "br-1203-01-t2",
+   "id": "br-1203-01-t3",
    "query": "Chan Luu",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Chan Luu",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Christian Siriano (C, Clothing)",
    "batch": "brands 12-03",
    "days": 90,
-   "id": "br-1203-02-t2",
+   "id": "br-1203-02-t3",
    "query": "Christian Siriano",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Christian Siriano",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Cav Empt (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-03-t2",
-   "query": "Cav Empt",
-   "condition": "used",
-   "firstQuery": "Cav Empt",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Cactus Plant Flea Market (C, Clothing)",
    "batch": "brands 12-03",
    "days": 90,
-   "id": "br-1203-04-t2",
-   "query": "Cactus Plant Flea Market",
-   "condition": "used",
+   "id": "br-1203-04-t3",
+   "query": "Cactus Plant Flea",
+   "condition": "",
    "firstQuery": "Cactus Plant Flea Market",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Corteiz (C, Clothing)",
    "batch": "brands 12-03",
    "days": 90,
-   "id": "br-1203-05-t2",
+   "id": "br-1203-05-t3",
    "query": "Corteiz",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Corteiz",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
