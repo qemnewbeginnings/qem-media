@@ -13,44 +13,11 @@
    "item": "Chan Luu (C, Clothing)",
    "batch": "brands 12-03",
    "days": 90,
-   "id": "br-1203-01-t3",
+   "id": "br-1203-01-t4",
    "query": "Chan Luu",
    "condition": "",
    "firstQuery": "Chan Luu",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Christian Siriano (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-02-t3",
-   "query": "Christian Siriano",
-   "condition": "",
-   "firstQuery": "Christian Siriano",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Cactus Plant Flea Market (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-04-t3",
-   "query": "Cactus Plant Flea",
-   "condition": "",
-   "firstQuery": "Cactus Plant Flea Market",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Corteiz (C, Clothing)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-05-t3",
-   "query": "Corteiz",
-   "condition": "",
-   "firstQuery": "Corteiz",
-   "tries": 3
+   "tries": 4
   }
  ]
 }
