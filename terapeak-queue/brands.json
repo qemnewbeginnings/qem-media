@@ -10,17 +10,6 @@
   },
   {
    "sku": "",
-   "item": "Cariuma (C, Shoes)",
-   "batch": "brands 12-03",
-   "days": 90,
-   "id": "br-1203-09-t2",
-   "query": "Cariuma shoes",
-   "condition": "used",
-   "firstQuery": "Cariuma shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Car Shoe (C, Shoes)",
    "batch": "brands 12-03",
    "days": 90,
