@@ -1,3 +1,21 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "tp-1205-pc01",
+   "query": "Jordan 12 Eastside Golf",
+   "condition": "new",
+   "sku": "",
+   "item": "Eastside Golf x Air Jordan 12 Retro SP Out the Mud DV1758-108, men's 6, unworn with box; D price check 12-05 3:01pm",
+   "batch": "Price check 12-05 3:01pm",
+   "days": 90
+  },
+  {
+   "id": "tp-1205-pc02",
+   "query": "DV1758-108",
+   "condition": "",
+   "item": "Same shoe by style number (any condition, all sizes); D price check 12-05 3:01pm",
+   "batch": "Price check 12-05 3:01pm",
+   "days": 90
+  }
+ ]
 }
