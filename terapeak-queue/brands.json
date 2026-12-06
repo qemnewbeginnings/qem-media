@@ -9,62 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1205-08",
-   "query": "Christopher Raeburn jacket",
-   "condition": "used",
-   "item": "Christopher Raeburn (C, Coats)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-09",
-   "query": "Crockett & Jones shoes",
-   "condition": "used",
-   "item": "Crockett & Jones (C, Shoes)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-10",
-   "query": "Caterpillar shoes",
-   "condition": "used",
-   "item": "Caterpillar (C, Shoes)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-11",
-   "query": "Clergerie shoes",
-   "condition": "used",
-   "item": "Clergerie (C, Shoes)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-12",
-   "query": "The Cambridge Satchel Company bag",
-   "condition": "used",
-   "item": "The Cambridge Satchel Company (C, Handbags)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-13",
-   "query": "Cromia bag",
-   "condition": "used",
-   "item": "Cromia (C, Handbags)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-14",
-   "query": "Cleo & Patek bag",
-   "condition": "used",
-   "item": "Cleo & Patek (C, Handbags)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
    "id": "br-1205-15",
    "query": "Charles Jourdan vintage",
    "condition": "used",
