@@ -9,62 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1205-01",
-   "query": "Craig Green",
-   "condition": "used",
-   "item": "Craig Green (C, Clothing)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-02",
-   "query": "Cecilie Bahnsen",
-   "condition": "used",
-   "item": "Cecilie Bahnsen (C, Clothing)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-03",
-   "query": "Chalayan",
-   "condition": "used",
-   "item": "Chalayan (C, Clothing)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-04",
-   "query": "Canali",
-   "condition": "used",
-   "item": "Canali (C, Clothing)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-05",
-   "query": "Camilla",
-   "condition": "used",
-   "item": "Camilla (C, Clothing)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-06",
-   "query": "Centigrade jacket",
-   "condition": "used",
-   "item": "Centigrade (C, Coats)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-07",
-   "query": "Claude Montana jacket",
-   "condition": "used",
-   "item": "Claude Montana (C, Coats)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
    "id": "br-1205-08",
    "query": "Christopher Raeburn jacket",
    "condition": "used",
