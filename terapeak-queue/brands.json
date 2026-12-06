@@ -7,30 +7,6 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
-  },
-  {
-   "id": "br-1205-23",
-   "query": "Chantilly Place",
-   "condition": "used",
-   "item": "Chantilly Place (C, Leave behind)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-24",
-   "query": "Chelsea & Violet",
-   "condition": "used",
-   "item": "Chelsea & Violet (C, Leave behind)",
-   "batch": "brands 12-05",
-   "days": 90
-  },
-  {
-   "id": "br-1205-25",
-   "query": "Class Club",
-   "condition": "used",
-   "item": "Class Club (C, Leave behind)",
-   "batch": "brands 12-05",
-   "days": 90
   }
  ]
 }
