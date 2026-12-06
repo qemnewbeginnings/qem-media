@@ -7,6 +7,206 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
+  },
+  {
+   "id": "br-1205-01",
+   "query": "Craig Green",
+   "condition": "used",
+   "item": "Craig Green (C, Clothing)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-02",
+   "query": "Cecilie Bahnsen",
+   "condition": "used",
+   "item": "Cecilie Bahnsen (C, Clothing)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-03",
+   "query": "Chalayan",
+   "condition": "used",
+   "item": "Chalayan (C, Clothing)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-04",
+   "query": "Canali",
+   "condition": "used",
+   "item": "Canali (C, Clothing)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-05",
+   "query": "Camilla",
+   "condition": "used",
+   "item": "Camilla (C, Clothing)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-06",
+   "query": "Centigrade jacket",
+   "condition": "used",
+   "item": "Centigrade (C, Coats)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-07",
+   "query": "Claude Montana jacket",
+   "condition": "used",
+   "item": "Claude Montana (C, Coats)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-08",
+   "query": "Christopher Raeburn jacket",
+   "condition": "used",
+   "item": "Christopher Raeburn (C, Coats)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-09",
+   "query": "Crockett & Jones shoes",
+   "condition": "used",
+   "item": "Crockett & Jones (C, Shoes)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-10",
+   "query": "Caterpillar shoes",
+   "condition": "used",
+   "item": "Caterpillar (C, Shoes)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-11",
+   "query": "Clergerie shoes",
+   "condition": "used",
+   "item": "Clergerie (C, Shoes)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-12",
+   "query": "The Cambridge Satchel Company bag",
+   "condition": "used",
+   "item": "The Cambridge Satchel Company (C, Handbags)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-13",
+   "query": "Cromia bag",
+   "condition": "used",
+   "item": "Cromia (C, Handbags)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-14",
+   "query": "Cleo & Patek bag",
+   "condition": "used",
+   "item": "Cleo & Patek (C, Handbags)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-15",
+   "query": "Charles Jourdan vintage",
+   "condition": "used",
+   "item": "Charles Jourdan (C, Vintage)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-16",
+   "query": "Cyrk vintage",
+   "condition": "used",
+   "item": "Cyrk (C, Vintage)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-17",
+   "query": "CJ by Cookie Johnson jeans",
+   "condition": "used",
+   "item": "CJ by Cookie Johnson (C, Jeans)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-18",
+   "query": "Cambio jeans",
+   "condition": "used",
+   "item": "Cambio (C, Jeans)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-19",
+   "query": "Calia",
+   "condition": "used",
+   "item": "Calia (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-20",
+   "query": "Cacique",
+   "condition": "used",
+   "item": "Cacique (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-21",
+   "query": "Cabernet",
+   "condition": "used",
+   "item": "Cabernet (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-22",
+   "query": "Cezanne",
+   "condition": "used",
+   "item": "Cezanne (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-23",
+   "query": "Chantilly Place",
+   "condition": "used",
+   "item": "Chantilly Place (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-24",
+   "query": "Chelsea & Violet",
+   "condition": "used",
+   "item": "Chelsea & Violet (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
+  },
+  {
+   "id": "br-1205-25",
+   "query": "Class Club",
+   "condition": "used",
+   "item": "Class Club (C, Leave behind)",
+   "batch": "brands 12-05",
+   "days": 90
   }
  ]
 }
