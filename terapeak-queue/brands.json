@@ -9,22 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1206-06",
-   "query": "Dubarry Galway boots",
-   "condition": "used",
-   "item": "Dubarry (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-07",
-   "query": "Dear Frances shoes",
-   "condition": "used",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
    "id": "br-1206-08",
    "query": "Dansko clogs",
    "condition": "used",
@@ -167,6 +151,17 @@
    "item": "Dana Buchman (D, Leave behind)",
    "batch": "D video picks 12-06",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90,
+   "id": "br-1206-07-t2",
+   "query": "Dear Frances shoes",
+   "condition": "used",
+   "firstQuery": "Dear Frances shoes",
+   "tries": 2
   }
  ]
 }
