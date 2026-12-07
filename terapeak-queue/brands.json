@@ -9,62 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1206-14",
-   "query": "Driftwood jeans",
-   "condition": "used",
-   "item": "Driftwood (D, Jeans)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-15",
-   "query": "Del Forte jeans",
-   "condition": "used",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-16",
-   "query": "Diesel jeans",
-   "condition": "used",
-   "item": "Diesel (D, Jeans)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-17",
-   "query": "DL1961 jeans",
-   "condition": "used",
-   "item": "DL1961 (D, Jeans)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-18",
-   "query": "Driza-Bone coat",
-   "condition": "used",
-   "item": "Driza-Bone (D, Coats)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-19",
-   "query": "Deadwood leather jacket",
-   "condition": "used",
-   "item": "Deadwood (D, Coats)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-20",
-   "query": "Duluth Trading jacket",
-   "condition": "used",
-   "item": "Duluth Trading (D, Coats)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
    "id": "br-1206-21",
    "query": "Dressbarn dress",
    "condition": "used",
@@ -113,6 +57,17 @@
    "query": "Dear Frances shoes",
    "condition": "used",
    "firstQuery": "Dear Frances shoes",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "D video picks 12-06",
+   "days": 90,
+   "id": "br-1206-15-t2",
+   "query": "Del Forte jeans",
+   "condition": "used",
+   "firstQuery": "Del Forte jeans",
    "tries": 2
   }
  ]
