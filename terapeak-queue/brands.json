@@ -9,46 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1206-01",
-   "query": "Dosa",
-   "condition": "used",
-   "item": "Dosa (D, Clothing)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-02",
-   "query": "Dehen 1920 sweater",
-   "condition": "used",
-   "item": "Dehen 1920 (D, Clothing)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-03",
-   "query": "Drumohr cashmere sweater",
-   "condition": "used",
-   "item": "Drumohr (D, Clothing)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-04",
-   "query": "Dries Van Noten shirt",
-   "condition": "used",
-   "item": "Dries Van Noten (D, Clothing)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-05",
-   "query": "Duckfeet shoes",
-   "condition": "used",
-   "item": "Duckfeet (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
    "id": "br-1206-06",
    "query": "Dubarry Galway boots",
    "condition": "used",
