@@ -9,54 +9,6 @@
    "days": 90
   },
   {
-   "id": "br-1206-08",
-   "query": "Dansko clogs",
-   "condition": "used",
-   "item": "Dansko (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-09",
-   "query": "Dr. Martens boots",
-   "condition": "used",
-   "item": "Dr. Martens (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-10",
-   "query": "Danse Lente bag",
-   "condition": "used",
-   "item": "Danse Lente (D, Handbags)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-11",
-   "query": "Desmo bag",
-   "condition": "used",
-   "item": "Desmo (D, Handbags)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-12",
-   "query": "Dooney & Bourke bag",
-   "condition": "used",
-   "item": "Dooney & Bourke (D, Handbags)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
-   "id": "br-1206-13",
-   "query": "Dagne Dover bag",
-   "condition": "used",
-   "item": "Dagne Dover (D, Handbags)",
-   "batch": "D video picks 12-06",
-   "days": 90
-  },
-  {
    "id": "br-1206-14",
    "query": "Driftwood jeans",
    "condition": "used",
