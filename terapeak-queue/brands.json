@@ -1,35 +1,26 @@
 {
  "items": [
   {
-   "id": "br-1130-14-t2",
-   "query": "Croft & Barrow jeans",
-   "condition": "used",
-   "item": "Croft & Barrow (C, Leave behind)",
-   "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90,
-   "tries": 2
-  },
-  {
    "sku": "",
    "item": "Dear Frances (D, Shoes)",
    "batch": "D video picks 12-06",
    "days": 90,
-   "id": "br-1206-07-t2",
+   "id": "br-1206-07-t3",
    "query": "Dear Frances shoes",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Dear Frances shoes",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Del Forte Denim (D, Jeans)",
    "batch": "D video picks 12-06",
    "days": 90,
-   "id": "br-1206-15-t2",
+   "id": "br-1206-15-t3",
    "query": "Del Forte jeans",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Del Forte jeans",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
