@@ -1,12 +1,13 @@
 {
  "items": [
   {
-   "id": "br-1130-14",
+   "id": "br-1130-14-t2",
    "query": "Croft & Barrow jeans",
    "condition": "used",
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
-   "days": 90
+   "days": 90,
+   "tries": 2
   },
   {
    "id": "br-1206-21",
