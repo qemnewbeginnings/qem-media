@@ -2,17 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90,
-   "id": "br-1206-07-t3",
-   "query": "Dear Frances shoes",
-   "condition": "",
-   "firstQuery": "Dear Frances shoes",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Del Forte Denim (D, Jeans)",
    "batch": "D video picks 12-06",
    "days": 90,
@@ -21,6 +10,17 @@
    "condition": "",
    "firstQuery": "Del Forte jeans",
    "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90,
+   "id": "br-1206-07-t4",
+   "query": "Dear Frances shoes",
+   "condition": "",
+   "firstQuery": "Dear Frances shoes",
+   "tries": 4
   }
  ]
 }
