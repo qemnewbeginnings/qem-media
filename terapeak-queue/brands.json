@@ -7,6 +7,206 @@
    "item": "Croft & Barrow (C, Leave behind)",
    "batch": "brands 11-30 (C picks re-queue + new)",
    "days": 90
+  },
+  {
+   "id": "br-1206-01",
+   "query": "Dosa",
+   "condition": "used",
+   "item": "Dosa (D, Clothing)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-02",
+   "query": "Dehen 1920 sweater",
+   "condition": "used",
+   "item": "Dehen 1920 (D, Clothing)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-03",
+   "query": "Drumohr cashmere sweater",
+   "condition": "used",
+   "item": "Drumohr (D, Clothing)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-04",
+   "query": "Dries Van Noten shirt",
+   "condition": "used",
+   "item": "Dries Van Noten (D, Clothing)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-05",
+   "query": "Duckfeet shoes",
+   "condition": "used",
+   "item": "Duckfeet (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-06",
+   "query": "Dubarry Galway boots",
+   "condition": "used",
+   "item": "Dubarry (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-07",
+   "query": "Dear Frances shoes",
+   "condition": "used",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-08",
+   "query": "Dansko clogs",
+   "condition": "used",
+   "item": "Dansko (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-09",
+   "query": "Dr. Martens boots",
+   "condition": "used",
+   "item": "Dr. Martens (D, Shoes)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-10",
+   "query": "Danse Lente bag",
+   "condition": "used",
+   "item": "Danse Lente (D, Handbags)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-11",
+   "query": "Desmo bag",
+   "condition": "used",
+   "item": "Desmo (D, Handbags)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-12",
+   "query": "Dooney & Bourke bag",
+   "condition": "used",
+   "item": "Dooney & Bourke (D, Handbags)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-13",
+   "query": "Dagne Dover bag",
+   "condition": "used",
+   "item": "Dagne Dover (D, Handbags)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-14",
+   "query": "Driftwood jeans",
+   "condition": "used",
+   "item": "Driftwood (D, Jeans)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-15",
+   "query": "Del Forte jeans",
+   "condition": "used",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-16",
+   "query": "Diesel jeans",
+   "condition": "used",
+   "item": "Diesel (D, Jeans)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-17",
+   "query": "DL1961 jeans",
+   "condition": "used",
+   "item": "DL1961 (D, Jeans)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-18",
+   "query": "Driza-Bone coat",
+   "condition": "used",
+   "item": "Driza-Bone (D, Coats)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-19",
+   "query": "Deadwood leather jacket",
+   "condition": "used",
+   "item": "Deadwood (D, Coats)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-20",
+   "query": "Duluth Trading jacket",
+   "condition": "used",
+   "item": "Duluth Trading (D, Coats)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-21",
+   "query": "Dressbarn dress",
+   "condition": "used",
+   "item": "Dressbarn (D, Leave behind)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-22",
+   "query": "Daisy Fuentes top",
+   "condition": "used",
+   "item": "Daisy Fuentes (D, Leave behind)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-23",
+   "query": "Democracy jeans",
+   "condition": "used",
+   "item": "Democracy (D, Leave behind)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-24",
+   "query": "Dockers pants",
+   "condition": "used",
+   "item": "Dockers (D, Leave behind)",
+   "batch": "D video picks 12-06",
+   "days": 90
+  },
+  {
+   "id": "br-1206-25",
+   "query": "Dana Buchman top",
+   "condition": "used",
+   "item": "Dana Buchman (D, Leave behind)",
+   "batch": "D video picks 12-06",
+   "days": 90
   }
  ]
 }
