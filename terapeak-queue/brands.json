@@ -12,62 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-14",
-   "query": "DeMellier bag",
-   "condition": "used",
-   "item": "DeMellier (D, Handbags)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-15",
-   "query": "Deadly Ponies bag",
-   "condition": "used",
-   "item": "Deadly Ponies (D, Handbags)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-16",
-   "query": "Dittos vintage",
-   "condition": "used",
-   "item": "Dittos (D, Vintage)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-17",
-   "query": "Derby of San Francisco vintage",
-   "condition": "used",
-   "item": "Derby of San Francisco (D, Vintage)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-18",
-   "query": "Dee Cee vintage",
-   "condition": "used",
-   "item": "Dee Cee (D, Vintage)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-19",
-   "query": "Dear John Denim jeans",
-   "condition": "used",
-   "item": "Dear John Denim (D, Jeans)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-20",
-   "query": "Denham jeans",
-   "condition": "used",
-   "item": "Denham (D, Jeans)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
    "id": "br-1207-21",
    "query": "Didriksons jacket",
    "condition": "used",
@@ -143,6 +87,17 @@
    "query": "Del Forte jeans",
    "condition": "used",
    "firstQuery": "Del Forte jeans",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Deadly Ponies (D, Handbags)",
+   "batch": "brands 12-07",
+   "days": 90,
+   "id": "br-1207-15-t2",
+   "query": "Deadly Ponies bag",
+   "condition": "used",
+   "firstQuery": "Deadly Ponies bag",
    "tries": 2
   }
  ]
