@@ -12,15 +12,220 @@
    "tries": 3
   },
   {
-   "sku": "",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "D video picks 12-06",
-   "days": 90,
-   "id": "br-1206-07-t4",
+   "id": "br-1207-01",
    "query": "Dear Frances shoes",
-   "condition": "",
-   "firstQuery": "Dear Frances shoes",
-   "tries": 4
+   "condition": "used",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-02",
+   "query": "Del Forte jeans",
+   "condition": "used",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-03",
+   "query": "Dehen 1920 jacket",
+   "condition": "used",
+   "item": "Dehen 1920 (D, Coats)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-04",
+   "query": "Dubarry jacket",
+   "condition": "used",
+   "item": "Dubarry (D, Coats)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-05",
+   "query": "Dooney & Bourke vintage all weather leather bag",
+   "condition": "used",
+   "item": "Dooney & Bourke (D, Handbags)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-06",
+   "query": "Dorothee Schumacher",
+   "condition": "used",
+   "item": "Dorothee Schumacher (D, Clothing)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-07",
+   "query": "Dsquared2",
+   "condition": "used",
+   "item": "Dsquared2 (D, Clothing)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-08",
+   "query": "Damir Doma",
+   "condition": "used",
+   "item": "Damir Doma (D, Clothing)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-09",
+   "query": "Drake's",
+   "condition": "used",
+   "item": "Drake's (D, Clothing)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-10",
+   "query": "Dingo shoes",
+   "condition": "used",
+   "item": "Dingo (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-11",
+   "query": "Dan Post shoes",
+   "condition": "used",
+   "item": "Dan Post (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-12",
+   "query": "Double H Boots shoes",
+   "condition": "used",
+   "item": "Double H Boots (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-13",
+   "query": "Delvaux bag",
+   "condition": "used",
+   "item": "Delvaux (D, Handbags)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-14",
+   "query": "DeMellier bag",
+   "condition": "used",
+   "item": "DeMellier (D, Handbags)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-15",
+   "query": "Deadly Ponies bag",
+   "condition": "used",
+   "item": "Deadly Ponies (D, Handbags)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-16",
+   "query": "Dittos vintage",
+   "condition": "used",
+   "item": "Dittos (D, Vintage)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-17",
+   "query": "Derby of San Francisco vintage",
+   "condition": "used",
+   "item": "Derby of San Francisco (D, Vintage)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-18",
+   "query": "Dee Cee vintage",
+   "condition": "used",
+   "item": "Dee Cee (D, Vintage)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-19",
+   "query": "Dear John Denim jeans",
+   "condition": "used",
+   "item": "Dear John Denim (D, Jeans)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-20",
+   "query": "Denham jeans",
+   "condition": "used",
+   "item": "Denham (D, Jeans)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-21",
+   "query": "Didriksons jacket",
+   "condition": "used",
+   "item": "Didriksons (D, Coats)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-22",
+   "query": "Dolomite jacket",
+   "condition": "used",
+   "item": "Dolomite (D, Coats)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-23",
+   "query": "d.jeans",
+   "condition": "used",
+   "item": "d.jeans (D, Leave behind)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-24",
+   "query": "Danskin Now",
+   "condition": "used",
+   "item": "Danskin Now (D, Leave behind)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-25",
+   "query": "Daily Ritual",
+   "condition": "used",
+   "item": "Daily Ritual (D, Leave behind)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-26",
+   "query": "Decree",
+   "condition": "used",
+   "item": "Decree (D, Leave behind)",
+   "batch": "brands 12-07",
+   "days": 90
+  },
+  {
+   "id": "br-1207-27",
+   "query": "Denizen from Levi's",
+   "condition": "used",
+   "item": "Denizen from Levi's (D, Leave behind)",
+   "batch": "brands 12-07",
+   "days": 90
   }
  ]
 }
