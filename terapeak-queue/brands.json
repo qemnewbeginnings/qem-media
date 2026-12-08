@@ -12,14 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-06",
-   "query": "Dorothee Schumacher",
-   "condition": "used",
-   "item": "Dorothee Schumacher (D, Clothing)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
    "id": "br-1207-07",
    "query": "Dsquared2",
    "condition": "used",
