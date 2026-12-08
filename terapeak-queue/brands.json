@@ -12,44 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-26",
-   "query": "Decree",
-   "condition": "used",
-   "item": "Decree (D, Leave behind)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-27",
-   "query": "Denizen from Levi's",
-   "condition": "used",
-   "item": "Denizen from Levi's (D, Leave behind)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90,
-   "id": "br-1207-01-t2",
-   "query": "Dear Frances shoes",
-   "condition": "used",
-   "firstQuery": "Dear Frances shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "brands 12-07",
-   "days": 90,
-   "id": "br-1207-02-t2",
-   "query": "Del Forte jeans",
-   "condition": "used",
-   "firstQuery": "Del Forte jeans",
-   "tries": 2
-  },
-  {
    "sku": "",
    "item": "Deadly Ponies (D, Handbags)",
    "batch": "brands 12-07",
@@ -59,6 +21,28 @@
    "condition": "used",
    "firstQuery": "Deadly Ponies bag",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90,
+   "id": "br-1207-01-t3",
+   "query": "Dear Frances shoes",
+   "condition": "",
+   "firstQuery": "Dear Frances shoes",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "brands 12-07",
+   "days": 90,
+   "id": "br-1207-02-t3",
+   "query": "Del Forte jeans",
+   "condition": "",
+   "firstQuery": "Del Forte jeans",
+   "tries": 3
   }
  ]
 }
