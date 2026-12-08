@@ -12,62 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-07",
-   "query": "Dsquared2",
-   "condition": "used",
-   "item": "Dsquared2 (D, Clothing)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-08",
-   "query": "Damir Doma",
-   "condition": "used",
-   "item": "Damir Doma (D, Clothing)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-09",
-   "query": "Drake's",
-   "condition": "used",
-   "item": "Drake's (D, Clothing)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-10",
-   "query": "Dingo shoes",
-   "condition": "used",
-   "item": "Dingo (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-11",
-   "query": "Dan Post shoes",
-   "condition": "used",
-   "item": "Dan Post (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-12",
-   "query": "Double H Boots shoes",
-   "condition": "used",
-   "item": "Double H Boots (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-13",
-   "query": "Delvaux bag",
-   "condition": "used",
-   "item": "Delvaux (D, Handbags)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
    "id": "br-1207-14",
    "query": "DeMellier bag",
    "condition": "used",
