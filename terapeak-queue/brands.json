@@ -16,21 +16,10 @@
    "item": "Deadly Ponies (D, Handbags)",
    "batch": "brands 12-07",
    "days": 90,
-   "id": "br-1207-15-t2",
+   "id": "br-1207-15-t3",
    "query": "Deadly Ponies bag",
-   "condition": "used",
-   "firstQuery": "Deadly Ponies bag",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90,
-   "id": "br-1207-01-t3",
-   "query": "Dear Frances shoes",
    "condition": "",
-   "firstQuery": "Dear Frances shoes",
+   "firstQuery": "Deadly Ponies bag",
    "tries": 3
   },
   {
@@ -38,11 +27,11 @@
    "item": "Del Forte Denim (D, Jeans)",
    "batch": "brands 12-07",
    "days": 90,
-   "id": "br-1207-02-t3",
+   "id": "br-1207-02-t4",
    "query": "Del Forte jeans",
    "condition": "",
    "firstQuery": "Del Forte jeans",
-   "tries": 3
+   "tries": 4
   }
  ]
 }
