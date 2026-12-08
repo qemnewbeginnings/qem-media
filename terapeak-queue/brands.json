@@ -12,46 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-21",
-   "query": "Didriksons jacket",
-   "condition": "used",
-   "item": "Didriksons (D, Coats)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-22",
-   "query": "Dolomite jacket",
-   "condition": "used",
-   "item": "Dolomite (D, Coats)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-23",
-   "query": "d.jeans",
-   "condition": "used",
-   "item": "d.jeans (D, Leave behind)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-24",
-   "query": "Danskin Now",
-   "condition": "used",
-   "item": "Danskin Now (D, Leave behind)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-25",
-   "query": "Daily Ritual",
-   "condition": "used",
-   "item": "Daily Ritual (D, Leave behind)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
    "id": "br-1207-26",
    "query": "Decree",
    "condition": "used",
