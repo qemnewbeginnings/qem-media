@@ -12,46 +12,6 @@
    "tries": 3
   },
   {
-   "id": "br-1207-01",
-   "query": "Dear Frances shoes",
-   "condition": "used",
-   "item": "Dear Frances (D, Shoes)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-02",
-   "query": "Del Forte jeans",
-   "condition": "used",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-03",
-   "query": "Dehen 1920 jacket",
-   "condition": "used",
-   "item": "Dehen 1920 (D, Coats)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-04",
-   "query": "Dubarry jacket",
-   "condition": "used",
-   "item": "Dubarry (D, Coats)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
-   "id": "br-1207-05",
-   "query": "Dooney & Bourke vintage all weather leather bag",
-   "condition": "used",
-   "item": "Dooney & Bourke (D, Handbags)",
-   "batch": "brands 12-07",
-   "days": 90
-  },
-  {
    "id": "br-1207-06",
    "query": "Dorothee Schumacher",
    "condition": "used",
@@ -226,6 +186,28 @@
    "item": "Denizen from Levi's (D, Leave behind)",
    "batch": "brands 12-07",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Dear Frances (D, Shoes)",
+   "batch": "brands 12-07",
+   "days": 90,
+   "id": "br-1207-01-t2",
+   "query": "Dear Frances shoes",
+   "condition": "used",
+   "firstQuery": "Dear Frances shoes",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "brands 12-07",
+   "days": 90,
+   "id": "br-1207-02-t2",
+   "query": "Del Forte jeans",
+   "condition": "used",
+   "firstQuery": "Del Forte jeans",
+   "tries": 2
   }
  ]
 }
