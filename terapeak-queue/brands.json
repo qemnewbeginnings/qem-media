@@ -1,78 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1208-05",
-   "query": "Daniella Lehavi bag",
-   "condition": "used",
-   "item": "Daniella Lehavi (D, Handbags)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-06",
-   "query": "Danielle Frankel",
-   "condition": "used",
-   "item": "Danielle Frankel (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-07",
-   "query": "Del Core",
-   "condition": "used",
-   "item": "Del Core (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-08",
-   "query": "Denim Tears jeans",
-   "condition": "used",
-   "item": "Denim Tears (D, Jeans)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-09",
-   "query": "Delpozo",
-   "condition": "used",
-   "item": "Delpozo (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-10",
-   "query": "Devi Kroell bag",
-   "condition": "used",
-   "item": "Devi Kroell (D, Handbags)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-11",
-   "query": "DRKSHDW jeans",
-   "condition": "used",
-   "item": "DRKSHDW (D, Jeans)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-12",
-   "query": "Drome jacket",
-   "condition": "used",
-   "item": "Drome (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-13",
-   "query": "Dainese jacket",
-   "condition": "used",
-   "item": "Dainese (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
    "id": "br-1208-14",
    "query": "Daniela Gregis",
    "condition": "used",
@@ -167,6 +95,28 @@
    "item": "Deer Stags (D, Leave behind)",
    "batch": "brands 12-08",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Delpozo (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90,
+   "id": "br-1208-09-t2",
+   "query": "Delpozo",
+   "condition": "used",
+   "firstQuery": "Delpozo",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Drome (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90,
+   "id": "br-1208-12-t2",
+   "query": "Drome jacket",
+   "condition": "used",
+   "firstQuery": "Drome jacket",
+   "tries": 2
   }
  ]
 }
