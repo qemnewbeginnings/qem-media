@@ -12,26 +12,204 @@
    "tries": 3
   },
   {
-   "sku": "",
-   "item": "Deadly Ponies (D, Handbags)",
-   "batch": "brands 12-07",
-   "days": 90,
-   "id": "br-1207-15-t3",
-   "query": "Deadly Ponies bag",
-   "condition": "",
-   "firstQuery": "Deadly Ponies bag",
-   "tries": 3
+   "id": "br-1208-01",
+   "query": "Del Forte jeans",
+   "condition": "used",
+   "item": "Del Forte Denim (D, Jeans)",
+   "batch": "brands 12-08",
+   "days": 90
   },
   {
-   "sku": "",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "brands 12-07",
-   "days": 90,
-   "id": "br-1207-02-t4",
-   "query": "Del Forte jeans",
-   "condition": "",
-   "firstQuery": "Del Forte jeans",
-   "tries": 4
+   "id": "br-1208-02",
+   "query": "Deadly Ponies bag",
+   "condition": "used",
+   "item": "Deadly Ponies (D, Handbags)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-03",
+   "query": "Duluth Pack bag",
+   "condition": "used",
+   "item": "Duluth Pack (D, Handbags)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-04",
+   "query": "Dragon Diffusion bag",
+   "condition": "used",
+   "item": "Dragon Diffusion (D, Handbags)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-05",
+   "query": "Daniella Lehavi bag",
+   "condition": "used",
+   "item": "Daniella Lehavi (D, Handbags)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-06",
+   "query": "Danielle Frankel",
+   "condition": "used",
+   "item": "Danielle Frankel (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-07",
+   "query": "Del Core",
+   "condition": "used",
+   "item": "Del Core (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-08",
+   "query": "Denim Tears jeans",
+   "condition": "used",
+   "item": "Denim Tears (D, Jeans)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-09",
+   "query": "Delpozo",
+   "condition": "used",
+   "item": "Delpozo (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-10",
+   "query": "Devi Kroell bag",
+   "condition": "used",
+   "item": "Devi Kroell (D, Handbags)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-11",
+   "query": "DRKSHDW jeans",
+   "condition": "used",
+   "item": "DRKSHDW (D, Jeans)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-12",
+   "query": "Drome jacket",
+   "condition": "used",
+   "item": "Drome (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-13",
+   "query": "Dainese jacket",
+   "condition": "used",
+   "item": "Dainese (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-14",
+   "query": "Daniela Gregis",
+   "condition": "used",
+   "item": "Daniela Gregis (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-15",
+   "query": "Duro Olowu",
+   "condition": "used",
+   "item": "Duro Olowu (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-16",
+   "query": "David Koma",
+   "condition": "used",
+   "item": "David Koma (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-17",
+   "query": "Doublet",
+   "condition": "used",
+   "item": "Doublet (D, Clothing)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-18",
+   "query": "Dawn Levy jacket",
+   "condition": "used",
+   "item": "Dawn Levy (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-19",
+   "query": "Daiwa Pier39 jacket",
+   "condition": "used",
+   "item": "Daiwa Pier39 (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-20",
+   "query": "Dirk Bikkembergs shoes",
+   "condition": "used",
+   "item": "Dirk Bikkembergs (D, Shoes)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-21",
+   "query": "Dalia",
+   "condition": "used",
+   "item": "Dalia (D, Leave behind)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-22",
+   "query": "Deb Shops",
+   "condition": "used",
+   "item": "Deb Shops (D, Leave behind)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-23",
+   "query": "David's Bridal",
+   "condition": "used",
+   "item": "David's Bridal (D, Leave behind)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-24",
+   "query": "Dearfoams",
+   "condition": "used",
+   "item": "Dearfoams (D, Leave behind)",
+   "batch": "brands 12-08",
+   "days": 90
+  },
+  {
+   "id": "br-1208-25",
+   "query": "Deer Stags",
+   "condition": "used",
+   "item": "Deer Stags (D, Leave behind)",
+   "batch": "brands 12-08",
+   "days": 90
   }
  ]
 }
