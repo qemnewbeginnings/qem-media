@@ -1,61 +1,37 @@
 {
  "items": [
   {
-   "id": "br-1208-23",
-   "query": "David's Bridal",
-   "condition": "used",
-   "item": "David's Bridal (D, Leave behind)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-24",
-   "query": "Dearfoams",
-   "condition": "used",
-   "item": "Dearfoams (D, Leave behind)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-25",
-   "query": "Deer Stags",
-   "condition": "used",
-   "item": "Deer Stags (D, Leave behind)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "Delpozo (D, Clothing)",
    "batch": "brands 12-08",
    "days": 90,
-   "id": "br-1208-09-t2",
+   "id": "br-1208-09-t3",
    "query": "Delpozo",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Delpozo",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Drome (D, Coats)",
    "batch": "brands 12-08",
    "days": 90,
-   "id": "br-1208-12-t2",
+   "id": "br-1208-12-t3",
    "query": "Drome jacket",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Drome jacket",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Daiwa Pier39 (D, Coats)",
    "batch": "brands 12-08",
    "days": 90,
-   "id": "br-1208-19-t2",
+   "id": "br-1208-19-t3",
    "query": "Daiwa Pier39 jacket",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Daiwa Pier39 jacket",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
