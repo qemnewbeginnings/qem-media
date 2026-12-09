@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1208-19",
-   "query": "Daiwa Pier39 jacket",
-   "condition": "used",
-   "item": "Daiwa Pier39 (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-20",
-   "query": "Dirk Bikkembergs shoes",
-   "condition": "used",
-   "item": "Dirk Bikkembergs (D, Shoes)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-21",
-   "query": "Dalia",
-   "condition": "used",
-   "item": "Dalia (D, Leave behind)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-22",
-   "query": "Deb Shops",
-   "condition": "used",
-   "item": "Deb Shops (D, Leave behind)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
    "id": "br-1208-23",
    "query": "David's Bridal",
    "condition": "used",
@@ -76,6 +44,17 @@
    "query": "Drome jacket",
    "condition": "used",
    "firstQuery": "Drome jacket",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Daiwa Pier39 (D, Coats)",
+   "batch": "brands 12-08",
+   "days": 90,
+   "id": "br-1208-19-t2",
+   "query": "Daiwa Pier39 jacket",
+   "condition": "used",
+   "firstQuery": "Daiwa Pier39 jacket",
    "tries": 2
   }
  ]
