@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1208-04",
-   "query": "Dragon Diffusion bag",
-   "condition": "used",
-   "item": "Dragon Diffusion (D, Handbags)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
    "id": "br-1208-05",
    "query": "Daniella Lehavi bag",
    "condition": "used",
