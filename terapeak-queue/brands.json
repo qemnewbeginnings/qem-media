@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "sku": "",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "D video picks 12-06",
-   "days": 90,
-   "id": "br-1206-15-t3",
-   "query": "Del Forte jeans",
-   "condition": "",
-   "firstQuery": "Del Forte jeans",
-   "tries": 3
-  },
-  {
    "id": "br-1208-04",
    "query": "Dragon Diffusion bag",
    "condition": "used",
@@ -186,28 +175,6 @@
    "item": "Deer Stags (D, Leave behind)",
    "batch": "brands 12-08",
    "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Del Forte Denim (D, Jeans)",
-   "batch": "brands 12-08",
-   "days": 90,
-   "id": "br-1208-01-t2",
-   "query": "Del Forte jeans",
-   "condition": "used",
-   "firstQuery": "Del Forte jeans",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Deadly Ponies (D, Handbags)",
-   "batch": "brands 12-08",
-   "days": 90,
-   "id": "br-1208-02-t2",
-   "query": "Deadly Ponies bag",
-   "condition": "used",
-   "firstQuery": "Deadly Ponies bag",
-   "tries": 2
   }
  ]
 }
