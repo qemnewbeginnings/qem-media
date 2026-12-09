@@ -1,3 +1,20 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "tp-1209-pc01",
+   "query": "True Religion hooded trucker jacket",
+   "condition": "used",
+   "item": "Hooded True Religion World Tour denim trucker jacket, mens XXXL, medium wash",
+   "batch": "Price check 12-09 (D chat)",
+   "days": 90
+  },
+  {
+   "id": "tp-1209-pc02",
+   "query": "True Religion trucker jacket",
+   "condition": "used",
+   "item": "Same jacket, broader search (any trucker, for size/hood comparison)",
+   "batch": "Price check 12-09 (D chat)",
+   "days": 90
+  }
+ ]
 }
