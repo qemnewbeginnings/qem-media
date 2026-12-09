@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1208-14",
-   "query": "Daniela Gregis",
-   "condition": "used",
-   "item": "Daniela Gregis (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-15",
-   "query": "Duro Olowu",
-   "condition": "used",
-   "item": "Duro Olowu (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-16",
-   "query": "David Koma",
-   "condition": "used",
-   "item": "David Koma (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-17",
-   "query": "Doublet",
-   "condition": "used",
-   "item": "Doublet (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
-   "id": "br-1208-18",
-   "query": "Dawn Levy jacket",
-   "condition": "used",
-   "item": "Dawn Levy (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90
-  },
-  {
    "id": "br-1208-19",
    "query": "Daiwa Pier39 jacket",
    "condition": "used",
