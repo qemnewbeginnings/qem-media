@@ -2,36 +2,25 @@
  "items": [
   {
    "sku": "",
-   "item": "Delpozo (D, Clothing)",
-   "batch": "brands 12-08",
-   "days": 90,
-   "id": "br-1208-09-t3",
-   "query": "Delpozo",
-   "condition": "",
-   "firstQuery": "Delpozo",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Drome (D, Coats)",
    "batch": "brands 12-08",
    "days": 90,
-   "id": "br-1208-12-t3",
+   "id": "br-1208-12-t4",
    "query": "Drome jacket",
    "condition": "",
    "firstQuery": "Drome jacket",
-   "tries": 3
+   "tries": 4
   },
   {
    "sku": "",
    "item": "Daiwa Pier39 (D, Coats)",
    "batch": "brands 12-08",
    "days": 90,
-   "id": "br-1208-19-t3",
+   "id": "br-1208-19-t4",
    "query": "Daiwa Pier39 jacket",
    "condition": "",
    "firstQuery": "Daiwa Pier39 jacket",
-   "tries": 3
+   "tries": 4
   }
  ]
 }
