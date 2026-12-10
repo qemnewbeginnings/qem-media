@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-05",
-   "query": "Dolce & Gabbana",
-   "condition": "used",
-   "item": "Dolce & Gabbana (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-06",
-   "query": "Dodo Bar Or",
-   "condition": "used",
-   "item": "Dodo Bar Or (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-07",
-   "query": "Denis Colomb",
-   "condition": "used",
-   "item": "Denis Colomb (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-08",
-   "query": "Dorateymur shoes",
-   "condition": "used",
-   "item": "Dorateymur (D, Shoes)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-09",
-   "query": "Double RL (RRL)",
-   "condition": "used",
-   "item": "Double RL (RRL) (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
    "id": "br-1209-10",
    "query": "Dairiku jeans",
    "condition": "used",
