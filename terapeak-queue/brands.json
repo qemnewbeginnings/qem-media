@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-04",
-   "query": "Duvetica jacket",
-   "condition": "used",
-   "item": "Duvetica (D, Coats)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
    "id": "br-1209-05",
    "query": "Dolce & Gabbana",
    "condition": "used",
