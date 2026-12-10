@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-akira-01",
-   "query": "Akira dress",
-   "condition": "used",
-   "item": "Akira Chicago (A, Clothing)",
-   "batch": "D asked 12-9",
-   "days": 90
-  },
-  {
-   "id": "br-1209-rrl-01",
-   "query": "RRL plaid flannel work shirt",
-   "condition": "used",
-   "item": "Double RL (RRL) (D, Clothing)",
-   "batch": "D asked 12-9",
-   "days": 90
-  },
-  {
    "id": "br-1209-pbear-01",
    "query": "Polo Bear Ralph Lauren toddler t shirt",
    "condition": "used",
@@ -47,6 +31,17 @@
    "item": "Pinehurst Putter Boy Collection 2005 US Open polo (D asked)",
    "batch": "D asked 12-10",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Double RL (RRL) (D, Clothing)",
+   "batch": "D asked 12-9",
+   "days": 90,
+   "id": "br-1209-rrl-01-t2",
+   "query": "RRL plaid flannel work",
+   "condition": "used",
+   "firstQuery": "RRL plaid flannel work shirt",
+   "tries": 2
   }
  ]
 }
