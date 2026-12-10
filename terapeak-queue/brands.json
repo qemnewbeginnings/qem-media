@@ -1,26 +1,204 @@
 {
  "items": [
   {
-   "sku": "",
-   "item": "Drome (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90,
-   "id": "br-1208-12-t4",
-   "query": "Drome jacket",
-   "condition": "",
-   "firstQuery": "Drome jacket",
-   "tries": 4
+   "id": "br-1209-01",
+   "query": "Delphine Manivet",
+   "condition": "used",
+   "item": "Delphine Manivet (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
   },
   {
-   "sku": "",
-   "item": "Daiwa Pier39 (D, Coats)",
-   "batch": "brands 12-08",
-   "days": 90,
-   "id": "br-1208-19-t4",
-   "query": "Daiwa Pier39 jacket",
-   "condition": "",
-   "firstQuery": "Daiwa Pier39 jacket",
-   "tries": 4
+   "id": "br-1209-02",
+   "query": "Dilara Findikoglu",
+   "condition": "used",
+   "item": "Dilara Findikoglu (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-03",
+   "query": "Devoa",
+   "condition": "used",
+   "item": "Devoa (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-04",
+   "query": "Duvetica jacket",
+   "condition": "used",
+   "item": "Duvetica (D, Coats)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-05",
+   "query": "Dolce & Gabbana",
+   "condition": "used",
+   "item": "Dolce & Gabbana (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-06",
+   "query": "Dodo Bar Or",
+   "condition": "used",
+   "item": "Dodo Bar Or (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-07",
+   "query": "Denis Colomb",
+   "condition": "used",
+   "item": "Denis Colomb (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-08",
+   "query": "Dorateymur shoes",
+   "condition": "used",
+   "item": "Dorateymur (D, Shoes)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-09",
+   "query": "Double RL (RRL)",
+   "condition": "used",
+   "item": "Double RL (RRL) (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-10",
+   "query": "Dairiku jeans",
+   "condition": "used",
+   "item": "Dairiku (D, Jeans)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-11",
+   "query": "Danner shoes",
+   "condition": "used",
+   "item": "Danner (D, Shoes)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-12",
+   "query": "Diemme shoes",
+   "condition": "used",
+   "item": "Diemme (D, Shoes)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-13",
+   "query": "Double D Ranch jacket",
+   "condition": "used",
+   "item": "Double D Ranch (D, Coats)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-14",
+   "query": "Don Loper vintage",
+   "condition": "used",
+   "item": "Don Loper (D, Vintage)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-15",
+   "query": "Dion Lee",
+   "condition": "used",
+   "item": "Dion Lee (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-16",
+   "query": "Dry Bones",
+   "condition": "used",
+   "item": "Dry Bones (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-17",
+   "query": "Donald Brooks vintage",
+   "condition": "used",
+   "item": "Donald Brooks (D, Vintage)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-18",
+   "query": "Doen",
+   "condition": "used",
+   "item": "Doen (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-19",
+   "query": "Dexter",
+   "condition": "used",
+   "item": "Dexter (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-20",
+   "query": "Dr. Scholl's",
+   "condition": "used",
+   "item": "Dr. Scholl's (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-21",
+   "query": "Dream Pairs",
+   "condition": "used",
+   "item": "Dream Pairs (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-22",
+   "query": "Daniel Green",
+   "condition": "used",
+   "item": "Daniel Green (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-23",
+   "query": "Dirty Laundry",
+   "condition": "used",
+   "item": "Dirty Laundry (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-24",
+   "query": "Denim & Co.",
+   "condition": "used",
+   "item": "Denim & Co. (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
+  },
+  {
+   "id": "br-1209-25",
+   "query": "DV by Dolce Vita",
+   "condition": "used",
+   "item": "DV by Dolce Vita (D, Leave behind)",
+   "batch": "brands 12-09",
+   "days": 90
   }
  ]
 }
