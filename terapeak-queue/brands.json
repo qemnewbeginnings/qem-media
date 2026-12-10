@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-01",
-   "query": "Delphine Manivet",
-   "condition": "used",
-   "item": "Delphine Manivet (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-02",
-   "query": "Dilara Findikoglu",
-   "condition": "used",
-   "item": "Dilara Findikoglu (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-03",
-   "query": "Devoa",
-   "condition": "used",
-   "item": "Devoa (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
    "id": "br-1209-04",
    "query": "Duvetica jacket",
    "condition": "used",
@@ -199,6 +175,28 @@
    "item": "DV by Dolce Vita (D, Leave behind)",
    "batch": "brands 12-09",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Delphine Manivet (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90,
+   "id": "br-1209-01-t2",
+   "query": "Delphine Manivet",
+   "condition": "used",
+   "firstQuery": "Delphine Manivet",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dilara Findikoglu (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90,
+   "id": "br-1209-02-t2",
+   "query": "Dilara Findikoglu",
+   "condition": "used",
+   "firstQuery": "Dilara Findikoglu",
+   "tries": 2
   }
  ]
 }
