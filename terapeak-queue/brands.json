@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1210-06",
-   "query": "Dyne jacket",
-   "condition": "used",
-   "item": "Dyne (D, Coats)",
-   "batch": "brands 12-10",
-   "days": 90
-  },
-  {
-   "id": "br-1210-07",
-   "query": "Dorothy O'Hara vintage",
-   "condition": "used",
-   "item": "Dorothy O'Hara (D, Vintage)",
-   "batch": "brands 12-10",
-   "days": 90
-  },
-  {
-   "id": "br-1210-08",
-   "query": "Doucal's shoes",
-   "condition": "used",
-   "item": "Doucal's (D, Shoes)",
-   "batch": "brands 12-10",
-   "days": 90
-  },
-  {
-   "id": "br-1210-09",
-   "query": "Duke + Dexter shoes",
-   "condition": "used",
-   "item": "Duke + Dexter (D, Shoes)",
-   "batch": "brands 12-10",
-   "days": 90
-  },
-  {
    "id": "br-1210-10",
    "query": "Dacute jacket",
    "condition": "used",
