@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-18",
-   "query": "Doen",
-   "condition": "used",
-   "item": "Doen (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
    "id": "br-1209-19",
    "query": "Dexter",
    "condition": "used",
