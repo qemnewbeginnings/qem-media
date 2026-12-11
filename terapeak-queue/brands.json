@@ -2,39 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Dacute (D, Coats)",
-   "batch": "brands 12-10",
-   "days": 90,
-   "id": "br-1210-10-t2",
-   "query": "Dacute jacket",
-   "condition": "used",
-   "firstQuery": "Dacute jacket",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Dairiku (D, Jeans)",
-   "batch": "brands 12-09",
-   "days": 90,
-   "id": "br-1209-10-t3",
-   "query": "Dairiku jeans",
-   "condition": "",
-   "firstQuery": "Dairiku jeans",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Denver Hayes (D, Leave behind)",
-   "batch": "brands 12-10",
-   "days": 90,
-   "id": "br-1210-02-t3",
-   "query": "Denver Hayes jacket",
-   "condition": "",
-   "firstQuery": "Denver Hayes jacket",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Dryrobe (D, Coats)",
    "batch": "brands 12-10",
    "days": 90,
@@ -43,6 +10,28 @@
    "condition": "",
    "firstQuery": "Dryrobe jacket",
    "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Dacute (D, Coats)",
+   "batch": "brands 12-10",
+   "days": 90,
+   "id": "br-1210-10-t3",
+   "query": "Dacute jacket",
+   "condition": "",
+   "firstQuery": "Dacute jacket",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Dairiku (D, Jeans)",
+   "batch": "brands 12-09",
+   "days": 90,
+   "id": "br-1209-10-t4",
+   "query": "Dairiku jeans",
+   "condition": "",
+   "firstQuery": "Dairiku jeans",
+   "tries": 4
   }
  ]
 }
