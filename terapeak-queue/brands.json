@@ -1,65 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-20",
-   "query": "Dr. Scholl's",
-   "condition": "used",
-   "item": "Dr. Scholl's (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-21",
-   "query": "Dream Pairs",
-   "condition": "used",
-   "item": "Dream Pairs (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-22",
-   "query": "Daniel Green",
-   "condition": "used",
-   "item": "Daniel Green (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-23",
-   "query": "Dirty Laundry",
-   "condition": "used",
-   "item": "Dirty Laundry (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-24",
-   "query": "Denim & Co.",
-   "condition": "used",
-   "item": "Denim & Co. (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "id": "br-1209-25",
-   "query": "DV by Dolce Vita",
-   "condition": "used",
-   "item": "DV by Dolce Vita (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Delphine Manivet (D, Clothing)",
-   "batch": "brands 12-09",
-   "days": 90,
-   "id": "br-1209-01-t2",
-   "query": "Delphine Manivet",
-   "condition": "used",
-   "firstQuery": "Delphine Manivet",
-   "tries": 2
-  },
-  {
    "sku": "",
    "item": "Dilara Findikoglu (D, Clothing)",
    "batch": "brands 12-09",
@@ -160,6 +101,17 @@
    "condition": "used",
    "firstQuery": "Dairiku jeans",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Delphine Manivet (D, Clothing)",
+   "batch": "brands 12-09",
+   "days": 90,
+   "id": "br-1209-01-t3",
+   "query": "Delphine Manivet",
+   "condition": "",
+   "firstQuery": "Delphine Manivet",
+   "tries": 3
   }
  ]
 }
