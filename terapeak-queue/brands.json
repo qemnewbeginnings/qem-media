@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1209-19",
-   "query": "Dexter",
-   "condition": "used",
-   "item": "Dexter (D, Leave behind)",
-   "batch": "brands 12-09",
-   "days": 90
-  },
-  {
    "id": "br-1209-20",
    "query": "Dr. Scholl's",
    "condition": "used",
