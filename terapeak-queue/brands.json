@@ -149,6 +149,86 @@
    "condition": "used",
    "firstQuery": "Dilara Findikoglu",
    "tries": 2
+  },
+  {
+   "id": "br-1210-01",
+   "query": "Dasein handbag",
+   "condition": "used",
+   "item": "Dasein (D, Leave behind)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-02",
+   "query": "Denver Hayes jacket",
+   "condition": "used",
+   "item": "Denver Hayes (D, Leave behind)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-03",
+   "query": "Dockers jacket",
+   "condition": "used",
+   "item": "Dockers (D, Leave behind)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-04",
+   "query": "Dehner shoes",
+   "condition": "used",
+   "item": "Dehner (D, Shoes)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-05",
+   "query": "Dryrobe jacket",
+   "condition": "used",
+   "item": "Dryrobe (D, Coats)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-06",
+   "query": "Dyne jacket",
+   "condition": "used",
+   "item": "Dyne (D, Coats)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-07",
+   "query": "Dorothy O'Hara vintage",
+   "condition": "used",
+   "item": "Dorothy O'Hara (D, Vintage)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-08",
+   "query": "Doucal's shoes",
+   "condition": "used",
+   "item": "Doucal's (D, Shoes)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-09",
+   "query": "Duke + Dexter shoes",
+   "condition": "used",
+   "item": "Duke + Dexter (D, Shoes)",
+   "batch": "brands 12-10",
+   "days": 90
+  },
+  {
+   "id": "br-1210-10",
+   "query": "Dacute jacket",
+   "condition": "used",
+   "item": "Dacute (D, Coats)",
+   "batch": "brands 12-10",
+   "days": 90
   }
  ]
 }
