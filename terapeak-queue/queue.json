@@ -18,6 +18,1293 @@
    "item": "Polo Ralph Lauren Blake western flannel-type shirt (D price check; replaces pc07)",
    "batch": "Price check 12-12 (D chat, RUSH)",
    "days": 90
+  },
+  {
+   "id": "tp-1212-01",
+   "query": "A New Day coat",
+   "condition": "used",
+   "sku": "K28-001",
+   "item": "A New Day faux fur coat, mauve/brown XS",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-02",
+   "query": "crochet fringe poncho",
+   "condition": "used",
+   "sku": "K28-002",
+   "item": "(no tag) handmade crochet fringe poncho one size",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-03",
+   "query": "System Of Down shirt",
+   "condition": "used",
+   "sku": "K28-003",
+   "item": "Bay Island System of a Down eagle graphic tee not photographed",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-04",
+   "query": "Forever 21 zebra dress",
+   "condition": "used",
+   "sku": "K28-004",
+   "item": "Forever 21 zebra print midi dress with lace trim S",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-05",
+   "query": "Cotton Express bustier top",
+   "condition": "used",
+   "sku": "K28-005",
+   "item": "Cotton Express black satin bustier top S",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-06",
+   "query": "Adika faux leather pants",
+   "condition": "used",
+   "sku": "K28-006",
+   "item": "Adika black faux leather pants M",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-07",
+   "query": "vintage red velvet coat",
+   "condition": "used",
+   "sku": "K28-007",
+   "item": "365 by All-State red velvet coat not photographed",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-08",
+   "query": "Adidas Originals track jacket",
+   "condition": "used",
+   "sku": "K28-008",
+   "item": "Adidas Originals black track jacket M",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-09",
+   "query": "Champion hoodie",
+   "condition": "used",
+   "sku": "K28-009",
+   "item": "Champion gray pullover hoodie, embroidered C logo S",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-10",
+   "query": "vintage leather pencil skirt",
+   "condition": "used",
+   "sku": "K28-010",
+   "item": "Talk of the Walk (Atlantic City) taupe leather pencil skirt, back slit 10",
+   "batch": "Intake 12-12 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-11",
+   "query": "Dolce Gabbana strapless dress",
+   "condition": "used",
+   "sku": "K28-011",
+   "item": "Dolce & Gabbana plum satin strapless dress with black band not photographed",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-12",
+   "query": "Nike pullover hoodie",
+   "condition": "used",
+   "sku": "K28-012",
+   "item": "Nike blue pullover hoodie, big NIKE logo XL",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-13",
+   "query": "Kenneth Cole pants",
+   "condition": "new",
+   "sku": "K28-013",
+   "item": "Kenneth Cole New York black tapered pants, new with tags not read",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-14",
+   "query": "Goodfellow black jeans",
+   "condition": "new",
+   "sku": "K28-014",
+   "item": "Goodfellow & Co black jeans, new with tags not read",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-15",
+   "query": "Forever 21 utility jacket",
+   "condition": "used",
+   "sku": "K28-015",
+   "item": "Forever 21 Men olive hooded utility jacket XL",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-16",
+   "query": "Tommy Hilfiger chino pants",
+   "condition": "used",
+   "sku": "K28-016",
+   "item": "Tommy Hilfiger navy chino pants not read",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-17",
+   "query": "Marvin the Martian hoodie",
+   "condition": "used",
+   "sku": "K28-017",
+   "item": "Looney Tunes Marvin the Martian lavender hoodie (c)2021 XL",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-18",
+   "query": "Jon Snow Christmas sweatshirt",
+   "condition": "used",
+   "sku": "K28-018",
+   "item": "Jerzees (Game of Thrones) \"Let It Snow\" Jon Snow ugly Christmas sweatshirt, black S",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-19",
+   "query": "Snoopy Nope Not Today",
+   "condition": "used",
+   "sku": "K28-019",
+   "item": "Peanuts Snoopy \"Nope Not Today\" light blue tee (c)2022 L",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-20",
+   "query": "Under Armour golf shorts",
+   "condition": "new",
+   "sku": "K28-020",
+   "item": "Under Armour blue HeatGear golf shorts, new with tags 32",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-21",
+   "query": "Adidas youth track pants",
+   "condition": "used",
+   "sku": "K28-021",
+   "item": "Adidas youth black track pants M (11-12Y)",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-22",
+   "query": "Cherry Blossom Golf hat",
+   "condition": "used",
+   "sku": "K28-022",
+   "item": "Antigua light blue Cherry Blossom Golf Club cap adjustable",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-23",
+   "query": "Levi's 513 jeans",
+   "condition": "used",
+   "sku": "K28-023",
+   "item": "Levi's 513 jeans, light wash 34x32",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-24",
+   "query": "Dockers camo cargo shorts",
+   "condition": "used",
+   "sku": "K28-024",
+   "item": "Dockers camo cargo shorts not read",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-25",
+   "query": "Calvin Klein Performance sweatshirt",
+   "condition": "used",
+   "sku": "K28-025",
+   "item": "Calvin Klein Performance black sweatshirt, logo tape sleeves L",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-26",
+   "query": "WearFirst cargo shorts",
+   "condition": "new",
+   "sku": "K28-026",
+   "item": "WearFirst black cargo shorts with belt, new with tags not read",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-27",
+   "query": "Lilly Pulitzer maternity dress",
+   "condition": "used",
+   "sku": "K28-027",
+   "item": "Lilly Pulitzer for A Pea in the Pod pink/green maternity tunic dress S",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-28",
+   "query": "Ardene pants",
+   "condition": "used",
+   "sku": "K28-028",
+   "item": "Ardene Collective cream pants M",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-29",
+   "query": "Fabletics shorts",
+   "condition": "used",
+   "sku": "K28-029",
+   "item": "Fabletics navy lined shorts M",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-30",
+   "query": "Phenomenal graffiti shirt",
+   "condition": "used",
+   "sku": "K28-030",
+   "item": "(no tag photo) pink long sleeve \"199X Phenomenal\" graffiti tee not photographed",
+   "batch": "Intake 12-12 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-31",
+   "query": "Sergio Tacchini tennis skirt",
+   "condition": "used",
+   "sku": "K28-031",
+   "item": "Sergio Tacchini green pleated tennis skirt L",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-32",
+   "query": "North Face long sleeve",
+   "condition": "used",
+   "sku": "K28-032",
+   "item": "The North Face pink long sleeve \"Since 1966\" tee not photographed",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-33",
+   "query": "Herbalife quarter zip",
+   "condition": "used",
+   "sku": "K28-033",
+   "item": "C9 Champion Herbalife 24 orange/pink 1/4 zip hooded top M",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-34",
+   "query": "PINK mini backpack",
+   "condition": "used",
+   "sku": "K28-034",
+   "item": "Victoria's Secret PINK heather gray mini backpack one size",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-35",
+   "query": "Cubanfit crop top",
+   "condition": "used",
+   "sku": "K28-035",
+   "item": "Cubanfit pink long sleeve fitted crop athletic top L",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-36",
+   "query": "Fabletics running shorts",
+   "condition": "used",
+   "sku": "K28-036",
+   "item": "Fabletics black lined running shorts M",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-37",
+   "query": "BDG track pants",
+   "condition": "used",
+   "sku": "K28-037",
+   "item": "BDG (Urban Outfitters) burgundy nylon track pants, cream piping L",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-38",
+   "query": "marble print hoodie",
+   "condition": "new",
+   "sku": "K28-038",
+   "item": "LAB (Target) pink/brown marble print hoodie, new with tags not read",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-39",
+   "query": "Aeropostale bomber jacket",
+   "condition": "used",
+   "sku": "K28-039",
+   "item": "Aeropostale sage green bomber jacket M",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-40",
+   "query": "AFC Fitness shirt",
+   "condition": "used",
+   "sku": "K28-040",
+   "item": "AFC Fitness (Next Level) light blue gym tee XL?",
+   "batch": "Intake 12-12 #1 d",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-41",
+   "query": "Gucci canvas tote",
+   "condition": "used",
+   "sku": "K28-041",
+   "item": "Gucci (?) cream canvas tote with frame logo print one size",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-42",
+   "query": "high waist pleated shorts",
+   "condition": "used",
+   "sku": "K28-042",
+   "item": "(brand not photographed) teal high-waist pleated dress shorts not photographed",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-43",
+   "query": "Fabletics shorts",
+   "condition": "used",
+   "sku": "K28-043",
+   "item": "Fabletics pink lined shorts not photographed",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-44",
+   "query": "Prince pickleball windbreaker",
+   "condition": "used",
+   "sku": "K28-044",
+   "item": "Prince Pickleball blue/white zip windbreaker M",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-45",
+   "query": "Cider embroidered knit dress",
+   "condition": "used",
+   "sku": "K28-045",
+   "item": "Cider sky blue ribbed knit midi slip dress, daisy and bee embroidery M",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-46",
+   "query": "Ardene leggings",
+   "condition": "used",
+   "sku": "K28-046",
+   "item": "Ardene Collective light blue leggings M",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-47",
+   "query": "Ardene leggings",
+   "condition": "used",
+   "sku": "K28-047",
+   "item": "Ardene Collective lilac leggings M",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-48",
+   "query": "Nike Dri-FIT shorts",
+   "condition": "used",
+   "sku": "K28-048",
+   "item": "Nike Dri-FIT lavender smocked-waist shorts M",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-49",
+   "query": "Ardene ribbed top",
+   "condition": "used",
+   "sku": "K28-049",
+   "item": "Ardene Collective light blue ribbed long sleeve top L-XL",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-50",
+   "query": "H&M crewneck sweatshirt",
+   "condition": "used",
+   "sku": "K28-050",
+   "item": "H&M sage green relaxed crewneck sweatshirt not photographed",
+   "batch": "Intake 12-12 #1 e",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-51",
+   "query": "PINK nylon joggers",
+   "condition": "used",
+   "sku": "K28-051",
+   "item": "Victoria's Secret PINK black nylon jogger pants XS",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-52",
+   "query": "Prince pickleball shorts",
+   "condition": "used",
+   "sku": "K28-052",
+   "item": "Prince Pickleball blue/cream shorts M",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-53",
+   "query": "Ardene ribbed top",
+   "condition": "used",
+   "sku": "K28-053",
+   "item": "Ardene Collective light blue ribbed long sleeve top L-XL",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-54",
+   "query": "Ardene leggings",
+   "condition": "used",
+   "sku": "K28-054",
+   "item": "Ardene Collective light blue leggings M",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-55",
+   "query": "GAP fleece sweatpants",
+   "condition": "used",
+   "sku": "K28-055",
+   "item": "GAP teal fleece sweatpants M",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-56",
+   "query": "Essentials University sweatpants",
+   "condition": "used",
+   "sku": "K28-056",
+   "item": "Fear of God Essentials navy \"University\" sweatpants S",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-57",
+   "query": "Jalen Hurts hoodie",
+   "condition": "used",
+   "sku": "K28-057",
+   "item": "(no tag) \"Go Eagles It's a Philly Thing\" Jalen Hurts hoodie not photographed",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-58",
+   "query": "North Face nylon pants",
+   "condition": "used",
+   "sku": "K28-058",
+   "item": "The North Face black nylon pants hidden",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-59",
+   "query": "North Face fleece pullover",
+   "condition": "used",
+   "sku": "K28-059",
+   "item": "The North Face mens black grid fleece 1/4 zip S",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-60",
+   "query": "Nike Eagles leggings",
+   "condition": "used",
+   "sku": "K28-060",
+   "item": "Nike Philadelphia Eagles black leggings, teal stripes (02/2021) hidden",
+   "batch": "Intake 12-12 #1 f",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-61",
+   "query": "North Face rain jacket",
+   "condition": "used",
+   "sku": "K28-061",
+   "item": "The North Face womens black rain jacket L",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-62",
+   "query": "Hocus Pocus shirt",
+   "condition": "used",
+   "sku": "K28-062",
+   "item": "Disney Hocus Pocus tee XL",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-63",
+   "query": "Upperclass Boys Club sweatshirt",
+   "condition": "used",
+   "sku": "K28-063",
+   "item": "Upperclass Boys Club black sweatshirt, headdress graphic XS",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-64",
+   "query": "Phenomenal race car shirt",
+   "condition": "used",
+   "sku": "K28-064",
+   "item": "XC \"Phenomenal 2020\" race car tee M",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-65",
+   "query": "Melody Ehsani shorts",
+   "condition": "used",
+   "sku": "K28-065",
+   "item": "ME. Melody Ehsani purple sweat shorts S",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-66",
+   "query": "PINK seamless polo",
+   "condition": "used",
+   "sku": "K28-066",
+   "item": "Victoria's Secret PINK navy seamless polo crop top M",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-67",
+   "query": "PINK biker shorts",
+   "condition": "used",
+   "sku": "K28-067",
+   "item": "Victoria's Secret PINK navy biker shorts L",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-68",
+   "query": "Nike Pro set",
+   "condition": "used",
+   "sku": "K28-068",
+   "item": "Nike Pro volt sports bra + shorts set not photographed",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-69",
+   "query": "Universal Thread jumpsuit",
+   "condition": "used",
+   "sku": "K28-069",
+   "item": "Universal Thread olive utility jumpsuit 4",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-70",
+   "query": "PINK sweatpants",
+   "condition": "used",
+   "sku": "K28-070",
+   "item": "Victoria's Secret PINK dark green sweatpants M",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-71",
+   "query": "H&M wrap dress",
+   "condition": "used",
+   "sku": "K28-071",
+   "item": "H&M green cotton wrap dress M",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-72",
+   "query": "Stronger Together hoodie",
+   "condition": "used",
+   "sku": "K28-072",
+   "item": "Fifth Sun cream \"Stronger Together\" graphic hoodie XXL",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-73",
+   "query": "Nike nylon pants",
+   "condition": "used",
+   "sku": "K28-073",
+   "item": "Nike cream/white nylon wide-leg pants M",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-74",
+   "query": "PINK sweat shorts",
+   "condition": "used",
+   "sku": "K28-074",
+   "item": "Victoria's Secret PINK cream raw-hem sweat shorts XS",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-75",
+   "query": "PINK cargo pants",
+   "condition": "used",
+   "sku": "K28-075",
+   "item": "Victoria's Secret PINK olive nylon cargo pants XS",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-76",
+   "query": "Planet Drum shirt",
+   "condition": "used",
+   "sku": "K28-076",
+   "item": "Alstyle (Planet Drum?) green long sleeve graphic tee S?",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-77",
+   "query": "PINK sherpa pullover",
+   "condition": "used",
+   "sku": "K28-077",
+   "item": "Victoria's Secret PINK blue sherpa 1/4 zip pullover XL",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-78",
+   "query": "GAP striped shirt",
+   "condition": "used",
+   "sku": "K28-078",
+   "item": "GAP blue/white wide stripe button-up shirt not photographed",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-79",
+   "query": "Cubanfit shirt",
+   "condition": "used",
+   "sku": "K28-079",
+   "item": "Cubanfit neon lime athletic tee S",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-80",
+   "query": "Prince pickleball windbreaker",
+   "condition": "used",
+   "sku": "K28-080",
+   "item": "Prince Pickleball green hooded windbreaker M",
+   "batch": "Intake 12-12 #1 h",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-81",
+   "query": "GAP graphic tee",
+   "condition": "used",
+   "sku": "K28-081",
+   "item": "GAP black tee, abstract chest graphic M",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-82",
+   "query": "GAP utility jacket",
+   "condition": "used",
+   "sku": "K28-082",
+   "item": "GAP rust hooded water-repellent utility jacket S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-83",
+   "query": "Ardene crop top",
+   "condition": "used",
+   "sku": "K28-083",
+   "item": "Ardene Collective blush pink ribbed long sleeve crop top L-XL",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-84",
+   "query": "LOFT shorts",
+   "condition": "used",
+   "sku": "K28-084",
+   "item": "LOFT black dress shorts 6",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-85",
+   "query": "FLX flare pants",
+   "condition": "used",
+   "sku": "K28-085",
+   "item": "FLX black flare yoga pants S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-86",
+   "query": "Parks Project sherpa",
+   "condition": "used",
+   "sku": "K28-086",
+   "item": "Parks Project rust floral sherpa snap pullover S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-87",
+   "query": "Eagles anorak",
+   "condition": "used",
+   "sku": "K28-087",
+   "item": "NFL Team Apparel Philadelphia Eagles 1/2 zip hooded anorak S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-88",
+   "query": "Eagles crop top",
+   "condition": "used",
+   "sku": "K28-088",
+   "item": "NFL Team Apparel Philadelphia Eagles charcoal space-dye crop tee S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-89",
+   "query": "North Face long sleeve",
+   "condition": "used",
+   "sku": "K28-089",
+   "item": "The North Face womens heather gray long sleeve \"Since 1966\" tee S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-90",
+   "query": "PINK tee",
+   "condition": "used",
+   "sku": "K28-090",
+   "item": "Victoria's Secret PINK heather gray crew tee S",
+   "batch": "Intake 12-12 #1 i",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-91",
+   "query": "Nike Dri-FIT joggers",
+   "condition": "used",
+   "sku": "K28-091",
+   "item": "Nike gray Dri-FIT joggers not photographed",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-92",
+   "query": "Thrasher flame shirt",
+   "condition": "used",
+   "sku": "K28-092",
+   "item": "Thrasher heather gray flame logo tee L",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-93",
+   "query": "Adidas Originals set",
+   "condition": "used",
+   "sku": "K28-093",
+   "item": "Adidas Originals cream/green crop polo + 3-stripe shorts set S (top); shorts not photographed",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-94",
+   "query": "LOFT peplum tank",
+   "condition": "used",
+   "sku": "K28-094",
+   "item": "LOFT red/white buffalo check smocked peplum tank S",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-95",
+   "query": "Ralph Lauren striped tee",
+   "condition": "used",
+   "sku": "K28-095",
+   "item": "Polo Ralph Lauren womens navy/white pinstripe tee XL",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-96",
+   "query": "Nike Trail top",
+   "condition": "used",
+   "sku": "K28-096",
+   "item": "Nike Trail cream Dri-FIT mock neck long sleeve top M",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-97",
+   "query": "All in Motion jacket",
+   "condition": "used",
+   "sku": "K28-097",
+   "item": "All in Motion black asymmetric zip athletic jacket M",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-98",
+   "query": "LL Bean sweater fleece",
+   "condition": "used",
+   "sku": "K28-098",
+   "item": "L.L.Bean womens heather gray sweater fleece full zip S Petite",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-99",
+   "query": "boohoo puffer jacket",
+   "condition": "used",
+   "sku": "K28-099",
+   "item": "boohoo black cropped puffer jacket US 6",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-100",
+   "query": "vintage chainstitch jacket",
+   "condition": "used",
+   "sku": "K28-100",
+   "item": "Eagle (Irvington/Union NJ) red nylon snap coach jacket, chainstitch \"W.J. Casey Trucking\" not photographed",
+   "batch": "Intake 12-12 #1 j",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-101",
+   "query": "Barabas tuxedo blazer",
+   "condition": "used",
+   "sku": "K28-101",
+   "item": "Barabas mens black quilted tuxedo blazer, satin lapel not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-102",
+   "query": "Marquis dress shirt",
+   "condition": "used",
+   "sku": "K28-102",
+   "item": "Marquis mens black slim fit French cuff dress shirt 17.5 34-35",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-103",
+   "query": "Joseph Abboud suit",
+   "condition": "used",
+   "sku": "K28-103",
+   "item": "Joseph Abboud mens black 2-button suit (jacket + pants) not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-104",
+   "query": "American Eagle long sleeve",
+   "condition": "used",
+   "sku": "K28-104",
+   "item": "American Eagle orange long sleeve tee, navy stripe not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-105",
+   "query": "Perry Ellis Portfolio shirt",
+   "condition": "used",
+   "sku": "K28-105",
+   "item": "Perry Ellis Portfolio white slim fit dress shirt not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-106",
+   "query": "Lauren Ralph Lauren pants",
+   "condition": "used",
+   "sku": "K28-106",
+   "item": "Lauren Ralph Lauren mens navy dress pants 34x32",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-107",
+   "query": "Calvin Klein dress shirt",
+   "condition": "used",
+   "sku": "K28-107",
+   "item": "Calvin Klein mens black slim stretch dress shirt not legible",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-108",
+   "query": "True Religion denim jacket",
+   "condition": "used",
+   "sku": "K28-108",
+   "item": "True Religion hooded dark wash denim trucker jacket, knit sleeves XXXL",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-109",
+   "query": "Kenneth Cole Reaction suitcase",
+   "condition": "used",
+   "sku": "K28-109",
+   "item": "Kenneth Cole Reaction large gray hardside expandable spinner suitcase, TSA lock large",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-110",
+   "query": "Fashion To Figure jumpsuit",
+   "condition": "used",
+   "sku": "K28-110",
+   "item": "FTF (Fashion To Figure) rust faux leather jumpsuit not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-111",
+   "query": "Fashion Nova metallic dress",
+   "condition": "used",
+   "sku": "K28-111",
+   "item": "Fashion Nova bronze metallic mini top/dress not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-112",
+   "query": "Cacique chemise",
+   "condition": "used",
+   "sku": "K28-112",
+   "item": "Cacique hot pink satin and lace chemise 26/28",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-113",
+   "query": "Port Authority ladies jacket",
+   "condition": "used",
+   "sku": "K28-113",
+   "item": "Port Authority ladies black top/jacket 3XL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-114",
+   "query": "popcorn mini dress",
+   "condition": "used",
+   "sku": "K28-114",
+   "item": "(no tag) teal popcorn texture mini dress, lace-up sides not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-115",
+   "query": "Bulls rhinestone dress",
+   "condition": "used",
+   "sku": "K28-115",
+   "item": "(unbranded) Bulls #23 black rhinestone jersey dress, lace-up sides XXXL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-116",
+   "query": "Fashion Nova Men shirt",
+   "condition": "used",
+   "sku": "K28-116",
+   "item": "Fashion Nova Men multicolor stripe camp shirt XXXL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-117",
+   "query": "Poster Grl skirt",
+   "condition": "used",
+   "sku": "K28-117",
+   "item": "Poster Grl (Dolls Kill) black shoelace lace-up mini skirt not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-118",
+   "query": "Fashion Nova jumpsuit",
+   "condition": "used",
+   "sku": "K28-118",
+   "item": "Fashion Nova neon lime ribbed tie-strap wide-leg jumpsuit not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-119",
+   "query": "Just Sexy chemise",
+   "condition": "used",
+   "sku": "K28-119",
+   "item": "Just Sexy Lingerie hot pink ruched mesh chemise not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-120",
+   "query": "Poison mesh top",
+   "condition": "used",
+   "sku": "K28-120",
+   "item": "Poison (band) mesh long sleeve skull and roses top (2022) 3X",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-121",
+   "query": "Savage X Fenty dress",
+   "condition": "used",
+   "sku": "K28-121",
+   "item": "Savage X Fenty navy fleece hooded half-zip sweatshirt dress not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-122",
+   "query": "teddy hooded cardigan",
+   "condition": "used",
+   "sku": "K28-122",
+   "item": "(no brand) burgundy teddy fleece long hooded cardigan not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-123",
+   "query": "Adore Me babydoll",
+   "condition": "new",
+   "sku": "K28-123",
+   "item": "Adore Me black lace babydoll, new with tags 32A",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-124",
+   "query": "lace babydoll",
+   "condition": "used",
+   "sku": "K28-124",
+   "item": "(no tag) black mesh and lace babydoll not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-125",
+   "query": "Lane Bryant shirt dress",
+   "condition": "used",
+   "sku": "K28-125",
+   "item": "Lane Bryant black/white polka dot shirt dress 22/24",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-126",
+   "query": "velour rhinestone skirt",
+   "condition": "used",
+   "sku": "K28-126",
+   "item": "FTF (Fashion To Figure) lilac velour rhinestone butterfly mini skirt 4 (plus)",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-127",
+   "query": "Forever 21 Baddie skirt",
+   "condition": "used",
+   "sku": "K28-127",
+   "item": "Forever 21+ black \"Baddie\" rainbow print mini skirt 3X",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-128",
+   "query": "open back athletic top",
+   "condition": "used",
+   "sku": "K28-128",
+   "item": "(brand not photographed) lilac stripe-texture long sleeve athletic top, open twist back not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-129",
+   "query": "Nike mesh tee",
+   "condition": "used",
+   "sku": "K28-129",
+   "item": "Nike white/lavender mesh tie-dye swoosh tee 2X",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-130",
+   "query": "Fashion Nova mesh top",
+   "condition": "used",
+   "sku": "K28-130",
+   "item": "Fashion Nova pop-art faces print mesh long sleeve top not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-131",
+   "query": "Adore Me corset",
+   "condition": "used",
+   "sku": "K28-131",
+   "item": "Adore Me black jacquard lace-up corset babydoll 4X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-132",
+   "query": "mesh underbust corset",
+   "condition": "used",
+   "sku": "K28-132",
+   "item": "(tag not readable) pink mesh underbust corset with black boning not readable",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-133",
+   "query": "latex waist trainer",
+   "condition": "used",
+   "sku": "K28-133",
+   "item": "(no brand) hot pink latex waist trainer 8XL",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-134",
+   "query": "Fashion To Figure blouse",
+   "condition": "used",
+   "sku": "K28-134",
+   "item": "FTF (Fashion To Figure) cream/black brushstroke tie-neck blouse 4 (plus)",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-135",
+   "query": "Nautica Diamond Supply shirt",
+   "condition": "used",
+   "sku": "K28-135",
+   "item": "Nautica Competition x Diamond Supply Co white logo tee 3XL",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-136",
+   "query": "Rebdolls bodycon dress",
+   "condition": "used",
+   "sku": "K28-136",
+   "item": "Rebdolls brown ruched bodycon midi dress 3X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-137",
+   "query": "Fashion Nova mesh top",
+   "condition": "new",
+   "sku": "K28-137",
+   "item": "Fashion Nova \"Hands On Me\" black mesh long sleeve top, new with tags 3X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-138",
+   "query": "SWVN hoodie",
+   "condition": "used",
+   "sku": "K28-138",
+   "item": "SWVN black graphic hoodie S",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-139",
+   "query": "Free Tech softshell jacket",
+   "condition": "used",
+   "sku": "K28-139",
+   "item": "Free Tech black softshell zip jacket S?",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-140",
+   "query": "Calvin Klein softshell jacket",
+   "condition": "used",
+   "sku": "K28-140",
+   "item": "Calvin Klein womens black softshell jacket S",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-141",
+   "query": "Givon hooded cardigan",
+   "condition": "used",
+   "sku": "K28-141",
+   "item": "Givon mens black hooded open-front long cardigan US S",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-142",
+   "query": "Forever 21 bomber jacket",
+   "condition": "used",
+   "sku": "K28-142",
+   "item": "Forever 21 Men black hooded bomber jacket, orange lining L",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-143",
+   "query": "Atlanta pom beanie",
+   "condition": "used",
+   "sku": "K28-143",
+   "item": "(no tag) \"Atlanta\" skyline print cuffed pom beanie one size",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90
   }
  ]
 }
