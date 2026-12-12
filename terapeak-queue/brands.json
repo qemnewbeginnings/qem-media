@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1211-19",
-   "query": "Dexflex",
-   "condition": "used",
-   "item": "Dexflex (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-20",
-   "query": "Delicious",
-   "condition": "used",
-   "item": "Delicious (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-21",
-   "query": "Daisy Street",
-   "condition": "used",
-   "item": "Daisy Street (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-22",
-   "query": "Dunnes",
-   "condition": "used",
-   "item": "Dunnes (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-23",
-   "query": "Daniel Cremieux",
-   "condition": "used",
-   "item": "Daniel Cremieux (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-24",
-   "query": "Dazy",
-   "condition": "used",
-   "item": "Dazy (D, Leave behind)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
    "id": "br-1211-25",
    "query": "Delta Pro Weight",
    "condition": "used",
