@@ -55,10 +55,10 @@
    "tries": 2
   },
   {
-   "id": "tp-1212-pc07",
-   "query": "Ralph Lauren Blake",
-   "condition": "",
-   "item": "Ralph Lauren Blake (D price check; item type unknown, find what Blake is)",
+   "id": "tp-1212-pc08",
+   "query": "Ralph Lauren Blake western shirt",
+   "condition": "used",
+   "item": "Polo Ralph Lauren Blake western flannel-type shirt (D price check; replaces pc07)",
    "batch": "Price check 12-12 (D chat, RUSH)",
    "days": 90
   }
