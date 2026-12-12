@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1211-01",
+   "query": "Dege & Skinner",
+   "condition": "used",
+   "item": "Dege & Skinner (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-02",
+   "query": "Dany Tabet",
+   "condition": "used",
+   "item": "Dany Tabet (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-03",
+   "query": "Davies & Son",
+   "condition": "used",
+   "item": "Davies & Son (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-04",
+   "query": "Demetrios",
+   "condition": "used",
+   "item": "Demetrios (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-05",
+   "query": "Diotima",
+   "condition": "used",
+   "item": "Diotima (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-06",
+   "query": "Duran Lantink",
+   "condition": "used",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-07",
+   "query": "Drecoll vintage",
+   "condition": "used",
+   "item": "Drecoll (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-08",
+   "query": "D'Avenza",
+   "condition": "used",
+   "item": "D'Avenza (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-09",
+   "query": "Daniel Andresen",
+   "condition": "used",
+   "item": "Daniel Andresen (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-10",
+   "query": "Dusan",
+   "condition": "used",
+   "item": "Dusan (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-11",
+   "query": "Denime jeans",
+   "condition": "used",
+   "item": "Denime (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-12",
+   "query": "De Bonne Facture",
+   "condition": "used",
+   "item": "De Bonne Facture (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-13",
+   "query": "Dirk Van Saene",
+   "condition": "used",
+   "item": "Dirk Van Saene (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-14",
+   "query": "Delphine Delafon bag",
+   "condition": "used",
+   "item": "Delphine Delafon (D, Handbags)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-15",
+   "query": "Dubbleworks jeans",
+   "condition": "used",
+   "item": "Dubbleworks (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-16",
+   "query": "De Fursac",
+   "condition": "used",
+   "item": "De Fursac (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-17",
+   "query": "Dennis Basso jacket",
+   "condition": "used",
+   "item": "Dennis Basso (D, Coats)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-18",
+   "query": "Dorothee Bis vintage",
+   "condition": "used",
+   "item": "Dorothee Bis (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-19",
+   "query": "Dexflex",
+   "condition": "used",
+   "item": "Dexflex (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-20",
+   "query": "Delicious",
+   "condition": "used",
+   "item": "Delicious (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-21",
+   "query": "Daisy Street",
+   "condition": "used",
+   "item": "Daisy Street (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-22",
+   "query": "Dunnes",
+   "condition": "used",
+   "item": "Dunnes (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-23",
+   "query": "Daniel Cremieux",
+   "condition": "used",
+   "item": "Daniel Cremieux (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-24",
+   "query": "Dazy",
+   "condition": "used",
+   "item": "Dazy (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  },
+  {
+   "id": "br-1211-25",
+   "query": "Delta Pro Weight",
+   "condition": "used",
+   "item": "Delta Pro Weight (D, Leave behind)",
+   "batch": "brands 12-11",
+   "days": 90
+  }
+ ]
 }
