@@ -15,6 +15,22 @@
    "item": "Same jacket, jacquard search",
    "batch": "Price check 12-12 (D chat, RUSH)",
    "days": 90
+  },
+  {
+   "id": "tp-1212-pc03",
+   "query": "Hot Leathers leather vest",
+   "condition": "used",
+   "item": "Hot Leathers leather vest (D price check)",
+   "batch": "Price check 12-12 (D chat, RUSH)",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-pc04",
+   "query": "Hudson Leather vest",
+   "condition": "used",
+   "item": "Hudson Leather vest (D price check)",
+   "batch": "Price check 12-12 (D chat, RUSH)",
+   "days": 90
   }
  ]
 }
