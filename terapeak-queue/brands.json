@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1211-01",
-   "query": "Dege & Skinner",
-   "condition": "used",
-   "item": "Dege & Skinner (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
    "id": "br-1211-02",
    "query": "Dany Tabet",
    "condition": "used",
