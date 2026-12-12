@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1211-02",
-   "query": "Dany Tabet",
-   "condition": "used",
-   "item": "Dany Tabet (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-03",
-   "query": "Davies & Son",
-   "condition": "used",
-   "item": "Davies & Son (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-04",
-   "query": "Demetrios",
-   "condition": "used",
-   "item": "Demetrios (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-05",
-   "query": "Diotima",
-   "condition": "used",
-   "item": "Diotima (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
    "id": "br-1211-06",
    "query": "Duran Lantink",
    "condition": "used",
@@ -191,6 +159,17 @@
    "item": "Delta Pro Weight (D, Leave behind)",
    "batch": "brands 12-11",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Dany Tabet (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-02-t2",
+   "query": "Dany Tabet",
+   "condition": "used",
+   "firstQuery": "Dany Tabet",
+   "tries": 2
   }
  ]
 }
