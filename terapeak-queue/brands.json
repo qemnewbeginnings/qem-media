@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1211-06",
-   "query": "Duran Lantink",
-   "condition": "used",
-   "item": "Duran Lantink (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-07",
-   "query": "Drecoll vintage",
-   "condition": "used",
-   "item": "Drecoll (D, Vintage)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-08",
-   "query": "D'Avenza",
-   "condition": "used",
-   "item": "D'Avenza (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-09",
-   "query": "Daniel Andresen",
-   "condition": "used",
-   "item": "Daniel Andresen (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-10",
-   "query": "Dusan",
-   "condition": "used",
-   "item": "Dusan (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-11",
-   "query": "Denime jeans",
-   "condition": "used",
-   "item": "Denime (D, Jeans)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
    "id": "br-1211-12",
    "query": "De Bonne Facture",
    "condition": "used",
@@ -169,6 +121,39 @@
    "query": "Dany Tabet",
    "condition": "used",
    "firstQuery": "Dany Tabet",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-06-t2",
+   "query": "Duran Lantink",
+   "condition": "used",
+   "firstQuery": "Duran Lantink",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Drecoll (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-07-t2",
+   "query": "Drecoll vintage",
+   "condition": "used",
+   "firstQuery": "Drecoll vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Daniel Andresen (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-09-t2",
+   "query": "Daniel Andresen",
+   "condition": "used",
+   "firstQuery": "Daniel Andresen",
    "tries": 2
   }
  ]
