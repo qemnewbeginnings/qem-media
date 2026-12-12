@@ -31,6 +31,22 @@
    "item": "Hudson Leather vest (D price check)",
    "batch": "Price check 12-12 (D chat, RUSH)",
    "days": 90
+  },
+  {
+   "id": "tp-1212-pc05",
+   "query": "Johnny Was Workshop tunic",
+   "condition": "used",
+   "item": "Johnny Was Workshop black/cream embroidered tie-waist tunic dress (D price check)",
+   "batch": "Price check 12-12 (D chat, RUSH)",
+   "days": 90
+  },
+  {
+   "id": "tp-1212-pc06",
+   "query": "Johnny Was embroidered tunic",
+   "condition": "used",
+   "item": "Main-line comparison for the Workshop tunic",
+   "batch": "Price check 12-12 (D chat, RUSH)",
+   "days": 90
   }
  ]
 }
