@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1211-12",
-   "query": "De Bonne Facture",
-   "condition": "used",
-   "item": "De Bonne Facture (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-13",
-   "query": "Dirk Van Saene",
-   "condition": "used",
-   "item": "Dirk Van Saene (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-14",
-   "query": "Delphine Delafon bag",
-   "condition": "used",
-   "item": "Delphine Delafon (D, Handbags)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-15",
-   "query": "Dubbleworks jeans",
-   "condition": "used",
-   "item": "Dubbleworks (D, Jeans)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-16",
-   "query": "De Fursac",
-   "condition": "used",
-   "item": "De Fursac (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-17",
-   "query": "Dennis Basso jacket",
-   "condition": "used",
-   "item": "Dennis Basso (D, Coats)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
-   "id": "br-1211-18",
-   "query": "Dorothee Bis vintage",
-   "condition": "used",
-   "item": "Dorothee Bis (D, Vintage)",
-   "batch": "brands 12-11",
-   "days": 90
-  },
-  {
    "id": "br-1211-19",
    "query": "Dexflex",
    "condition": "used",
@@ -154,6 +98,50 @@
    "query": "Daniel Andresen",
    "condition": "used",
    "firstQuery": "Daniel Andresen",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dirk Van Saene (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-13-t2",
+   "query": "Dirk Van Saene",
+   "condition": "used",
+   "firstQuery": "Dirk Van Saene",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Delphine Delafon (D, Handbags)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-14-t2",
+   "query": "Delphine Delafon bag",
+   "condition": "used",
+   "firstQuery": "Delphine Delafon bag",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dubbleworks (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-15-t2",
+   "query": "Dubbleworks jeans",
+   "condition": "used",
+   "firstQuery": "Dubbleworks jeans",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dorothee Bis (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-18-t2",
+   "query": "Dorothee Bis vintage",
+   "condition": "used",
+   "firstQuery": "Dorothee Bis vintage",
    "tries": 2
   }
  ]
