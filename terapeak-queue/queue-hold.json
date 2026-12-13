@@ -5,132 +5,132 @@
    "item": "Kenneth Cole New York black tapered pants, new with tags not read",
    "batch": "Intake 12-12 #1 b",
    "days": 90,
-   "id": "tp-1212-13-t2",
+   "id": "tp-1212-13-t3",
    "query": "Kenneth Cole pants",
-   "condition": "new",
+   "condition": "",
    "firstQuery": "Kenneth Cole pants",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-015",
    "item": "Forever 21 Men olive hooded utility jacket XL",
    "batch": "Intake 12-12 #1 b",
    "days": 90,
-   "id": "tp-1212-15-t2",
-   "query": "Forever 21 utility jacket",
-   "condition": "used",
+   "id": "tp-1212-15-t3",
+   "query": "Forever 21 utility",
+   "condition": "",
    "firstQuery": "Forever 21 utility jacket",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-017",
    "item": "Looney Tunes Marvin the Martian lavender hoodie (c)2021 XL",
    "batch": "Intake 12-12 #1 b",
    "days": 90,
-   "id": "tp-1212-17-t2",
-   "query": "Marvin the Martian hoodie",
-   "condition": "used",
+   "id": "tp-1212-17-t3",
+   "query": "Marvin the Martian",
+   "condition": "",
    "firstQuery": "Marvin the Martian hoodie",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-018",
    "item": "Jerzees (Game of Thrones) \"Let It Snow\" Jon Snow ugly Christmas sweatshirt, black S",
    "batch": "Intake 12-12 #1 b",
    "days": 90,
-   "id": "tp-1212-18-t2",
-   "query": "Jon Snow Christmas sweatshirt",
-   "condition": "used",
+   "id": "tp-1212-18-t3",
+   "query": "Jon Snow Christmas",
+   "condition": "",
    "firstQuery": "Jon Snow Christmas sweatshirt",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-020",
    "item": "Under Armour blue HeatGear golf shorts, new with tags 32",
    "batch": "Intake 12-12 #1 b",
    "days": 90,
-   "id": "tp-1212-20-t2",
-   "query": "Under Armour golf shorts",
-   "condition": "new",
+   "id": "tp-1212-20-t3",
+   "query": "Under Armour golf",
+   "condition": "",
    "firstQuery": "Under Armour golf shorts",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-022",
    "item": "Antigua light blue Cherry Blossom Golf Club cap adjustable",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-22-t2",
-   "query": "Cherry Blossom Golf hat",
-   "condition": "used",
+   "id": "tp-1212-22-t3",
+   "query": "Cherry Blossom Golf",
+   "condition": "",
    "firstQuery": "Cherry Blossom Golf hat",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-024",
    "item": "Dockers camo cargo shorts not read",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-24-t2",
-   "query": "Dockers camo cargo shorts",
-   "condition": "used",
+   "id": "tp-1212-24-t3",
+   "query": "Dockers camo cargo",
+   "condition": "",
    "firstQuery": "Dockers camo cargo shorts",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-026",
    "item": "WearFirst black cargo shorts with belt, new with tags not read",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-26-t2",
+   "id": "tp-1212-26-t3",
    "query": "WearFirst cargo shorts",
-   "condition": "new",
+   "condition": "",
    "firstQuery": "WearFirst cargo shorts",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-027",
    "item": "Lilly Pulitzer for A Pea in the Pod pink/green maternity tunic dress S",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-27-t2",
-   "query": "Lilly Pulitzer maternity dress",
-   "condition": "used",
+   "id": "tp-1212-27-t3",
+   "query": "Lilly Pulitzer maternity",
+   "condition": "",
    "firstQuery": "Lilly Pulitzer maternity dress",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-029",
    "item": "Fabletics navy lined shorts M",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-29-t2",
+   "id": "tp-1212-29-t3",
    "query": "Fabletics shorts",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Fabletics shorts",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-030",
    "item": "(no tag photo) pink long sleeve \"199X Phenomenal\" graffiti tee not photographed",
    "batch": "Intake 12-12 #1 c",
    "days": 90,
-   "id": "tp-1212-30-t2",
+   "id": "tp-1212-30-t3",
    "query": "Phenomenal graffiti shirt",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Phenomenal graffiti shirt",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-031",
    "item": "Sergio Tacchini green pleated tennis skirt L",
    "batch": "Intake 12-12 #1 d",
    "days": 90,
-   "id": "tp-1212-31-t2",
-   "query": "Sergio Tacchini tennis skirt",
-   "condition": "used",
+   "id": "tp-1212-31-t3",
+   "query": "Sergio Tacchini tennis",
+   "condition": "",
    "firstQuery": "Sergio Tacchini tennis skirt",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-033",
