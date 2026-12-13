@@ -1,132 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1212-141",
-   "query": "Givon hooded cardigan",
-   "condition": "used",
-   "sku": "K28-141",
-   "item": "Givon mens black hooded open-front long cardigan US S",
-   "batch": "Intake 12-12 #1 o",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-142",
-   "query": "Forever 21 bomber jacket",
-   "condition": "used",
-   "sku": "K28-142",
-   "item": "Forever 21 Men black hooded bomber jacket, orange lining L",
-   "batch": "Intake 12-12 #1 o",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-143",
-   "query": "Atlanta pom beanie",
-   "condition": "used",
-   "sku": "K28-143",
-   "item": "(no tag) \"Atlanta\" skyline print cuffed pom beanie one size",
-   "batch": "Intake 12-12 #1 o",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Same jacket, jacquard search",
-   "batch": "Price check 12-12 (D chat, RUSH)",
-   "days": 90,
-   "id": "tp-1212-pc02-t3",
-   "query": "Allen Schwartz jacquard",
-   "condition": "",
-   "firstQuery": "Allen Schwartz jacquard jacket",
-   "tries": 3
-  },
-  {
-   "sku": "K28-001",
-   "item": "A New Day faux fur coat, mauve/brown XS",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-01-t2",
-   "query": "A New Day coat",
-   "condition": "used",
-   "firstQuery": "A New Day coat",
-   "tries": 2
-  },
-  {
-   "sku": "K28-003",
-   "item": "Bay Island System of a Down eagle graphic tee not photographed",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-03-t2",
-   "query": "System Of Down shirt",
-   "condition": "used",
-   "firstQuery": "System Of Down shirt",
-   "tries": 2
-  },
-  {
-   "sku": "K28-004",
-   "item": "Forever 21 zebra print midi dress with lace trim S",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-04-t2",
-   "query": "Forever 21 zebra dress",
-   "condition": "used",
-   "firstQuery": "Forever 21 zebra dress",
-   "tries": 2
-  },
-  {
-   "sku": "K28-005",
-   "item": "Cotton Express black satin bustier top S",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-05-t2",
-   "query": "Cotton Express bustier top",
-   "condition": "used",
-   "firstQuery": "Cotton Express bustier top",
-   "tries": 2
-  },
-  {
-   "sku": "K28-006",
-   "item": "Adika black faux leather pants M",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-06-t2",
-   "query": "Adika faux leather pants",
-   "condition": "used",
-   "firstQuery": "Adika faux leather pants",
-   "tries": 2
-  },
-  {
-   "sku": "K28-007",
-   "item": "365 by All-State red velvet coat not photographed",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-07-t2",
-   "query": "vintage red velvet coat",
-   "condition": "used",
-   "firstQuery": "vintage red velvet coat",
-   "tries": 2
-  },
-  {
-   "sku": "K28-009",
-   "item": "Champion gray pullover hoodie, embroidered C logo S",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-09-t2",
-   "query": "Champion hoodie",
-   "condition": "used",
-   "firstQuery": "Champion hoodie",
-   "tries": 2
-  },
-  {
-   "sku": "K28-011",
-   "item": "Dolce & Gabbana plum satin strapless dress with black band not photographed",
-   "batch": "Intake 12-12 #1 b",
-   "days": 90,
-   "id": "tp-1212-11-t2",
-   "query": "Dolce Gabbana strapless dress",
-   "condition": "used",
-   "firstQuery": "Dolce Gabbana strapless dress",
-   "tries": 2
-  },
-  {
    "sku": "K28-013",
    "item": "Kenneth Cole New York black tapered pants, new with tags not read",
    "batch": "Intake 12-12 #1 b",
@@ -917,6 +791,138 @@
    "condition": "used",
    "firstQuery": "Calvin Klein softshell jacket",
    "tries": 2
+  },
+  {
+   "sku": "K28-141",
+   "item": "Givon mens black hooded open-front long cardigan US S",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90,
+   "id": "tp-1212-141-t2",
+   "query": "Givon hooded cardigan",
+   "condition": "used",
+   "firstQuery": "Givon hooded cardigan",
+   "tries": 2
+  },
+  {
+   "sku": "K28-142",
+   "item": "Forever 21 Men black hooded bomber jacket, orange lining L",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90,
+   "id": "tp-1212-142-t2",
+   "query": "Forever 21 bomber jacket",
+   "condition": "used",
+   "firstQuery": "Forever 21 bomber jacket",
+   "tries": 2
+  },
+  {
+   "sku": "K28-143",
+   "item": "(no tag) \"Atlanta\" skyline print cuffed pom beanie one size",
+   "batch": "Intake 12-12 #1 o",
+   "days": 90,
+   "id": "tp-1212-143-t2",
+   "query": "Atlanta pom beanie",
+   "condition": "used",
+   "firstQuery": "Atlanta pom beanie",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Same jacket, jacquard search",
+   "batch": "Price check 12-12 (D chat, RUSH)",
+   "days": 90,
+   "id": "tp-1212-pc02-t4",
+   "query": "Allen Schwartz jacquard",
+   "condition": "",
+   "firstQuery": "Allen Schwartz jacquard",
+   "tries": 4
+  },
+  {
+   "sku": "K28-001",
+   "item": "A New Day faux fur coat, mauve/brown XS",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-01-t3",
+   "query": "A New Day",
+   "condition": "",
+   "firstQuery": "A New Day coat",
+   "tries": 3
+  },
+  {
+   "sku": "K28-003",
+   "item": "Bay Island System of a Down eagle graphic tee not photographed",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-03-t3",
+   "query": "System Of Down",
+   "condition": "",
+   "firstQuery": "System Of Down shirt",
+   "tries": 3
+  },
+  {
+   "sku": "K28-004",
+   "item": "Forever 21 zebra print midi dress with lace trim S",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-04-t3",
+   "query": "Forever 21 zebra",
+   "condition": "",
+   "firstQuery": "Forever 21 zebra dress",
+   "tries": 3
+  },
+  {
+   "sku": "K28-005",
+   "item": "Cotton Express black satin bustier top S",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-05-t3",
+   "query": "Cotton Express bustier",
+   "condition": "",
+   "firstQuery": "Cotton Express bustier top",
+   "tries": 3
+  },
+  {
+   "sku": "K28-006",
+   "item": "Adika black faux leather pants M",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-06-t3",
+   "query": "Adika faux leather",
+   "condition": "",
+   "firstQuery": "Adika faux leather pants",
+   "tries": 3
+  },
+  {
+   "sku": "K28-007",
+   "item": "365 by All-State red velvet coat not photographed",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-07-t3",
+   "query": "vintage red velvet",
+   "condition": "",
+   "firstQuery": "vintage red velvet coat",
+   "tries": 3
+  },
+  {
+   "sku": "K28-009",
+   "item": "Champion gray pullover hoodie, embroidered C logo S",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-09-t3",
+   "query": "Champion hoodie",
+   "condition": "",
+   "firstQuery": "Champion hoodie",
+   "tries": 3
+  },
+  {
+   "sku": "K28-011",
+   "item": "Dolce & Gabbana plum satin strapless dress with black band not photographed",
+   "batch": "Intake 12-12 #1 b",
+   "days": 90,
+   "id": "tp-1212-11-t3",
+   "query": "Dolce Gabbana strapless",
+   "condition": "",
+   "firstQuery": "Dolce Gabbana strapless dress",
+   "tries": 3
   }
  ],
  "note": "HELD 12-13 3:25pm ET: add-on stuck (every look-up hangs since 12:37pm). Move back to queue.json once D fixes the window."
