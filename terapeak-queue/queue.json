@@ -1,114 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1212-129",
-   "query": "Nike mesh tee",
-   "condition": "used",
-   "sku": "K28-129",
-   "item": "Nike white/lavender mesh tie-dye swoosh tee 2X",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-130",
-   "query": "Fashion Nova mesh top",
-   "condition": "used",
-   "sku": "K28-130",
-   "item": "Fashion Nova pop-art faces print mesh long sleeve top not photographed",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-131",
-   "query": "Adore Me corset",
-   "condition": "used",
-   "sku": "K28-131",
-   "item": "Adore Me black jacquard lace-up corset babydoll 4X",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-132",
-   "query": "mesh underbust corset",
-   "condition": "used",
-   "sku": "K28-132",
-   "item": "(tag not readable) pink mesh underbust corset with black boning not readable",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-133",
-   "query": "latex waist trainer",
-   "condition": "used",
-   "sku": "K28-133",
-   "item": "(no brand) hot pink latex waist trainer 8XL",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-134",
-   "query": "Fashion To Figure blouse",
-   "condition": "used",
-   "sku": "K28-134",
-   "item": "FTF (Fashion To Figure) cream/black brushstroke tie-neck blouse 4 (plus)",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-135",
-   "query": "Nautica Diamond Supply shirt",
-   "condition": "used",
-   "sku": "K28-135",
-   "item": "Nautica Competition x Diamond Supply Co white logo tee 3XL",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-136",
-   "query": "Rebdolls bodycon dress",
-   "condition": "used",
-   "sku": "K28-136",
-   "item": "Rebdolls brown ruched bodycon midi dress 3X",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-137",
-   "query": "Fashion Nova mesh top",
-   "condition": "new",
-   "sku": "K28-137",
-   "item": "Fashion Nova \"Hands On Me\" black mesh long sleeve top, new with tags 3X",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-138",
-   "query": "SWVN hoodie",
-   "condition": "used",
-   "sku": "K28-138",
-   "item": "SWVN black graphic hoodie S",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-139",
-   "query": "Free Tech softshell jacket",
-   "condition": "used",
-   "sku": "K28-139",
-   "item": "Free Tech black softshell zip jacket S?",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-140",
-   "query": "Calvin Klein softshell jacket",
-   "condition": "used",
-   "sku": "K28-140",
-   "item": "Calvin Klein womens black softshell jacket S",
-   "batch": "Intake 12-12 #1 n",
-   "days": 90
-  },
-  {
    "id": "tp-1212-141",
    "query": "Givon hooded cardigan",
    "condition": "used",
@@ -892,6 +784,138 @@
    "query": "open back athletic top",
    "condition": "used",
    "firstQuery": "open back athletic top",
+   "tries": 2
+  },
+  {
+   "sku": "K28-129",
+   "item": "Nike white/lavender mesh tie-dye swoosh tee 2X",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-129-t2",
+   "query": "Nike mesh tee",
+   "condition": "used",
+   "firstQuery": "Nike mesh tee",
+   "tries": 2
+  },
+  {
+   "sku": "K28-130",
+   "item": "Fashion Nova pop-art faces print mesh long sleeve top not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-130-t2",
+   "query": "Fashion Nova mesh top",
+   "condition": "used",
+   "firstQuery": "Fashion Nova mesh top",
+   "tries": 2
+  },
+  {
+   "sku": "K28-131",
+   "item": "Adore Me black jacquard lace-up corset babydoll 4X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-131-t2",
+   "query": "Adore Me corset",
+   "condition": "used",
+   "firstQuery": "Adore Me corset",
+   "tries": 2
+  },
+  {
+   "sku": "K28-132",
+   "item": "(tag not readable) pink mesh underbust corset with black boning not readable",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-132-t2",
+   "query": "mesh underbust corset",
+   "condition": "used",
+   "firstQuery": "mesh underbust corset",
+   "tries": 2
+  },
+  {
+   "sku": "K28-133",
+   "item": "(no brand) hot pink latex waist trainer 8XL",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-133-t2",
+   "query": "latex waist trainer",
+   "condition": "used",
+   "firstQuery": "latex waist trainer",
+   "tries": 2
+  },
+  {
+   "sku": "K28-134",
+   "item": "FTF (Fashion To Figure) cream/black brushstroke tie-neck blouse 4 (plus)",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-134-t2",
+   "query": "Fashion To Figure blouse",
+   "condition": "used",
+   "firstQuery": "Fashion To Figure blouse",
+   "tries": 2
+  },
+  {
+   "sku": "K28-135",
+   "item": "Nautica Competition x Diamond Supply Co white logo tee 3XL",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-135-t2",
+   "query": "Nautica Diamond Supply shirt",
+   "condition": "used",
+   "firstQuery": "Nautica Diamond Supply shirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-136",
+   "item": "Rebdolls brown ruched bodycon midi dress 3X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-136-t2",
+   "query": "Rebdolls bodycon dress",
+   "condition": "used",
+   "firstQuery": "Rebdolls bodycon dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-137",
+   "item": "Fashion Nova \"Hands On Me\" black mesh long sleeve top, new with tags 3X",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-137-t2",
+   "query": "Fashion Nova mesh top",
+   "condition": "new",
+   "firstQuery": "Fashion Nova mesh top",
+   "tries": 2
+  },
+  {
+   "sku": "K28-138",
+   "item": "SWVN black graphic hoodie S",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-138-t2",
+   "query": "SWVN hoodie",
+   "condition": "used",
+   "firstQuery": "SWVN hoodie",
+   "tries": 2
+  },
+  {
+   "sku": "K28-139",
+   "item": "Free Tech black softshell zip jacket S?",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-139-t2",
+   "query": "Free Tech softshell jacket",
+   "condition": "used",
+   "firstQuery": "Free Tech softshell jacket",
+   "tries": 2
+  },
+  {
+   "sku": "K28-140",
+   "item": "Calvin Klein womens black softshell jacket S",
+   "batch": "Intake 12-12 #1 n",
+   "days": 90,
+   "id": "tp-1212-140-t2",
+   "query": "Calvin Klein softshell jacket",
+   "condition": "used",
+   "firstQuery": "Calvin Klein softshell jacket",
    "tries": 2
   }
  ]
