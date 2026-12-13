@@ -26,7 +26,7 @@ $('scout').onclick = async () => {
   } catch (e) { $('status').textContent = 'Reload the Terapeak page once (circle arrow), then tap Scout again.'; }
 };
 $('auto').onchange = () => chrome.runtime.sendMessage({ type: 'setAuto', on: $('auto').checked });
-$('cap').onchange = () => chrome.storage.local.set({ cap: Math.max(1, Math.min(100, +$('cap').value || 80)) });
+$('cap').onchange = () => chrome.storage.local.set({ cap: Math.max(1, Math.min(200, +$('cap').value || 80)) });
 $('checknow').onclick = () => { $('status').textContent = 'Checking the Terapeak list…'; chrome.runtime.sendMessage({ type: 'checkNow' }); };
 $('stop').onclick = async () => { await chrome.storage.local.set({ running: false, auto: false, queue: [], status: 'Stopped by you. Auto is off.' }); refresh(); };
 $('clearbad').onclick = async () => { await chrome.storage.local.set({ failedIds: [], status: 'Problems cleared. Those look-ups can run again.' }); refresh(); };

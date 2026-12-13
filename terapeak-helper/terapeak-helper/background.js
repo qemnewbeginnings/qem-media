@@ -59,8 +59,9 @@ async function checkQueue(manual) {
   if (s.running) {
     // Watchdog: if one look-up has hung (page never answered, or Chrome put the add-on to sleep mid-way), skip it and carry on.
     const since = (s.cur && s.cur.since) || s.runSince || 0;
-    if (!since) { await chrome.storage.local.set({ runSince: Date.now() }); return; }   // old stuck run with no start time: start the clock now
-    if (Date.now() - since < STUCK_MIN * 60000) return;
+    if (!since || Date.now() - since < STUCK_MIN * 60000) return;
+    // v0.1.5: if we were only resting between "Check list now" look-ups and the wake-up got lost, just carry on (don't skip anything).
+    if (s.cur && s.cur.id === 'wait') { await next(); return; }
     const it = (s.queue || [])[0];
     if (it) await finish({ id: it.id, sku: it.sku || '', item: it.item || '', batch: it.batch || '', query: it.query, condition: it.condition || '',
       days: it.days || 90, at: new Date().toISOString(), ok: false, fatal: false, step: (s.cur && s.cur.tab) || '', note: 'Look-up hung for ' + STUCK_MIN + ' minutes, skipped.' }, {});
@@ -159,6 +160,8 @@ async function finish(row, sender) {
   }
   if (!q.length) { await next(); return; }
   const wait = GAP_MIN + Math.floor(Math.random() * (GAP_MAX - GAP_MIN));
+  // v0.1.5: mark the rest so the hung-page watchdog doesn't skip the next item while we wait.
+  await chrome.storage.local.set({ cur: { id: 'wait', tab: 'wait', since: Date.now() + wait * 1000 } });
   await setStatus((row.ok ? 'Done: ' : 'Skipped: ') + (row.sku || row.query) + '. Next in ' + wait + ' seconds…');
   const tid = (sender.tab && sender.tab.id) || tabId;
   try { await chrome.scripting.executeScript({ target: { tabId: tid }, args: [wait * 1000], func: ms => { setTimeout(() => chrome.runtime.sendMessage({ type: 'next' }), ms); } }); }
