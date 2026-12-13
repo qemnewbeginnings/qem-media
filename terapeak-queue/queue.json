@@ -1,240 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1212-103",
-   "query": "Joseph Abboud suit",
-   "condition": "used",
-   "sku": "K28-103",
-   "item": "Joseph Abboud mens black 2-button suit (jacket + pants) not photographed",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-104",
-   "query": "American Eagle long sleeve",
-   "condition": "used",
-   "sku": "K28-104",
-   "item": "American Eagle orange long sleeve tee, navy stripe not photographed",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-105",
-   "query": "Perry Ellis Portfolio shirt",
-   "condition": "used",
-   "sku": "K28-105",
-   "item": "Perry Ellis Portfolio white slim fit dress shirt not photographed",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-106",
-   "query": "Lauren Ralph Lauren pants",
-   "condition": "used",
-   "sku": "K28-106",
-   "item": "Lauren Ralph Lauren mens navy dress pants 34x32",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-107",
-   "query": "Calvin Klein dress shirt",
-   "condition": "used",
-   "sku": "K28-107",
-   "item": "Calvin Klein mens black slim stretch dress shirt not legible",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-108",
-   "query": "True Religion denim jacket",
-   "condition": "used",
-   "sku": "K28-108",
-   "item": "True Religion hooded dark wash denim trucker jacket, knit sleeves XXXL",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-109",
-   "query": "Kenneth Cole Reaction suitcase",
-   "condition": "used",
-   "sku": "K28-109",
-   "item": "Kenneth Cole Reaction large gray hardside expandable spinner suitcase, TSA lock large",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-110",
-   "query": "Fashion To Figure jumpsuit",
-   "condition": "used",
-   "sku": "K28-110",
-   "item": "FTF (Fashion To Figure) rust faux leather jumpsuit not photographed",
-   "batch": "Intake 12-12 #1 k",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-111",
-   "query": "Fashion Nova metallic dress",
-   "condition": "used",
-   "sku": "K28-111",
-   "item": "Fashion Nova bronze metallic mini top/dress not photographed",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-112",
-   "query": "Cacique chemise",
-   "condition": "used",
-   "sku": "K28-112",
-   "item": "Cacique hot pink satin and lace chemise 26/28",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-113",
-   "query": "Port Authority ladies jacket",
-   "condition": "used",
-   "sku": "K28-113",
-   "item": "Port Authority ladies black top/jacket 3XL",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-114",
-   "query": "popcorn mini dress",
-   "condition": "used",
-   "sku": "K28-114",
-   "item": "(no tag) teal popcorn texture mini dress, lace-up sides not photographed",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-115",
-   "query": "Bulls rhinestone dress",
-   "condition": "used",
-   "sku": "K28-115",
-   "item": "(unbranded) Bulls #23 black rhinestone jersey dress, lace-up sides XXXL",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-116",
-   "query": "Fashion Nova Men shirt",
-   "condition": "used",
-   "sku": "K28-116",
-   "item": "Fashion Nova Men multicolor stripe camp shirt XXXL",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-117",
-   "query": "Poster Grl skirt",
-   "condition": "used",
-   "sku": "K28-117",
-   "item": "Poster Grl (Dolls Kill) black shoelace lace-up mini skirt not photographed",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-118",
-   "query": "Fashion Nova jumpsuit",
-   "condition": "used",
-   "sku": "K28-118",
-   "item": "Fashion Nova neon lime ribbed tie-strap wide-leg jumpsuit not photographed",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-119",
-   "query": "Just Sexy chemise",
-   "condition": "used",
-   "sku": "K28-119",
-   "item": "Just Sexy Lingerie hot pink ruched mesh chemise not photographed",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-120",
-   "query": "Poison mesh top",
-   "condition": "used",
-   "sku": "K28-120",
-   "item": "Poison (band) mesh long sleeve skull and roses top (2022) 3X",
-   "batch": "Intake 12-12 #1 l",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-121",
-   "query": "Savage X Fenty dress",
-   "condition": "used",
-   "sku": "K28-121",
-   "item": "Savage X Fenty navy fleece hooded half-zip sweatshirt dress not photographed",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-122",
-   "query": "teddy hooded cardigan",
-   "condition": "used",
-   "sku": "K28-122",
-   "item": "(no brand) burgundy teddy fleece long hooded cardigan not photographed",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-123",
-   "query": "Adore Me babydoll",
-   "condition": "new",
-   "sku": "K28-123",
-   "item": "Adore Me black lace babydoll, new with tags 32A",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-124",
-   "query": "lace babydoll",
-   "condition": "used",
-   "sku": "K28-124",
-   "item": "(no tag) black mesh and lace babydoll not photographed",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-125",
-   "query": "Lane Bryant shirt dress",
-   "condition": "used",
-   "sku": "K28-125",
-   "item": "Lane Bryant black/white polka dot shirt dress 22/24",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-126",
-   "query": "velour rhinestone skirt",
-   "condition": "used",
-   "sku": "K28-126",
-   "item": "FTF (Fashion To Figure) lilac velour rhinestone butterfly mini skirt 4 (plus)",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-127",
-   "query": "Forever 21 Baddie skirt",
-   "condition": "used",
-   "sku": "K28-127",
-   "item": "Forever 21+ black \"Baddie\" rainbow print mini skirt 3X",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-128",
-   "query": "open back athletic top",
-   "condition": "used",
-   "sku": "K28-128",
-   "item": "(brand not photographed) lilac stripe-texture long sleeve athletic top, open twist back not photographed",
-   "batch": "Intake 12-12 #1 m",
-   "days": 90
-  },
-  {
    "id": "tp-1212-129",
    "query": "Nike mesh tee",
    "condition": "used",
@@ -884,6 +650,248 @@
    "query": "Barabas tuxedo blazer",
    "condition": "used",
    "firstQuery": "Barabas tuxedo blazer",
+   "tries": 2
+  },
+  {
+   "sku": "K28-107",
+   "item": "Calvin Klein mens black slim stretch dress shirt not legible",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90,
+   "id": "tp-1212-107-t2",
+   "query": "Calvin Klein dress shirt",
+   "condition": "used",
+   "firstQuery": "Calvin Klein dress shirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-108",
+   "item": "True Religion hooded dark wash denim trucker jacket, knit sleeves XXXL",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90,
+   "id": "tp-1212-108-t2",
+   "query": "True Religion denim jacket",
+   "condition": "used",
+   "firstQuery": "True Religion denim jacket",
+   "tries": 2
+  },
+  {
+   "sku": "K28-109",
+   "item": "Kenneth Cole Reaction large gray hardside expandable spinner suitcase, TSA lock large",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90,
+   "id": "tp-1212-109-t2",
+   "query": "Kenneth Cole Reaction suitcase",
+   "condition": "used",
+   "firstQuery": "Kenneth Cole Reaction suitcase",
+   "tries": 2
+  },
+  {
+   "sku": "K28-110",
+   "item": "FTF (Fashion To Figure) rust faux leather jumpsuit not photographed",
+   "batch": "Intake 12-12 #1 k",
+   "days": 90,
+   "id": "tp-1212-110-t2",
+   "query": "Fashion To Figure jumpsuit",
+   "condition": "used",
+   "firstQuery": "Fashion To Figure jumpsuit",
+   "tries": 2
+  },
+  {
+   "sku": "K28-111",
+   "item": "Fashion Nova bronze metallic mini top/dress not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-111-t2",
+   "query": "Fashion Nova metallic dress",
+   "condition": "used",
+   "firstQuery": "Fashion Nova metallic dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-112",
+   "item": "Cacique hot pink satin and lace chemise 26/28",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-112-t2",
+   "query": "Cacique chemise",
+   "condition": "used",
+   "firstQuery": "Cacique chemise",
+   "tries": 2
+  },
+  {
+   "sku": "K28-113",
+   "item": "Port Authority ladies black top/jacket 3XL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-113-t2",
+   "query": "Port Authority ladies jacket",
+   "condition": "used",
+   "firstQuery": "Port Authority ladies jacket",
+   "tries": 2
+  },
+  {
+   "sku": "K28-114",
+   "item": "(no tag) teal popcorn texture mini dress, lace-up sides not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-114-t2",
+   "query": "popcorn mini dress",
+   "condition": "used",
+   "firstQuery": "popcorn mini dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-115",
+   "item": "(unbranded) Bulls #23 black rhinestone jersey dress, lace-up sides XXXL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-115-t2",
+   "query": "Bulls rhinestone dress",
+   "condition": "used",
+   "firstQuery": "Bulls rhinestone dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-116",
+   "item": "Fashion Nova Men multicolor stripe camp shirt XXXL",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-116-t2",
+   "query": "Fashion Nova Men shirt",
+   "condition": "used",
+   "firstQuery": "Fashion Nova Men shirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-117",
+   "item": "Poster Grl (Dolls Kill) black shoelace lace-up mini skirt not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-117-t2",
+   "query": "Poster Grl skirt",
+   "condition": "used",
+   "firstQuery": "Poster Grl skirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-118",
+   "item": "Fashion Nova neon lime ribbed tie-strap wide-leg jumpsuit not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-118-t2",
+   "query": "Fashion Nova jumpsuit",
+   "condition": "used",
+   "firstQuery": "Fashion Nova jumpsuit",
+   "tries": 2
+  },
+  {
+   "sku": "K28-119",
+   "item": "Just Sexy Lingerie hot pink ruched mesh chemise not photographed",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-119-t2",
+   "query": "Just Sexy chemise",
+   "condition": "used",
+   "firstQuery": "Just Sexy chemise",
+   "tries": 2
+  },
+  {
+   "sku": "K28-120",
+   "item": "Poison (band) mesh long sleeve skull and roses top (2022) 3X",
+   "batch": "Intake 12-12 #1 l",
+   "days": 90,
+   "id": "tp-1212-120-t2",
+   "query": "Poison mesh top",
+   "condition": "used",
+   "firstQuery": "Poison mesh top",
+   "tries": 2
+  },
+  {
+   "sku": "K28-121",
+   "item": "Savage X Fenty navy fleece hooded half-zip sweatshirt dress not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-121-t2",
+   "query": "Savage X Fenty dress",
+   "condition": "used",
+   "firstQuery": "Savage X Fenty dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-122",
+   "item": "(no brand) burgundy teddy fleece long hooded cardigan not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-122-t2",
+   "query": "teddy hooded cardigan",
+   "condition": "used",
+   "firstQuery": "teddy hooded cardigan",
+   "tries": 2
+  },
+  {
+   "sku": "K28-123",
+   "item": "Adore Me black lace babydoll, new with tags 32A",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-123-t2",
+   "query": "Adore Me babydoll",
+   "condition": "new",
+   "firstQuery": "Adore Me babydoll",
+   "tries": 2
+  },
+  {
+   "sku": "K28-124",
+   "item": "(no tag) black mesh and lace babydoll not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-124-t2",
+   "query": "lace babydoll",
+   "condition": "used",
+   "firstQuery": "lace babydoll",
+   "tries": 2
+  },
+  {
+   "sku": "K28-125",
+   "item": "Lane Bryant black/white polka dot shirt dress 22/24",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-125-t2",
+   "query": "Lane Bryant shirt dress",
+   "condition": "used",
+   "firstQuery": "Lane Bryant shirt dress",
+   "tries": 2
+  },
+  {
+   "sku": "K28-126",
+   "item": "FTF (Fashion To Figure) lilac velour rhinestone butterfly mini skirt 4 (plus)",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-126-t2",
+   "query": "velour rhinestone skirt",
+   "condition": "used",
+   "firstQuery": "velour rhinestone skirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-127",
+   "item": "Forever 21+ black \"Baddie\" rainbow print mini skirt 3X",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-127-t2",
+   "query": "Forever 21 Baddie skirt",
+   "condition": "used",
+   "firstQuery": "Forever 21 Baddie skirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-128",
+   "item": "(brand not photographed) lilac stripe-texture long sleeve athletic top, open twist back not photographed",
+   "batch": "Intake 12-12 #1 m",
+   "days": 90,
+   "id": "tp-1212-128-t2",
+   "query": "open back athletic top",
+   "condition": "used",
+   "firstQuery": "open back athletic top",
    "tries": 2
   }
  ]
