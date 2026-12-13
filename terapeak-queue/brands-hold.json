@@ -1,180 +1,221 @@
 {
  "items": [
   {
-   "id": "br-1128-11",
-   "query": "Chinese Laundry shoes",
+   "sku": "",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-06-t2",
+   "query": "Duran Lantink",
    "condition": "used",
-   "item": "Chinese Laundry (C, Leave behind)",
-   "batch": "C video picks 11-28",
+   "firstQuery": "Duran Lantink",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Drecoll (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-07-t2",
+   "query": "Drecoll vintage",
+   "condition": "used",
+   "firstQuery": "Drecoll vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Daniel Andresen (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-09-t2",
+   "query": "Daniel Andresen",
+   "condition": "used",
+   "firstQuery": "Daniel Andresen",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dirk Van Saene (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-13-t2",
+   "query": "Dirk Van Saene",
+   "condition": "used",
+   "firstQuery": "Dirk Van Saene",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Delphine Delafon (D, Handbags)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-14-t2",
+   "query": "Delphine Delafon bag",
+   "condition": "used",
+   "firstQuery": "Delphine Delafon bag",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dubbleworks (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-15-t2",
+   "query": "Dubbleworks jeans",
+   "condition": "used",
+   "firstQuery": "Dubbleworks jeans",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dorothee Bis (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-18-t2",
+   "query": "Dorothee Bis vintage",
+   "condition": "used",
+   "firstQuery": "Dorothee Bis vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dany Tabet (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-02-t3",
+   "query": "Dany Tabet",
+   "condition": "",
+   "firstQuery": "Dany Tabet",
+   "tries": 3
+  },
+  {
+   "id": "br-1212-01",
+   "query": "Dundas",
+   "condition": "used",
+   "item": "Dundas (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-12",
-   "query": "Coach leather handbag",
+   "id": "br-1212-02",
+   "query": "Digby Morton vintage",
    "condition": "used",
-   "item": "Coach (C, Handbags)",
-   "batch": "C video picks 11-28",
+   "item": "Digby Morton (D, Vintage)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-13",
-   "query": "Chloe handbag",
+   "id": "br-1212-03",
+   "query": "Davidow vintage",
    "condition": "used",
-   "item": "Chloe (C, Handbags)",
-   "batch": "C video picks 11-28",
+   "item": "Davidow (D, Vintage)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-14",
-   "query": "Clare V clutch",
+   "id": "br-1212-04",
+   "query": "Demobaza",
    "condition": "used",
-   "item": "Clare V. (C, Handbags)",
-   "batch": "C video picks 11-28",
+   "item": "Demobaza (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-15",
-   "query": "Cole Haan handbag",
+   "id": "br-1212-05",
+   "query": "Duckie Brown",
    "condition": "used",
-   "item": "Cole Haan (C, Handbags)",
-   "batch": "C video picks 11-28",
+   "item": "Duckie Brown (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-16",
-   "query": "Charming Charlie purse",
+   "id": "br-1212-06",
+   "query": "Dhruv Kapoor",
    "condition": "used",
-   "item": "Charming Charlie (C, Leave behind)",
-   "batch": "C video picks 11-28",
+   "item": "Dhruv Kapoor (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-17",
-   "query": "Citizens of Humanity jeans",
+   "id": "br-1212-07",
+   "query": "Diet Butcher Slim Skin",
    "condition": "used",
-   "item": "Citizens of Humanity (C, Jeans)",
-   "batch": "C video picks 11-28",
+   "item": "Diet Butcher Slim Skin (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-18",
-   "query": "Carhartt double knee pants",
+   "id": "br-1212-08",
+   "query": "Descente jacket",
    "condition": "used",
-   "item": "Carhartt (C, Jeans)",
-   "batch": "C video picks 11-28",
+   "item": "Descente (D, Coats)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-19",
-   "query": "Cruel Girl jeans",
+   "id": "br-1212-09",
+   "query": "Diego Dolcini shoes",
    "condition": "used",
-   "item": "Cruel Girl (C, Jeans)",
-   "batch": "C video picks 11-28",
+   "item": "Diego Dolcini (D, Shoes)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-20",
-   "query": "Cinch jeans",
+   "id": "br-1212-10",
+   "query": "Dan Millstein vintage",
    "condition": "used",
-   "item": "Cinch (C, Jeans)",
-   "batch": "C video picks 11-28",
+   "item": "Dan Millstein (D, Vintage)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-21",
-   "query": "Cato jeans",
+   "id": "br-1212-11",
+   "query": "Dressedundressed",
    "condition": "used",
-   "item": "Cato (C, Leave behind)",
-   "batch": "C video picks 11-28",
+   "item": "Dressedundressed (D, Clothing)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-22",
-   "query": "Canada Goose parka",
+   "id": "br-1212-12",
+   "query": "Dr. Collectors jeans",
    "condition": "used",
-   "item": "Canada Goose (C, Coats)",
-   "batch": "C video picks 11-28",
+   "item": "Dr. Collectors (D, Jeans)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-23",
-   "query": "Carhartt jacket",
+   "id": "br-1212-13",
+   "query": "Denim 24/7",
    "condition": "used",
-   "item": "Carhartt (C, Coats)",
-   "batch": "C video picks 11-28",
+   "item": "Denim 24/7 (D, Leave behind)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-24",
-   "query": "Columbia jacket women",
+   "id": "br-1212-14",
+   "query": "Dia & Co",
    "condition": "used",
-   "item": "Columbia (C, Coats)",
-   "batch": "C video picks 11-28",
+   "item": "Dia & Co (D, Leave behind)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-25",
-   "query": "Cole Haan coat",
+   "id": "br-1212-15",
+   "query": "Demanding by Say What?",
    "condition": "used",
-   "item": "Cole Haan (C, Coats)",
-   "batch": "C video picks 11-28",
+   "item": "Demanding by Say What? (D, Leave behind)",
+   "batch": "brands 12-12",
    "days": 90
   },
   {
-   "id": "br-1128-26",
-   "query": "Chaps coat",
+   "id": "br-1212-16",
+   "query": "Dick's Sporting Goods",
    "condition": "used",
-   "item": "Chaps (C, Leave behind)",
-   "batch": "C video picks 11-28",
-   "days": 90
-  },
-  {
-   "id": "br-1129-01",
-   "query": "Chaco sandals",
-   "condition": "used",
-   "item": "Chaco (C, Shoes)",
-   "batch": "C video swaps 11-29",
-   "days": 90
-  },
-  {
-   "id": "br-1129-02",
-   "query": "Cotopaxi fleece jacket",
-   "condition": "used",
-   "item": "Cotopaxi (C, Clothing)",
-   "batch": "C video swaps 11-29",
-   "days": 90
-  },
-  {
-   "id": "br-1129-03",
-   "query": "Comme des Garcons Play shirt",
-   "condition": "used",
-   "item": "Comme des Garcons (C, Clothing)",
-   "batch": "C video swaps 11-29",
-   "days": 90
-  },
-  {
-   "id": "br-1129-04",
-   "query": "Chippewa boots",
-   "condition": "used",
-   "item": "Chippewa (C, Shoes)",
-   "batch": "C video swaps 11-29",
-   "days": 90
-  },
-  {
-   "id": "br-1129-05",
-   "query": "Corral boots women",
-   "condition": "used",
-   "item": "Corral (C, Shoes)",
-   "batch": "C video swaps 11-29",
-   "days": 90
-  },
-  {
-   "id": "br-1129-06",
-   "query": "Coldwater Creek top",
-   "condition": "used",
-   "item": "Coldwater Creek (C, Leave behind)",
-   "batch": "C video swaps 11-29",
+   "item": "Dick's Sporting Goods (D, Leave behind)",
+   "batch": "brands 12-12",
    "days": 90
   }
- ]
+ ],
+ "note": "HELD 12-13 for Hellertown lot (D). Move back into brands.json when tp-1212-01..143 are done."
 }
