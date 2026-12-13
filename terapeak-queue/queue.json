@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1212-64",
-   "query": "Phenomenal race car shirt",
-   "condition": "used",
-   "sku": "K28-064",
-   "item": "XC \"Phenomenal 2020\" race car tee M",
-   "batch": "Intake 12-12 #1 g",
-   "days": 90
-  },
-  {
    "id": "tp-1212-65",
    "query": "Melody Ehsani shorts",
    "condition": "used",
@@ -1114,6 +1105,17 @@
    "query": "Upperclass Boys Club sweatshirt",
    "condition": "used",
    "firstQuery": "Upperclass Boys Club sweatshirt",
+   "tries": 2
+  },
+  {
+   "sku": "K28-064",
+   "item": "XC \"Phenomenal 2020\" race car tee M",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90,
+   "id": "tp-1212-64-t2",
+   "query": "Phenomenal race car shirt",
+   "condition": "used",
+   "firstQuery": "Phenomenal race car shirt",
    "tries": 2
   }
  ]
