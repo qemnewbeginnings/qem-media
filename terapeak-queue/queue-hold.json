@@ -137,132 +137,132 @@
    "item": "C9 Champion Herbalife 24 orange/pink 1/4 zip hooded top M",
    "batch": "Intake 12-12 #1 d",
    "days": 90,
-   "id": "tp-1212-33-t2",
+   "id": "tp-1212-33-t3",
    "query": "Herbalife quarter zip",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Herbalife quarter zip",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-035",
    "item": "Cubanfit pink long sleeve fitted crop athletic top L",
    "batch": "Intake 12-12 #1 d",
    "days": 90,
-   "id": "tp-1212-35-t2",
+   "id": "tp-1212-35-t3",
    "query": "Cubanfit crop top",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Cubanfit crop top",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-037",
    "item": "BDG (Urban Outfitters) burgundy nylon track pants, cream piping L",
    "batch": "Intake 12-12 #1 d",
    "days": 90,
-   "id": "tp-1212-37-t2",
+   "id": "tp-1212-37-t3",
    "query": "BDG track pants",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "BDG track pants",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-039",
    "item": "Aeropostale sage green bomber jacket M",
    "batch": "Intake 12-12 #1 d",
    "days": 90,
-   "id": "tp-1212-39-t2",
+   "id": "tp-1212-39-t3",
    "query": "Aeropostale bomber jacket",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Aeropostale bomber jacket",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-041",
    "item": "Gucci (?) cream canvas tote with frame logo print one size",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-41-t2",
+   "id": "tp-1212-41-t3",
    "query": "Gucci canvas tote",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Gucci canvas tote",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-043",
    "item": "Fabletics pink lined shorts not photographed",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-43-t2",
+   "id": "tp-1212-43-t3",
    "query": "Fabletics shorts",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Fabletics shorts",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-044",
    "item": "Prince Pickleball blue/white zip windbreaker M",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-44-t2",
+   "id": "tp-1212-44-t3",
    "query": "Prince pickleball windbreaker",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Prince pickleball windbreaker",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-045",
    "item": "Cider sky blue ribbed knit midi slip dress, daisy and bee embroidery M",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-45-t2",
-   "query": "Cider embroidered knit dress",
-   "condition": "used",
+   "id": "tp-1212-45-t3",
+   "query": "Cider embroidered knit",
+   "condition": "",
    "firstQuery": "Cider embroidered knit dress",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-047",
    "item": "Ardene Collective lilac leggings M",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-47-t2",
+   "id": "tp-1212-47-t3",
    "query": "Ardene leggings",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Ardene leggings",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-049",
    "item": "Ardene Collective light blue ribbed long sleeve top L-XL",
    "batch": "Intake 12-12 #1 e",
    "days": 90,
-   "id": "tp-1212-49-t2",
+   "id": "tp-1212-49-t3",
    "query": "Ardene ribbed top",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Ardene ribbed top",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-051",
    "item": "Victoria's Secret PINK black nylon jogger pants XS",
    "batch": "Intake 12-12 #1 f",
    "days": 90,
-   "id": "tp-1212-51-t2",
+   "id": "tp-1212-51-t3",
    "query": "PINK nylon joggers",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "PINK nylon joggers",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-053",
    "item": "Ardene Collective light blue ribbed long sleeve top L-XL",
    "batch": "Intake 12-12 #1 f",
    "days": 90,
-   "id": "tp-1212-53-t2",
+   "id": "tp-1212-53-t3",
    "query": "Ardene ribbed top",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Ardene ribbed top",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "K28-055",
