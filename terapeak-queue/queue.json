@@ -1,51 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1212-59",
-   "query": "North Face fleece pullover",
-   "condition": "used",
-   "sku": "K28-059",
-   "item": "The North Face mens black grid fleece 1/4 zip S",
-   "batch": "Intake 12-12 #1 f",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-60",
-   "query": "Nike Eagles leggings",
-   "condition": "used",
-   "sku": "K28-060",
-   "item": "Nike Philadelphia Eagles black leggings, teal stripes (02/2021) hidden",
-   "batch": "Intake 12-12 #1 f",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-61",
-   "query": "North Face rain jacket",
-   "condition": "used",
-   "sku": "K28-061",
-   "item": "The North Face womens black rain jacket L",
-   "batch": "Intake 12-12 #1 g",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-62",
-   "query": "Hocus Pocus shirt",
-   "condition": "used",
-   "sku": "K28-062",
-   "item": "Disney Hocus Pocus tee XL",
-   "batch": "Intake 12-12 #1 g",
-   "days": 90
-  },
-  {
-   "id": "tp-1212-63",
-   "query": "Upperclass Boys Club sweatshirt",
-   "condition": "used",
-   "sku": "K28-063",
-   "item": "Upperclass Boys Club black sweatshirt, headdress graphic XS",
-   "batch": "Intake 12-12 #1 g",
-   "days": 90
-  },
-  {
    "id": "tp-1212-64",
    "query": "Phenomenal race car shirt",
    "condition": "used",
@@ -1148,6 +1103,17 @@
    "query": "Jalen Hurts hoodie",
    "condition": "used",
    "firstQuery": "Jalen Hurts hoodie",
+   "tries": 2
+  },
+  {
+   "sku": "K28-063",
+   "item": "Upperclass Boys Club black sweatshirt, headdress graphic XS",
+   "batch": "Intake 12-12 #1 g",
+   "days": 90,
+   "id": "tp-1212-63-t2",
+   "query": "Upperclass Boys Club sweatshirt",
+   "condition": "used",
+   "firstQuery": "Upperclass Boys Club sweatshirt",
    "tries": 2
   }
  ]
