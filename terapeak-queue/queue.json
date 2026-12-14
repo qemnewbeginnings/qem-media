@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "sku": "K28-001",
-   "item": "A New Day faux fur coat, mauve/brown XS",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-01-t4",
-   "query": "A New Day",
-   "condition": "",
-   "firstQuery": "A New Day",
-   "tries": 4
-  },
-  {
-   "sku": "K28-004",
-   "item": "Forever 21 zebra print midi dress with lace trim S",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-04-t3",
-   "query": "Forever 21 zebra",
-   "condition": "",
-   "firstQuery": "Forever 21 zebra dress",
-   "tries": 3
-  },
-  {
-   "sku": "K28-005",
-   "item": "Cotton Express black satin bustier top S",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-05-t3",
-   "query": "Cotton Express bustier",
-   "condition": "",
-   "firstQuery": "Cotton Express bustier top",
-   "tries": 3
-  },
-  {
-   "sku": "K28-006",
-   "item": "Adika black faux leather pants M",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-06-t3",
-   "query": "Adika faux leather",
-   "condition": "",
-   "firstQuery": "Adika faux leather pants",
-   "tries": 3
-  },
-  {
-   "sku": "K28-007",
-   "item": "365 by All-State red velvet coat not photographed",
-   "batch": "Intake 12-12 #1",
-   "days": 90,
-   "id": "tp-1212-07-t3",
-   "query": "vintage red velvet",
-   "condition": "",
-   "firstQuery": "vintage red velvet coat",
-   "tries": 3
-  },
-  {
    "sku": "K28-009",
    "item": "Champion gray pullover hoodie, embroidered C logo S",
    "batch": "Intake 12-12 #1",
@@ -911,6 +856,17 @@
    "query": "Allen Schwartz jacquard",
    "condition": "",
    "firstQuery": "Allen Schwartz jacquard",
+   "tries": 4
+  },
+  {
+   "sku": "K28-006",
+   "item": "Adika black faux leather pants M",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "id": "tp-1212-06-t4",
+   "query": "Adika faux leather",
+   "condition": "",
+   "firstQuery": "Adika faux leather",
    "tries": 4
   }
  ]
