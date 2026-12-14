@@ -2,17 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Duran Lantink (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-06-t2",
-   "query": "Duran Lantink",
-   "condition": "used",
-   "firstQuery": "Duran Lantink",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Drecoll (D, Vintage)",
    "batch": "brands 12-11",
    "days": 90,
@@ -415,6 +404,17 @@
    "item": "Easywear by Chico's (E, Leave behind)",
    "batch": "E video candidates 12-14",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-06-t3",
+   "query": "Duran Lantink",
+   "condition": "",
+   "firstQuery": "Duran Lantink",
+   "tries": 3
   }
  ]
 }
