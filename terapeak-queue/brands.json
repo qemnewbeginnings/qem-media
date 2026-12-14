@@ -1,93 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1214-22",
-   "query": "Energie",
-   "condition": "used",
-   "item": "Energie (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-23",
-   "query": "Ellos",
-   "condition": "used",
-   "item": "Ellos (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-24",
-   "query": "Everly Grey",
-   "condition": "used",
-   "item": "Everly Grey (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-25",
-   "query": "Easywear by Chico's",
-   "condition": "used",
-   "item": "Easywear by Chico's (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Duran Lantink (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-06-t3",
-   "query": "Duran Lantink",
-   "condition": "",
-   "firstQuery": "Duran Lantink",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Drecoll (D, Vintage)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-07-t3",
-   "query": "Drecoll vintage",
-   "condition": "",
-   "firstQuery": "Drecoll vintage",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Daniel Andresen (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-09-t3",
-   "query": "Daniel Andresen",
-   "condition": "",
-   "firstQuery": "Daniel Andresen",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Dirk Van Saene (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-13-t3",
-   "query": "Dirk Van Saene",
-   "condition": "",
-   "firstQuery": "Dirk Van Saene",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Delphine Delafon (D, Handbags)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-14-t3",
-   "query": "Delphine Delafon bag",
-   "condition": "",
-   "firstQuery": "Delphine Delafon bag",
-   "tries": 3
-  },
-  {
    "sku": "",
    "item": "Dubbleworks (D, Jeans)",
    "batch": "brands 12-11",
@@ -174,6 +87,50 @@
    "condition": "used",
    "firstQuery": "Ecoalf jacket",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Everly Grey (E, Leave behind)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-24-t2",
+   "query": "Everly Grey",
+   "condition": "used",
+   "firstQuery": "Everly Grey",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Easywear by Chico's (E, Leave behind)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-25-t2",
+   "query": "Easywear by Chico's",
+   "condition": "used",
+   "firstQuery": "Easywear by Chico's",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-06-t4",
+   "query": "Duran Lantink",
+   "condition": "",
+   "firstQuery": "Duran Lantink",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Delphine Delafon (D, Handbags)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-14-t4",
+   "query": "Delphine Delafon bag",
+   "condition": "",
+   "firstQuery": "Delphine Delafon bag",
+   "tries": 4
   }
  ]
 }
