@@ -1,254 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1212-07",
-   "query": "Diet Butcher Slim Skin",
-   "condition": "used",
-   "item": "Diet Butcher Slim Skin (D, Clothing)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-08",
-   "query": "Descente jacket",
-   "condition": "used",
-   "item": "Descente (D, Coats)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-09",
-   "query": "Diego Dolcini shoes",
-   "condition": "used",
-   "item": "Diego Dolcini (D, Shoes)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-10",
-   "query": "Dan Millstein vintage",
-   "condition": "used",
-   "item": "Dan Millstein (D, Vintage)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-11",
-   "query": "Dressedundressed",
-   "condition": "used",
-   "item": "Dressedundressed (D, Clothing)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-12",
-   "query": "Dr. Collectors jeans",
-   "condition": "used",
-   "item": "Dr. Collectors (D, Jeans)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-13",
-   "query": "Denim 24/7",
-   "condition": "used",
-   "item": "Denim 24/7 (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-14",
-   "query": "Dia & Co",
-   "condition": "used",
-   "item": "Dia & Co (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-15",
-   "query": "Demanding by Say What?",
-   "condition": "used",
-   "item": "Demanding by Say What? (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1212-16",
-   "query": "Dick's Sporting Goods",
-   "condition": "used",
-   "item": "Dick's Sporting Goods (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90
-  },
-  {
-   "id": "br-1214-01",
-   "query": "Enfants Riches Deprimes",
-   "condition": "used",
-   "item": "Enfants Riches Deprimes (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-02",
-   "query": "Erdem",
-   "condition": "used",
-   "item": "Erdem (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-03",
-   "query": "Emilia Wickstead",
-   "condition": "used",
-   "item": "Emilia Wickstead (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-04",
-   "query": "ERL",
-   "condition": "used",
-   "item": "ERL (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-05",
-   "query": "Emilio Pucci",
-   "condition": "used",
-   "item": "Emilio Pucci (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-06",
-   "query": "Etro",
-   "condition": "used",
-   "item": "Etro (E, Clothing)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-07",
-   "query": "Edward Green shoes",
-   "condition": "used",
-   "item": "Edward Green (E, Shoes)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-08",
-   "query": "Eytys shoes",
-   "condition": "used",
-   "item": "Eytys (E, Shoes)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-09",
-   "query": "Ecco shoes",
-   "condition": "used",
-   "item": "Ecco (E, Shoes)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-10",
-   "query": "El Naturalista shoes",
-   "condition": "used",
-   "item": "El Naturalista (E, Shoes)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-11",
-   "query": "Eastlogue jacket",
-   "condition": "used",
-   "item": "Eastlogue (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-12",
-   "query": "Ecoalf jacket",
-   "condition": "used",
-   "item": "Ecoalf (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-13",
-   "query": "Eddie Bauer jacket",
-   "condition": "used",
-   "item": "Eddie Bauer (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-14",
-   "query": "Etienne Aigner bag",
-   "condition": "used",
-   "item": "Etienne Aigner (E, Handbags)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-15",
-   "query": "Elaine Turner bag",
-   "condition": "used",
-   "item": "Elaine Turner (E, Handbags)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-16",
-   "query": "Evisu jeans",
-   "condition": "used",
-   "item": "Evisu (E, Jeans)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-17",
-   "query": "Edwin jeans",
-   "condition": "used",
-   "item": "Edwin (E, Jeans)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-18",
-   "query": "Earnest Sewn jeans",
-   "condition": "used",
-   "item": "Earnest Sewn (E, Jeans)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-19",
-   "query": "Easy Spirit",
-   "condition": "used",
-   "item": "Easy Spirit (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-20",
-   "query": "Express",
-   "condition": "used",
-   "item": "Express (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
-   "id": "br-1214-21",
-   "query": "Enyce",
-   "condition": "used",
-   "item": "Enyce (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90
-  },
-  {
    "id": "br-1214-22",
    "query": "Energie",
    "condition": "used",
@@ -367,6 +119,61 @@
    "condition": "",
    "firstQuery": "Dany Tabet",
    "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Diego Dolcini (D, Shoes)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-09-t2",
+   "query": "Diego Dolcini shoes",
+   "condition": "used",
+   "firstQuery": "Diego Dolcini shoes",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dan Millstein (D, Vintage)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-10-t2",
+   "query": "Dan Millstein vintage",
+   "condition": "used",
+   "firstQuery": "Dan Millstein vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Demanding by Say What? (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-15-t2",
+   "query": "Demanding by Say What?",
+   "condition": "used",
+   "firstQuery": "Demanding by Say What?",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Eastlogue (E, Coats)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-11-t2",
+   "query": "Eastlogue jacket",
+   "condition": "used",
+   "firstQuery": "Eastlogue jacket",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Ecoalf (E, Coats)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-12-t2",
+   "query": "Ecoalf jacket",
+   "condition": "used",
+   "firstQuery": "Ecoalf jacket",
+   "tries": 2
   }
  ]
 }
