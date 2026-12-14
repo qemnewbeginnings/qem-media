@@ -2,50 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Demanding by Say What? (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-15-t2",
-   "query": "Demanding by Say What?",
-   "condition": "used",
-   "firstQuery": "Demanding by Say What?",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Eastlogue (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-11-t2",
-   "query": "Eastlogue jacket",
-   "condition": "used",
-   "firstQuery": "Eastlogue jacket",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Ecoalf (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-12-t2",
-   "query": "Ecoalf jacket",
-   "condition": "used",
-   "firstQuery": "Ecoalf jacket",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Everly Grey (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-24-t2",
-   "query": "Everly Grey",
-   "condition": "used",
-   "firstQuery": "Everly Grey",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Easywear by Chico's (E, Leave behind)",
    "batch": "E video candidates 12-14",
    "days": 90,
@@ -119,6 +75,50 @@
    "query": "Dan Millstein vintage",
    "condition": "",
    "firstQuery": "Dan Millstein vintage",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Demanding by Say What? (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-15-t3",
+   "query": "Demanding by Say",
+   "condition": "",
+   "firstQuery": "Demanding by Say What?",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Eastlogue (E, Coats)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-11-t3",
+   "query": "Eastlogue jacket",
+   "condition": "",
+   "firstQuery": "Eastlogue jacket",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Ecoalf (E, Coats)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-12-t3",
+   "query": "Ecoalf jacket",
+   "condition": "",
+   "firstQuery": "Ecoalf jacket",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Everly Grey (E, Leave behind)",
+   "batch": "E video candidates 12-14",
+   "days": 90,
+   "id": "br-1214-24-t3",
+   "query": "Everly Grey",
+   "condition": "",
+   "firstQuery": "Everly Grey",
    "tries": 3
   }
  ]
