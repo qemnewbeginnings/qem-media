@@ -2,61 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Dubbleworks (D, Jeans)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-15-t3",
-   "query": "Dubbleworks jeans",
-   "condition": "",
-   "firstQuery": "Dubbleworks jeans",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Dorothee Bis (D, Vintage)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-18-t3",
-   "query": "Dorothee Bis vintage",
-   "condition": "",
-   "firstQuery": "Dorothee Bis vintage",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Dany Tabet (D, Clothing)",
-   "batch": "brands 12-11",
-   "days": 90,
-   "id": "br-1211-02-t4",
-   "query": "Dany Tabet",
-   "condition": "",
-   "firstQuery": "Dany Tabet",
-   "tries": 4
-  },
-  {
-   "sku": "",
-   "item": "Diego Dolcini (D, Shoes)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-09-t2",
-   "query": "Diego Dolcini shoes",
-   "condition": "used",
-   "firstQuery": "Diego Dolcini shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Dan Millstein (D, Vintage)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-10-t2",
-   "query": "Dan Millstein vintage",
-   "condition": "used",
-   "firstQuery": "Dan Millstein vintage",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Demanding by Say What? (D, Leave behind)",
    "batch": "brands 12-12",
    "days": 90,
@@ -131,6 +76,50 @@
    "condition": "",
    "firstQuery": "Delphine Delafon bag",
    "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Dubbleworks (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-15-t4",
+   "query": "Dubbleworks jeans",
+   "condition": "",
+   "firstQuery": "Dubbleworks jeans",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Dorothee Bis (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-18-t4",
+   "query": "Dorothee Bis vintage",
+   "condition": "",
+   "firstQuery": "Dorothee Bis vintage",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Diego Dolcini (D, Shoes)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-09-t3",
+   "query": "Diego Dolcini shoes",
+   "condition": "",
+   "firstQuery": "Diego Dolcini shoes",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Dan Millstein (D, Vintage)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-10-t3",
+   "query": "Dan Millstein vintage",
+   "condition": "",
+   "firstQuery": "Dan Millstein vintage",
+   "tries": 3
   }
  ]
 }
