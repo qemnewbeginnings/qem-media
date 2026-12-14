@@ -1,3 +1,220 @@
 {
- "items": []
+ "items": [
+  {
+   "sku": "",
+   "item": "Duran Lantink (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-06-t2",
+   "query": "Duran Lantink",
+   "condition": "used",
+   "firstQuery": "Duran Lantink",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Drecoll (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-07-t2",
+   "query": "Drecoll vintage",
+   "condition": "used",
+   "firstQuery": "Drecoll vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Daniel Andresen (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-09-t2",
+   "query": "Daniel Andresen",
+   "condition": "used",
+   "firstQuery": "Daniel Andresen",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dirk Van Saene (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-13-t2",
+   "query": "Dirk Van Saene",
+   "condition": "used",
+   "firstQuery": "Dirk Van Saene",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Delphine Delafon (D, Handbags)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-14-t2",
+   "query": "Delphine Delafon bag",
+   "condition": "used",
+   "firstQuery": "Delphine Delafon bag",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dubbleworks (D, Jeans)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-15-t2",
+   "query": "Dubbleworks jeans",
+   "condition": "used",
+   "firstQuery": "Dubbleworks jeans",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dorothee Bis (D, Vintage)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-18-t2",
+   "query": "Dorothee Bis vintage",
+   "condition": "used",
+   "firstQuery": "Dorothee Bis vintage",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Dany Tabet (D, Clothing)",
+   "batch": "brands 12-11",
+   "days": 90,
+   "id": "br-1211-02-t3",
+   "query": "Dany Tabet",
+   "condition": "",
+   "firstQuery": "Dany Tabet",
+   "tries": 3
+  },
+  {
+   "id": "br-1212-01",
+   "query": "Dundas",
+   "condition": "used",
+   "item": "Dundas (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-02",
+   "query": "Digby Morton vintage",
+   "condition": "used",
+   "item": "Digby Morton (D, Vintage)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-03",
+   "query": "Davidow vintage",
+   "condition": "used",
+   "item": "Davidow (D, Vintage)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-04",
+   "query": "Demobaza",
+   "condition": "used",
+   "item": "Demobaza (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-05",
+   "query": "Duckie Brown",
+   "condition": "used",
+   "item": "Duckie Brown (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-06",
+   "query": "Dhruv Kapoor",
+   "condition": "used",
+   "item": "Dhruv Kapoor (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-07",
+   "query": "Diet Butcher Slim Skin",
+   "condition": "used",
+   "item": "Diet Butcher Slim Skin (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-08",
+   "query": "Descente jacket",
+   "condition": "used",
+   "item": "Descente (D, Coats)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-09",
+   "query": "Diego Dolcini shoes",
+   "condition": "used",
+   "item": "Diego Dolcini (D, Shoes)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-10",
+   "query": "Dan Millstein vintage",
+   "condition": "used",
+   "item": "Dan Millstein (D, Vintage)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-11",
+   "query": "Dressedundressed",
+   "condition": "used",
+   "item": "Dressedundressed (D, Clothing)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-12",
+   "query": "Dr. Collectors jeans",
+   "condition": "used",
+   "item": "Dr. Collectors (D, Jeans)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-13",
+   "query": "Denim 24/7",
+   "condition": "used",
+   "item": "Denim 24/7 (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-14",
+   "query": "Dia & Co",
+   "condition": "used",
+   "item": "Dia & Co (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-15",
+   "query": "Demanding by Say What?",
+   "condition": "used",
+   "item": "Demanding by Say What? (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90
+  },
+  {
+   "id": "br-1212-16",
+   "query": "Dick's Sporting Goods",
+   "condition": "used",
+   "item": "Dick's Sporting Goods (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90
+  }
+ ]
 }
