@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "tp-1212-06-t5",
+   "sku": "K28-006",
+   "item": "Adika black faux leather pants M",
+   "batch": "Intake 12-12 #1",
+   "days": 90,
+   "query": "Adika pants",
+   "condition": "",
+   "firstQuery": "Adika faux leather",
+   "tries": 5
+  },
+  {
    "sku": "K28-030",
    "item": "(no tag photo) pink long sleeve \"199X Phenomenal\" graffiti tee not photographed",
    "batch": "Intake 12-12 #1 c",
