@@ -1,26 +1,3 @@
 {
- "items": [
-  {
-   "sku": "K28-035",
-   "item": "CubanNet pink long sleeve fitted crop athletic top L (lot with K28-079)",
-   "batch": "Intake 12-12 #1 CubanNet lot",
-   "days": 90,
-   "id": "tp-1215-cn01-t6",
-   "query": "athletic crop top long sleeve",
-   "condition": "",
-   "firstQuery": "CubanNet crop top",
-   "tries": 6
-  },
-  {
-   "sku": "K28-079",
-   "item": "CubanNet neon lime athletic tee S (lot with K28-035)",
-   "batch": "Intake 12-12 #1 CubanNet lot",
-   "days": 90,
-   "id": "tp-1215-cn02-t6",
-   "query": "neon athletic tee",
-   "condition": "",
-   "firstQuery": "CubanNet shirt",
-   "tries": 6
-  }
- ]
+ "items": []
 }
