@@ -1,26 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "Dia & Co (D, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90,
-   "id": "br-1215-04-t2",
-   "query": "Dia & Co plus",
-   "condition": "used",
-   "firstQuery": "Dia & Co plus top",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Equipment (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90,
-   "id": "br-1215-09-t2",
-   "query": "Equipment silk blouse",
-   "condition": "used",
-   "firstQuery": "Equipment silk blouse",
-   "tries": 2
-  }
- ]
+ "items": []
 }
