@@ -2,50 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Diego Dolcini (D, Shoes)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-09-t3",
-   "query": "Diego Dolcini shoes",
-   "condition": "",
-   "firstQuery": "Diego Dolcini shoes",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Dan Millstein (D, Vintage)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-10-t3",
-   "query": "Dan Millstein vintage",
-   "condition": "",
-   "firstQuery": "Dan Millstein vintage",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Demanding by Say What? (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-15-t3",
-   "query": "Demanding by Say",
-   "condition": "",
-   "firstQuery": "Demanding by Say What?",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Eastlogue (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-11-t3",
-   "query": "Eastlogue jacket",
-   "condition": "",
-   "firstQuery": "Eastlogue jacket",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Ecoalf (E, Coats)",
    "batch": "E video candidates 12-14",
    "days": 90,
@@ -265,6 +221,28 @@
    "item": "Ever-Pretty (E, Leave behind)",
    "batch": "brands 12-15",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Diego Dolcini (D, Shoes)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-09-t4",
+   "query": "Diego Dolcini shoes",
+   "condition": "",
+   "firstQuery": "Diego Dolcini shoes",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Demanding by Say What? (D, Leave behind)",
+   "batch": "brands 12-12",
+   "days": 90,
+   "id": "br-1212-15-t4",
+   "query": "Demanding by Say",
+   "condition": "",
+   "firstQuery": "Demanding by Say",
+   "tries": 4
   }
  ]
 }
