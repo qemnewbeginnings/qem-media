@@ -2,247 +2,25 @@
  "items": [
   {
    "sku": "",
-   "item": "Ecoalf (E, Coats)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-12-t3",
-   "query": "Ecoalf jacket",
-   "condition": "",
-   "firstQuery": "Ecoalf jacket",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Everly Grey (E, Leave behind)",
-   "batch": "E video candidates 12-14",
-   "days": 90,
-   "id": "br-1214-24-t3",
-   "query": "Everly Grey",
-   "condition": "",
-   "firstQuery": "Everly Grey",
-   "tries": 3
-  },
-  {
-   "id": "br-1215-01",
-   "query": "ERL hoodie",
-   "condition": "used",
-   "item": "ERL (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-02",
-   "query": "Express Editor pants",
-   "condition": "used",
-   "item": "Express (E, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-03",
-   "query": "Energie jeans",
-   "condition": "used",
-   "item": "Energie (E, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-04",
-   "query": "Dia & Co plus top",
-   "condition": "used",
    "item": "Dia & Co (D, Leave behind)",
    "batch": "brands 12-15",
-   "days": 90
+   "days": 90,
+   "id": "br-1215-04-t2",
+   "query": "Dia & Co plus",
+   "condition": "used",
+   "firstQuery": "Dia & Co plus top",
+   "tries": 2
   },
   {
-   "id": "br-1215-05",
-   "query": "Dundas dress",
-   "condition": "used",
-   "item": "Dundas (D, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-06",
-   "query": "Eileen Fisher linen",
-   "condition": "used",
-   "item": "Eileen Fisher (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-07",
-   "query": "Escada blazer",
-   "condition": "used",
-   "item": "Escada (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-08",
-   "query": "Ermenegildo Zegna",
-   "condition": "used",
-   "item": "Ermenegildo Zegna (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-09",
-   "query": "Equipment silk blouse",
-   "condition": "used",
+   "sku": "",
    "item": "Equipment (E, Clothing)",
    "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-10",
-   "query": "Engineered Garments",
-   "condition": "used",
-   "item": "Engineered Garments (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-11",
-   "query": "Eastland shoes",
-   "condition": "used",
-   "item": "Eastland (E, Shoes)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-12",
-   "query": "Ebbets Field Flannels",
-   "condition": "used",
-   "item": "Ebbets Field Flannels (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-13",
-   "query": "Ellery",
-   "condition": "used",
-   "item": "Ellery (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-14",
-   "query": "Emma Domb dress",
-   "condition": "used",
-   "item": "Emma Domb (E, Vintage)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-15",
-   "query": "Esprit vintage",
-   "condition": "used",
-   "item": "Esprit (E, Vintage)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-16",
-   "query": "Ed Hardy",
-   "condition": "used",
-   "item": "Ed Hardy (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-17",
-   "query": "Eastman Leather jacket",
-   "condition": "used",
-   "item": "Eastman Leather (E, Coats)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-18",
-   "query": "Eric Emanuel shorts",
-   "condition": "used",
-   "item": "Eric Emanuel (E, Clothing)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-19",
-   "query": "Edie Parker clutch",
-   "condition": "used",
-   "item": "Edie Parker (E, Handbags)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-20",
-   "query": "Enid Collins bag",
-   "condition": "used",
-   "item": "Enid Collins (E, Vintage)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-21",
-   "query": "Earl Jean",
-   "condition": "used",
-   "item": "Earl Jean (E, Jeans)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-22",
-   "query": "EMU Australia boots",
-   "condition": "used",
-   "item": "EMU Australia (E, Shoes)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-23",
-   "query": "Emery Rose",
-   "condition": "used",
-   "item": "Emery Rose (E, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-24",
-   "query": "Elle top",
-   "condition": "used",
-   "item": "Elle (E, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "id": "br-1215-25",
-   "query": "Ever-Pretty dress",
-   "condition": "used",
-   "item": "Ever-Pretty (E, Leave behind)",
-   "batch": "brands 12-15",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Diego Dolcini (D, Shoes)",
-   "batch": "brands 12-12",
    "days": 90,
-   "id": "br-1212-09-t4",
-   "query": "Diego Dolcini shoes",
-   "condition": "",
-   "firstQuery": "Diego Dolcini shoes",
-   "tries": 4
-  },
-  {
-   "sku": "",
-   "item": "Demanding by Say What? (D, Leave behind)",
-   "batch": "brands 12-12",
-   "days": 90,
-   "id": "br-1212-15-t4",
-   "query": "Demanding by Say",
-   "condition": "",
-   "firstQuery": "Demanding by Say",
-   "tries": 4
+   "id": "br-1215-09-t2",
+   "query": "Equipment silk blouse",
+   "condition": "used",
+   "firstQuery": "Equipment silk blouse",
+   "tries": 2
   }
  ]
 }
