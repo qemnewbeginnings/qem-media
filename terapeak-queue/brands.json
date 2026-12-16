@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1216-06",
-   "query": "Etnies shoes",
-   "condition": "used",
-   "item": "Etnies (E, Shoes)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-07",
-   "query": "Emerica shoes",
-   "condition": "used",
-   "item": "Emerica (E, Shoes)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-08",
-   "query": "Ecko Unltd",
-   "condition": "used",
-   "item": "Ecko Unltd (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
    "id": "br-1216-09",
    "query": "Elizabeth and James",
    "condition": "used",
