@@ -1,23 +1,15 @@
 {
  "items": [
   {
-   "id": "br-1216-25",
-   "query": "Erika",
-   "condition": "used",
-   "item": "Erika (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "EV1 from Ellen Degeneres (E, Leave behind)",
    "batch": "brands 12-16",
    "days": 90,
-   "id": "br-1216-21-t2",
+   "id": "br-1216-21-t3",
    "query": "EV1 Ellen Degeneres",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "EV1 Ellen Degeneres",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
