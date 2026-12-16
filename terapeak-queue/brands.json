@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1216-01",
-   "query": "Zegna blazer",
-   "condition": "used",
-   "item": "Ermenegildo Zegna (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-02",
-   "query": "Eddie Bauer vintage goose down",
-   "condition": "used",
-   "item": "Eddie Bauer (E, Coats)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-03",
-   "query": "Ellen Tracy",
-   "condition": "used",
-   "item": "Ellen Tracy (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-04",
-   "query": "Elie Tahari",
-   "condition": "used",
-   "item": "Elie Tahari (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-05",
-   "query": "Eton shirt",
-   "condition": "used",
-   "item": "Eton (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
    "id": "br-1216-06",
    "query": "Etnies shoes",
    "condition": "used",
