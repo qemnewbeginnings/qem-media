@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1216-12",
-   "query": "ExOfficio",
-   "condition": "used",
-   "item": "ExOfficio (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-13",
-   "query": "Earth Shoes",
-   "condition": "used",
-   "item": "Earth Shoes (E, Shoes)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-14",
-   "query": "El Vaquero boots",
-   "condition": "used",
-   "item": "El Vaquero (E, Shoes)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-15",
-   "query": "Elizabeth Suzann",
-   "condition": "used",
-   "item": "Elizabeth Suzann (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-16",
-   "query": "Each x Other",
-   "condition": "used",
-   "item": "Each x Other (E, Clothing)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
    "id": "br-1216-17",
    "query": "Eagle Creek bag",
    "condition": "used",
