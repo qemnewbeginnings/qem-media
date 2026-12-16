@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1216-01",
+   "query": "Zegna blazer",
+   "condition": "used",
+   "item": "Ermenegildo Zegna (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-02",
+   "query": "Eddie Bauer vintage goose down",
+   "condition": "used",
+   "item": "Eddie Bauer (E, Coats)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-03",
+   "query": "Ellen Tracy",
+   "condition": "used",
+   "item": "Ellen Tracy (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-04",
+   "query": "Elie Tahari",
+   "condition": "used",
+   "item": "Elie Tahari (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-05",
+   "query": "Eton shirt",
+   "condition": "used",
+   "item": "Eton (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-06",
+   "query": "Etnies shoes",
+   "condition": "used",
+   "item": "Etnies (E, Shoes)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-07",
+   "query": "Emerica shoes",
+   "condition": "used",
+   "item": "Emerica (E, Shoes)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-08",
+   "query": "Ecko Unltd",
+   "condition": "used",
+   "item": "Ecko Unltd (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-09",
+   "query": "Elizabeth and James",
+   "condition": "used",
+   "item": "Elizabeth and James (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-10",
+   "query": "Ellesse",
+   "condition": "used",
+   "item": "Ellesse (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-11",
+   "query": "Everlane",
+   "condition": "used",
+   "item": "Everlane (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-12",
+   "query": "ExOfficio",
+   "condition": "used",
+   "item": "ExOfficio (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-13",
+   "query": "Earth Shoes",
+   "condition": "used",
+   "item": "Earth Shoes (E, Shoes)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-14",
+   "query": "El Vaquero boots",
+   "condition": "used",
+   "item": "El Vaquero (E, Shoes)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-15",
+   "query": "Elizabeth Suzann",
+   "condition": "used",
+   "item": "Elizabeth Suzann (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-16",
+   "query": "Each x Other",
+   "condition": "used",
+   "item": "Each x Other (E, Clothing)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-17",
+   "query": "Eagle Creek bag",
+   "condition": "used",
+   "item": "Eagle Creek (E, Handbags)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-18",
+   "query": "Eastpak backpack",
+   "condition": "used",
+   "item": "Eastpak (E, Handbags)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-19",
+   "query": "Epic Threads",
+   "condition": "used",
+   "item": "Epic Threads (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-20",
+   "query": "Ecowish",
+   "condition": "used",
+   "item": "Ecowish (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-21",
+   "query": "EV1 Ellen Degeneres",
+   "condition": "used",
+   "item": "EV1 from Ellen Degeneres (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-22",
+   "query": "Ekouaer",
+   "condition": "used",
+   "item": "Ekouaer (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-23",
+   "query": "Eye Candy",
+   "condition": "used",
+   "item": "Eye Candy (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-24",
+   "query": "Ecko Red",
+   "condition": "used",
+   "item": "Ecko Red (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  },
+  {
+   "id": "br-1216-25",
+   "query": "Erika",
+   "condition": "used",
+   "item": "Erika (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90
+  }
+ ]
 }
