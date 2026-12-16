@@ -1,15 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "EV1 from Ellen Degeneres (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90,
-   "id": "br-1216-21-t3",
-   "query": "EV1 Ellen Degeneres",
-   "condition": "",
-   "firstQuery": "EV1 Ellen Degeneres",
-   "tries": 3
-  }
- ]
+ "items": []
 }
