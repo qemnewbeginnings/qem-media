@@ -1,76 +1,23 @@
 {
  "items": [
   {
-   "id": "br-1216-17",
-   "query": "Eagle Creek bag",
-   "condition": "used",
-   "item": "Eagle Creek (E, Handbags)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-18",
-   "query": "Eastpak backpack",
-   "condition": "used",
-   "item": "Eastpak (E, Handbags)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-19",
-   "query": "Epic Threads",
-   "condition": "used",
-   "item": "Epic Threads (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-20",
-   "query": "Ecowish",
-   "condition": "used",
-   "item": "Ecowish (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-21",
-   "query": "EV1 Ellen Degeneres",
-   "condition": "used",
-   "item": "EV1 from Ellen Degeneres (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-22",
-   "query": "Ekouaer",
-   "condition": "used",
-   "item": "Ekouaer (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-23",
-   "query": "Eye Candy",
-   "condition": "used",
-   "item": "Eye Candy (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
-   "id": "br-1216-24",
-   "query": "Ecko Red",
-   "condition": "used",
-   "item": "Ecko Red (E, Leave behind)",
-   "batch": "brands 12-16",
-   "days": 90
-  },
-  {
    "id": "br-1216-25",
    "query": "Erika",
    "condition": "used",
    "item": "Erika (E, Leave behind)",
    "batch": "brands 12-16",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "EV1 from Ellen Degeneres (E, Leave behind)",
+   "batch": "brands 12-16",
+   "days": 90,
+   "id": "br-1216-21-t2",
+   "query": "EV1 Ellen Degeneres",
+   "condition": "used",
+   "firstQuery": "EV1 Ellen Degeneres",
+   "tries": 2
   }
  ]
 }
