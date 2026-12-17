@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1217-07",
-   "query": "Eres swimsuit",
-   "condition": "used",
-   "item": "Eres (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-08",
-   "query": "Ermanno Scervino",
-   "condition": "used",
-   "item": "Ermanno Scervino (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-09",
-   "query": "Eckhaus Latta",
-   "condition": "used",
-   "item": "Eckhaus Latta (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-10",
-   "query": "Essentiel Antwerp",
-   "condition": "used",
-   "item": "Essentiel Antwerp (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "id": "br-1217-11",
    "query": "Elisabetta Franchi",
    "condition": "used",
