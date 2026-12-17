@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1217-18",
-   "query": "Elleme bag",
-   "condition": "used",
-   "item": "Elleme (E, Handbags)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-19",
-   "query": "Evan Kinori",
-   "condition": "used",
-   "item": "Evan Kinori (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-20",
-   "query": "Ella Moss",
-   "condition": "used",
-   "item": "Ella Moss (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-21",
-   "query": "English Laundry",
-   "condition": "used",
-   "item": "English Laundry (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-22",
-   "query": "Eileen West nightgown",
-   "condition": "used",
-   "item": "Eileen West (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-23",
-   "query": "Esmara",
-   "condition": "used",
-   "item": "Esmara by Heidi Klum (E, Leave behind)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "id": "br-1217-24",
    "query": "Erin London",
    "condition": "used",
