@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1217-01",
+   "query": "Escada dress",
+   "condition": "used",
+   "item": "Escada (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-02",
+   "query": "Emilio Pucci silk",
+   "condition": "used",
+   "item": "Emilio Pucci (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-03",
+   "query": "Edward Green shoes",
+   "condition": "used",
+   "item": "Edward Green (E, Shoes)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-04",
+   "query": "Evisu jeans",
+   "condition": "used",
+   "item": "Evisu (E, Jeans)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-05",
+   "query": "Eastman Leather A-2 jacket",
+   "condition": "used",
+   "item": "Eastman Leather (E, Coats)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-06",
+   "query": "Ecoalf coat",
+   "condition": "used",
+   "item": "Ecoalf (E, Coats)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-07",
+   "query": "Eres swimsuit",
+   "condition": "used",
+   "item": "Eres (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-08",
+   "query": "Ermanno Scervino",
+   "condition": "used",
+   "item": "Ermanno Scervino (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-09",
+   "query": "Eckhaus Latta",
+   "condition": "used",
+   "item": "Eckhaus Latta (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-10",
+   "query": "Essentiel Antwerp",
+   "condition": "used",
+   "item": "Essentiel Antwerp (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-11",
+   "query": "Elisabetta Franchi",
+   "condition": "used",
+   "item": "Elisabetta Franchi (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-12",
+   "query": "Eleventy",
+   "condition": "used",
+   "item": "Eleventy (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-13",
+   "query": "Emanuel Ungaro",
+   "condition": "used",
+   "item": "Emanuel Ungaro (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-14",
+   "query": "Eric Bompard cashmere",
+   "condition": "used",
+   "item": "Eric Bompard (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-15",
+   "query": "E. Tautz",
+   "condition": "used",
+   "item": "E. Tautz (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-16",
+   "query": "Epaulet",
+   "condition": "used",
+   "item": "Epaulet (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-17",
+   "query": "Emme Parsons sandals",
+   "condition": "used",
+   "item": "Emme Parsons (E, Shoes)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-18",
+   "query": "Elleme bag",
+   "condition": "used",
+   "item": "Elleme (E, Handbags)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-19",
+   "query": "Evan Kinori",
+   "condition": "used",
+   "item": "Evan Kinori (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-20",
+   "query": "Ella Moss",
+   "condition": "used",
+   "item": "Ella Moss (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-21",
+   "query": "English Laundry",
+   "condition": "used",
+   "item": "English Laundry (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-22",
+   "query": "Eileen West nightgown",
+   "condition": "used",
+   "item": "Eileen West (E, Clothing)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-23",
+   "query": "Esmara",
+   "condition": "used",
+   "item": "Esmara by Heidi Klum (E, Leave behind)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-24",
+   "query": "Erin London",
+   "condition": "used",
+   "item": "Erin London (E, Leave behind)",
+   "batch": "brands 12-17",
+   "days": 90
+  },
+  {
+   "id": "br-1217-25",
+   "query": "Easy Street shoes",
+   "condition": "used",
+   "item": "Easy Street (E, Leave behind)",
+   "batch": "brands 12-17",
+   "days": 90
+  }
+ ]
 }
