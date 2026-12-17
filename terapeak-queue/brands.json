@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1217-01",
-   "query": "Escada dress",
-   "condition": "used",
-   "item": "Escada (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-02",
-   "query": "Emilio Pucci silk",
-   "condition": "used",
-   "item": "Emilio Pucci (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "id": "br-1217-03",
    "query": "Edward Green shoes",
    "condition": "used",
