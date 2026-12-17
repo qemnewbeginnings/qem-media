@@ -1,31 +1,15 @@
 {
  "items": [
   {
-   "id": "br-1217-24",
-   "query": "Erin London",
-   "condition": "used",
-   "item": "Erin London (E, Leave behind)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-25",
-   "query": "Easy Street shoes",
-   "condition": "used",
-   "item": "Easy Street (E, Leave behind)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "Ecoalf (E, Coats)",
    "batch": "brands 12-17",
    "days": 90,
-   "id": "br-1217-06-t2",
+   "id": "br-1217-06-t3",
    "query": "Ecoalf coat",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Ecoalf coat",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
