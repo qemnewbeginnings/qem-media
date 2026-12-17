@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1217-03",
-   "query": "Edward Green shoes",
-   "condition": "used",
-   "item": "Edward Green (E, Shoes)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-04",
-   "query": "Evisu jeans",
-   "condition": "used",
-   "item": "Evisu (E, Jeans)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-05",
-   "query": "Eastman Leather A-2 jacket",
-   "condition": "used",
-   "item": "Eastman Leather (E, Coats)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-06",
-   "query": "Ecoalf coat",
-   "condition": "used",
-   "item": "Ecoalf (E, Coats)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "id": "br-1217-07",
    "query": "Eres swimsuit",
    "condition": "used",
@@ -183,6 +151,17 @@
    "item": "Easy Street (E, Leave behind)",
    "batch": "brands 12-17",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Ecoalf (E, Coats)",
+   "batch": "brands 12-17",
+   "days": 90,
+   "id": "br-1217-06-t2",
+   "query": "Ecoalf coat",
+   "condition": "used",
+   "firstQuery": "Ecoalf coat",
+   "tries": 2
   }
  ]
 }
