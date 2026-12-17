@@ -1,15 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "Ecoalf (E, Coats)",
-   "batch": "brands 12-17",
-   "days": 90,
-   "id": "br-1217-06-t3",
-   "query": "Ecoalf coat",
-   "condition": "",
-   "firstQuery": "Ecoalf coat",
-   "tries": 3
-  }
- ]
+ "items": []
 }
