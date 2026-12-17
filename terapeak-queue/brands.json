@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1217-11",
-   "query": "Elisabetta Franchi",
-   "condition": "used",
-   "item": "Elisabetta Franchi (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-12",
-   "query": "Eleventy",
-   "condition": "used",
-   "item": "Eleventy (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-13",
-   "query": "Emanuel Ungaro",
-   "condition": "used",
-   "item": "Emanuel Ungaro (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-14",
-   "query": "Eric Bompard cashmere",
-   "condition": "used",
-   "item": "Eric Bompard (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-15",
-   "query": "E. Tautz",
-   "condition": "used",
-   "item": "E. Tautz (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-16",
-   "query": "Epaulet",
-   "condition": "used",
-   "item": "Epaulet (E, Clothing)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
-   "id": "br-1217-17",
-   "query": "Emme Parsons sandals",
-   "condition": "used",
-   "item": "Emme Parsons (E, Shoes)",
-   "batch": "brands 12-17",
-   "days": 90
-  },
-  {
    "id": "br-1217-18",
    "query": "Elleme bag",
    "condition": "used",
