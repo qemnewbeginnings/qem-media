@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1218-01",
+   "query": "Etienne Aigner vintage leather bag",
+   "condition": "used",
+   "item": "Etienne Aigner (E, Handbags)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-02",
+   "query": "EB Denim jeans",
+   "condition": "used",
+   "item": "EB Denim (E, Jeans)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-03",
+   "query": "E.L.V. Denim",
+   "condition": "used",
+   "item": "E.L.V. Denim (E, Jeans)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-04",
+   "query": "Eternal jeans",
+   "condition": "used",
+   "item": "Eternal (E, Jeans)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-05",
+   "query": "Eider jacket",
+   "condition": "used",
+   "item": "Eider (E, Coats)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-06",
+   "query": "Excelled leather jacket",
+   "condition": "used",
+   "item": "Excelled (E, Coats)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-07",
+   "query": "Eastern Mountain Sports jacket",
+   "condition": "used",
+   "item": "Eastern Mountain Sports (E, Coats)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-08",
+   "query": "Elliott Lucca bag",
+   "condition": "used",
+   "item": "Elliott Lucca (E, Handbags)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-09",
+   "query": "Ellington leather bag",
+   "condition": "used",
+   "item": "Ellington (E, Handbags)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-10",
+   "query": "Eastsport backpack",
+   "condition": "used",
+   "item": "Eastsport (E, Leave behind)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-11",
+   "query": "Estee Lauder makeup bag",
+   "condition": "used",
+   "item": "Estee Lauder (E, Leave behind)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-12",
+   "query": "Elizabeth Arden bag",
+   "condition": "used",
+   "item": "Elizabeth Arden (E, Leave behind)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-13",
+   "query": "Eddie Bauer goose down vintage parka",
+   "condition": "used",
+   "item": "Eddie Bauer (E, Coats)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-14",
+   "query": "Emilio Borghese",
+   "condition": "used",
+   "item": "Emilio Borghese (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-15",
+   "query": "Enrico Coveri",
+   "condition": "used",
+   "item": "Enrico Coveri (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-16",
+   "query": "Eisenberg Originals",
+   "condition": "used",
+   "item": "Eisenberg Originals (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-17",
+   "query": "Eagle's Eye sweater",
+   "condition": "used",
+   "item": "Eagle's Eye (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-18",
+   "query": "Edwards-Lowell fur",
+   "condition": "used",
+   "item": "Edwards-Lowell (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-19",
+   "query": "Eileen Fisher wool coat",
+   "condition": "used",
+   "item": "Eileen Fisher (E, Clothing)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-20",
+   "query": "Evan Picone vintage",
+   "condition": "used",
+   "item": "Evan Picone (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-21",
+   "query": "Ellen Kaye dress",
+   "condition": "used",
+   "item": "Ellen Kaye (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-22",
+   "query": "Ecote",
+   "condition": "used",
+   "item": "Ecote (E, Clothing)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-23",
+   "query": "Erica Tanov",
+   "condition": "used",
+   "item": "Erica Tanov (E, Clothing)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-24",
+   "query": "Ellie Wilde dress",
+   "condition": "used",
+   "item": "Ellie Wilde (E, Clothing)",
+   "batch": "brands 12-18",
+   "days": 90
+  },
+  {
+   "id": "br-1218-25",
+   "query": "Ergodyne",
+   "condition": "used",
+   "item": "Ergodyne (E, Leave behind)",
+   "batch": "brands 12-18",
+   "days": 90
+  }
+ ]
 }
