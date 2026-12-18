@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1218-17",
-   "query": "Eagle's Eye sweater",
-   "condition": "used",
-   "item": "Eagle's Eye (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-18",
-   "query": "Edwards-Lowell fur",
-   "condition": "used",
-   "item": "Edwards-Lowell (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-19",
-   "query": "Eileen Fisher wool coat",
-   "condition": "used",
-   "item": "Eileen Fisher (E, Clothing)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-20",
-   "query": "Evan Picone vintage",
-   "condition": "used",
-   "item": "Evan Picone (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-21",
-   "query": "Ellen Kaye dress",
-   "condition": "used",
-   "item": "Ellen Kaye (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
    "id": "br-1218-22",
    "query": "Ecote",
    "condition": "used",
@@ -92,6 +52,17 @@
    "query": "Emilio Borghese",
    "condition": "used",
    "firstQuery": "Emilio Borghese",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Ellen Kaye (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-21-t2",
+   "query": "Ellen Kaye dress",
+   "condition": "used",
+   "firstQuery": "Ellen Kaye dress",
    "tries": 2
   }
  ]
