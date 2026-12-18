@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1218-03",
-   "query": "E.L.V. Denim",
-   "condition": "used",
-   "item": "E.L.V. Denim (E, Jeans)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-04",
-   "query": "Eternal jeans",
-   "condition": "used",
-   "item": "Eternal (E, Jeans)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-05",
-   "query": "Eider jacket",
-   "condition": "used",
-   "item": "Eider (E, Coats)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-06",
-   "query": "Excelled leather jacket",
-   "condition": "used",
-   "item": "Excelled (E, Coats)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-07",
-   "query": "Eastern Mountain Sports jacket",
-   "condition": "used",
-   "item": "Eastern Mountain Sports (E, Coats)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-08",
-   "query": "Elliott Lucca bag",
-   "condition": "used",
-   "item": "Elliott Lucca (E, Handbags)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-09",
-   "query": "Ellington leather bag",
-   "condition": "used",
-   "item": "Ellington (E, Handbags)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
    "id": "br-1218-10",
    "query": "Eastsport backpack",
    "condition": "used",
@@ -183,6 +127,17 @@
    "item": "Ergodyne (E, Leave behind)",
    "batch": "brands 12-18",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "E.L.V. Denim (E, Jeans)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-03-t2",
+   "query": "E.L.V. Denim",
+   "condition": "used",
+   "firstQuery": "E.L.V. Denim",
+   "tries": 2
   }
  ]
 }
