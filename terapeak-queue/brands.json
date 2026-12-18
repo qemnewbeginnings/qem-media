@@ -2,28 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Ellen Kaye (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90,
-   "id": "br-1218-21-t2",
-   "query": "Ellen Kaye dress",
-   "condition": "used",
-   "firstQuery": "Ellen Kaye dress",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "E.L.V. Denim (E, Jeans)",
-   "batch": "brands 12-18",
-   "days": 90,
-   "id": "br-1218-03-t3",
-   "query": "E.L.V. Denim",
-   "condition": "",
-   "firstQuery": "E.L.V. Denim",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Emilio Borghese (E, Vintage)",
    "batch": "brands 12-18",
    "days": 90,
@@ -32,6 +10,28 @@
    "condition": "",
    "firstQuery": "Emilio Borghese",
    "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Ellen Kaye (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-21-t3",
+   "query": "Ellen Kaye dress",
+   "condition": "",
+   "firstQuery": "Ellen Kaye dress",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "E.L.V. Denim (E, Jeans)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-03-t4",
+   "query": "E.L.V. Denim",
+   "condition": "",
+   "firstQuery": "E.L.V. Denim",
+   "tries": 4
   }
  ]
 }
