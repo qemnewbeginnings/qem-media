@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1218-01",
-   "query": "Etienne Aigner vintage leather bag",
-   "condition": "used",
-   "item": "Etienne Aigner (E, Handbags)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
    "id": "br-1218-02",
    "query": "EB Denim jeans",
    "condition": "used",
