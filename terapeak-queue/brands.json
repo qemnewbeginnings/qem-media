@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1218-02",
-   "query": "EB Denim jeans",
-   "condition": "used",
-   "item": "EB Denim (E, Jeans)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
    "id": "br-1218-03",
    "query": "E.L.V. Denim",
    "condition": "used",
