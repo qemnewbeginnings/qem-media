@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1218-10",
-   "query": "Eastsport backpack",
-   "condition": "used",
-   "item": "Eastsport (E, Leave behind)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-11",
-   "query": "Estee Lauder makeup bag",
-   "condition": "used",
-   "item": "Estee Lauder (E, Leave behind)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-12",
-   "query": "Elizabeth Arden bag",
-   "condition": "used",
-   "item": "Elizabeth Arden (E, Leave behind)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-13",
-   "query": "Eddie Bauer goose down vintage parka",
-   "condition": "used",
-   "item": "Eddie Bauer (E, Coats)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-14",
-   "query": "Emilio Borghese",
-   "condition": "used",
-   "item": "Emilio Borghese (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-15",
-   "query": "Enrico Coveri",
-   "condition": "used",
-   "item": "Enrico Coveri (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
-   "id": "br-1218-16",
-   "query": "Eisenberg Originals",
-   "condition": "used",
-   "item": "Eisenberg Originals (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90
-  },
-  {
    "id": "br-1218-17",
    "query": "Eagle's Eye sweater",
    "condition": "used",
@@ -137,6 +81,17 @@
    "query": "E.L.V. Denim",
    "condition": "used",
    "firstQuery": "E.L.V. Denim",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Emilio Borghese (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-14-t2",
+   "query": "Emilio Borghese",
+   "condition": "used",
+   "firstQuery": "Emilio Borghese",
    "tries": 2
   }
  ]
