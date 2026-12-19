@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1218-23",
-   "query": "enamel flower clip earrings",
-   "condition": "used",
-   "sku": "FLB-023",
-   "item": "green enamel flower clip-on earrings with silver tone rhinestone centers, on car",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-24",
-   "query": "Hello Kitty rhinestone necklace",
-   "condition": "used",
-   "sku": "FLB-024",
-   "item": "Hello Kitty style rhinestone face pendant necklace, silver tone chain",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-25",
-   "query": "elephant heart pendant necklace",
-   "condition": "used",
-   "sku": "FLB-025",
-   "item": "black, white shell and silver bead necklace with carved heart elephant pendant",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-26",
-   "query": "white multi strand necklace",
-   "condition": "used",
-   "sku": "FLB-026",
-   "item": "white multi-strand rice bead bib necklace, gold tone clasp",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-27",
-   "query": "enamel butterfly clip earrings",
-   "condition": "used",
-   "sku": "FLB-027",
-   "item": "blue-green enamel butterfly clip-on earrings, gold tone, on card",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-28",
-   "query": "Monet red bead necklace",
-   "condition": "used",
-   "sku": "FLB-028",
-   "item": "Monet signed red glass bead knotted necklace, gold tone Monet tag at clasp",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
    "sku": "FLB-002",
    "item": "silver tone heart brooch with gold tone treble clef and rhinestone accent",
    "batch": "Intake 12-18 #1",
