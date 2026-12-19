@@ -1,114 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1218-11",
-   "query": "Betty Boop heart pin",
-   "condition": "used",
-   "sku": "FLB-011",
-   "item": "Betty Boop with Pudgy on pink heart enamel pin, gold tone; back marked (c)2011 K",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-12",
-   "query": "rhinestone elephant brooch",
-   "condition": "used",
-   "sku": "FLB-012",
-   "item": "pave rhinestone elephant brooch, black stone accents, gold tone, on card",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-13",
-   "query": "rhinestone dolphin brooch",
-   "condition": "used",
-   "sku": "FLB-013",
-   "item": "pave rhinestone dolphin brooch with two gold tone baby dolphins, on card",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-14",
-   "query": "Betty Boop patriotic earrings",
-   "condition": "used",
-   "sku": "FLB-014",
-   "item": "Betty Boop patriotic dangle earrings (stars and stripes outfit), gold tone posts",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-15",
-   "query": "Betty Boop Santa pin",
-   "condition": "used",
-   "sku": "FLB-015",
-   "item": "Betty Boop Santa outfit enamel pin, gold tone",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-16",
-   "query": "Betty Boop nurse pin",
-   "condition": "used",
-   "sku": "FLB-016",
-   "item": "Betty Boop nurse uniform enamel pin, gold tone",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-17",
-   "query": "Betty Boop rainbow pin",
-   "condition": "used",
-   "sku": "FLB-017",
-   "item": "Betty Boop on rainbow heart with red bow enamel pin, gold tone",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-18",
-   "query": "brass cuff bracelet",
-   "condition": "used",
-   "sku": "FLB-018",
-   "item": "brass cuff bracelet, plain open cuff, light patina",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-19",
-   "query": "Betty Boop dangle earrings",
-   "condition": "used",
-   "sku": "FLB-019",
-   "item": "Betty Boop red dress dangle earrings, gold tone posts, on card",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-20",
-   "query": "Betty Boop beaded bag",
-   "condition": "used",
-   "sku": "FLB-020",
-   "item": "black canvas mini crossbody bag with beaded Betty Boop face (red and white bow),",
-   "batch": "Intake 12-18 #1 b",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-21",
-   "query": "Betty Boop beaded bag",
-   "condition": "used",
-   "sku": "FLB-021",
-   "item": "black canvas mini crossbody bag with beaded Betty Boop face (black hair, red and",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
-   "id": "tp-1218-22",
-   "query": "white enamel cat brooch",
-   "condition": "used",
-   "sku": "FLB-022",
-   "item": "white enamel cat brooch with blue flower collar, gold tone back",
-   "batch": "Intake 12-18 #1 c",
-   "days": 90
-  },
-  {
    "id": "tp-1218-23",
    "query": "enamel flower clip earrings",
    "condition": "used",
@@ -182,6 +74,28 @@
    "query": "Betty Boop roses pin",
    "condition": "used",
    "firstQuery": "Betty Boop roses pin",
+   "tries": 2
+  },
+  {
+   "sku": "FLB-014",
+   "item": "Betty Boop patriotic dangle earrings (stars and stripes outfit), gold tone posts",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90,
+   "id": "tp-1218-14-t2",
+   "query": "Betty Boop patriotic earrings",
+   "condition": "used",
+   "firstQuery": "Betty Boop patriotic earrings",
+   "tries": 2
+  },
+  {
+   "sku": "FLB-016",
+   "item": "Betty Boop nurse uniform enamel pin, gold tone",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90,
+   "id": "tp-1218-16-t2",
+   "query": "Betty Boop nurse pin",
+   "condition": "used",
+   "firstQuery": "Betty Boop nurse pin",
    "tries": 2
   }
  ]
