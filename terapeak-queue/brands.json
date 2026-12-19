@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1219-01",
-   "query": "Ellen Tracy wool coat",
-   "condition": "used",
-   "item": "Ellen Tracy (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-02",
-   "query": "Express jacket",
-   "condition": "used",
-   "item": "Express (E, Leave behind)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
    "id": "br-1219-03",
    "query": "Elle jacket",
    "condition": "used",
