@@ -1,142 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1219-08",
-   "query": "Earth Origins shoes",
-   "condition": "used",
-   "item": "Earth Origins (E, Leave behind)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-09",
-   "query": "Eric Michael shoes",
-   "condition": "used",
-   "item": "Eric Michael (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-10",
-   "query": "Enzo Angiolini",
-   "condition": "used",
-   "item": "Enzo Angiolini (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-11",
-   "query": "Earthies",
-   "condition": "used",
-   "item": "Earthies (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-12",
-   "query": "ETQ sneakers",
-   "condition": "used",
-   "item": "ETQ (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-13",
-   "query": "Ewing Athletics",
-   "condition": "used",
-   "item": "Ewing Athletics (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-14",
-   "query": "Esska",
-   "condition": "used",
-   "item": "Esska (E, Shoes)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-15",
-   "query": "Eric Emanuel",
-   "condition": "used",
-   "item": "Eric Emanuel (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-16",
-   "query": "Emporio Armani",
-   "condition": "used",
-   "item": "Emporio Armani (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-17",
-   "query": "EA7",
-   "condition": "used",
-   "item": "EA7 (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-18",
-   "query": "Eden Park",
-   "condition": "used",
-   "item": "Eden Park (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-19",
-   "query": "Eva Franco",
-   "condition": "used",
-   "item": "Eva Franco (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-20",
-   "query": "Endura cycling",
-   "condition": "used",
-   "item": "Endura (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-21",
-   "query": "Engelbert Strauss",
-   "condition": "used",
-   "item": "Engelbert Strauss (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-22",
-   "query": "Escada Sport",
-   "condition": "used",
-   "item": "Escada Sport (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-23",
-   "query": "EPNY",
-   "condition": "used",
-   "item": "EPNY (E, Clothing)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
-   "id": "br-1219-24",
-   "query": "Esprit de Corp",
-   "condition": "used",
-   "item": "Esprit de Corp (E, Vintage)",
-   "batch": "brands 12-19",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "Ellen Kaye (E, Vintage)",
    "batch": "brands 12-19",
@@ -156,6 +20,17 @@
    "query": "Emilio Borghese",
    "condition": "used",
    "firstQuery": "Emilio Borghese",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Earth Origins (E, Leave behind)",
+   "batch": "brands 12-19",
+   "days": 90,
+   "id": "br-1219-08-t2",
+   "query": "Earth Origins shoes",
+   "condition": "used",
+   "firstQuery": "Earth Origins shoes",
    "tries": 2
   }
  ]
