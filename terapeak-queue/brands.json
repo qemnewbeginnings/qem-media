@@ -2,17 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Emilio Borghese (E, Vintage)",
-   "batch": "brands 12-18",
-   "days": 90,
-   "id": "br-1218-14-t3",
-   "query": "Emilio Borghese",
-   "condition": "",
-   "firstQuery": "Emilio Borghese",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Ellen Kaye (E, Vintage)",
    "batch": "brands 12-18",
    "days": 90,
@@ -31,6 +20,17 @@
    "query": "E.L.V. Denim",
    "condition": "",
    "firstQuery": "E.L.V. Denim",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Emilio Borghese (E, Vintage)",
+   "batch": "brands 12-18",
+   "days": 90,
+   "id": "br-1218-14-t4",
+   "query": "Emilio Borghese",
+   "condition": "",
+   "firstQuery": "Emilio Borghese",
    "tries": 4
   }
  ]
