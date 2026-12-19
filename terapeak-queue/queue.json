@@ -1,3 +1,256 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "tp-1218-01",
+   "query": "Betty Boop enamel pin",
+   "condition": "used",
+   "sku": "FLB-001",
+   "item": "Betty Boop head enamel lapel pin, gold tone, red heart; back marked KFS/FS (lice",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-02",
+   "query": "treble clef heart brooch",
+   "condition": "used",
+   "sku": "FLB-002",
+   "item": "silver tone heart brooch with gold tone treble clef and rhinestone accent",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-03",
+   "query": "pink ribbon rhinestone pin",
+   "condition": "used",
+   "sku": "FLB-003",
+   "item": "pink enamel awareness ribbon pin with clear rhinestones",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-04",
+   "query": "rhinestone swirl brooch",
+   "condition": "used",
+   "sku": "FLB-004",
+   "item": "silver tone open swirl brooch with pink and clear rhinestones",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-05",
+   "query": "rhinestone cat brooch",
+   "condition": "used",
+   "sku": "FLB-005",
+   "item": "pave rhinestone sitting cat brooch, green eyes, silver tone",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-06",
+   "query": "enamel panda pin",
+   "condition": "used",
+   "sku": "FLB-006",
+   "item": "black and white enamel panda pin, silver tone back",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-07",
+   "query": "enamel fish brooch",
+   "condition": "used",
+   "sku": "FLB-007",
+   "item": "green and orange enamel fish brooch, gold tone",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-08",
+   "query": "Betty Boop roses pin",
+   "condition": "used",
+   "sku": "FLB-008",
+   "item": "Betty Boop holding roses enamel pin, gold tone; back marked KFS/FS TM Hearst/FS",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-09",
+   "query": "Betty Boop red dress pin",
+   "condition": "used",
+   "sku": "FLB-009",
+   "item": "Betty Boop seated in red dress enamel pin, gold tone; back marked KFS/FS TM Hear",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-10",
+   "query": "rhinestone cat outline brooch",
+   "condition": "used",
+   "sku": "FLB-010",
+   "item": "clear rhinestone outline cat brooch, red rhinestone collar with dangle charm",
+   "batch": "Intake 12-18 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-11",
+   "query": "Betty Boop heart pin",
+   "condition": "used",
+   "sku": "FLB-011",
+   "item": "Betty Boop with Pudgy on pink heart enamel pin, gold tone; back marked (c)2011 K",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-12",
+   "query": "rhinestone elephant brooch",
+   "condition": "used",
+   "sku": "FLB-012",
+   "item": "pave rhinestone elephant brooch, black stone accents, gold tone, on card",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-13",
+   "query": "rhinestone dolphin brooch",
+   "condition": "used",
+   "sku": "FLB-013",
+   "item": "pave rhinestone dolphin brooch with two gold tone baby dolphins, on card",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-14",
+   "query": "Betty Boop patriotic earrings",
+   "condition": "used",
+   "sku": "FLB-014",
+   "item": "Betty Boop patriotic dangle earrings (stars and stripes outfit), gold tone posts",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-15",
+   "query": "Betty Boop Santa pin",
+   "condition": "used",
+   "sku": "FLB-015",
+   "item": "Betty Boop Santa outfit enamel pin, gold tone",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-16",
+   "query": "Betty Boop nurse pin",
+   "condition": "used",
+   "sku": "FLB-016",
+   "item": "Betty Boop nurse uniform enamel pin, gold tone",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-17",
+   "query": "Betty Boop rainbow pin",
+   "condition": "used",
+   "sku": "FLB-017",
+   "item": "Betty Boop on rainbow heart with red bow enamel pin, gold tone",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-18",
+   "query": "brass cuff bracelet",
+   "condition": "used",
+   "sku": "FLB-018",
+   "item": "brass cuff bracelet, plain open cuff, light patina",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-19",
+   "query": "Betty Boop dangle earrings",
+   "condition": "used",
+   "sku": "FLB-019",
+   "item": "Betty Boop red dress dangle earrings, gold tone posts, on card",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-20",
+   "query": "Betty Boop beaded bag",
+   "condition": "used",
+   "sku": "FLB-020",
+   "item": "black canvas mini crossbody bag with beaded Betty Boop face (red and white bow),",
+   "batch": "Intake 12-18 #1 b",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-21",
+   "query": "Betty Boop beaded bag",
+   "condition": "used",
+   "sku": "FLB-021",
+   "item": "black canvas mini crossbody bag with beaded Betty Boop face (black hair, red and",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-22",
+   "query": "white enamel cat brooch",
+   "condition": "used",
+   "sku": "FLB-022",
+   "item": "white enamel cat brooch with blue flower collar, gold tone back",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-23",
+   "query": "enamel flower clip earrings",
+   "condition": "used",
+   "sku": "FLB-023",
+   "item": "green enamel flower clip-on earrings with silver tone rhinestone centers, on car",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-24",
+   "query": "Hello Kitty rhinestone necklace",
+   "condition": "used",
+   "sku": "FLB-024",
+   "item": "Hello Kitty style rhinestone face pendant necklace, silver tone chain",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-25",
+   "query": "elephant heart pendant necklace",
+   "condition": "used",
+   "sku": "FLB-025",
+   "item": "black, white shell and silver bead necklace with carved heart elephant pendant",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-26",
+   "query": "white multi strand necklace",
+   "condition": "used",
+   "sku": "FLB-026",
+   "item": "white multi-strand rice bead bib necklace, gold tone clasp",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-27",
+   "query": "enamel butterfly clip earrings",
+   "condition": "used",
+   "sku": "FLB-027",
+   "item": "blue-green enamel butterfly clip-on earrings, gold tone, on card",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  },
+  {
+   "id": "tp-1218-28",
+   "query": "Monet red bead necklace",
+   "condition": "used",
+   "sku": "FLB-028",
+   "item": "Monet signed red glass bead knotted necklace, gold tone Monet tag at clasp",
+   "batch": "Intake 12-18 #1 c",
+   "days": 90
+  }
+ ]
 }
