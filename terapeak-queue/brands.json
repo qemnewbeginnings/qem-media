@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1220-01",
-   "query": "ELOQUII",
-   "condition": "used",
-   "item": "ELOQUII (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-02",
-   "query": "Elomi",
-   "condition": "used",
-   "item": "Elomi (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
    "id": "br-1220-03",
    "query": "Eberjey",
    "condition": "used",
