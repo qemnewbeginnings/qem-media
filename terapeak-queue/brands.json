@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1220-11",
-   "query": "Evereve",
-   "condition": "used",
-   "item": "Evereve (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-12",
-   "query": "Ettika necklace",
-   "condition": "used",
-   "item": "Ettika (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-13",
-   "query": "Escante lingerie",
-   "condition": "used",
-   "item": "Escante (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-14",
-   "query": "Enza Costa",
-   "condition": "used",
-   "item": "Enza Costa (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-15",
-   "query": "Eugenia Kim",
-   "condition": "used",
-   "item": "Eugenia Kim (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-16",
-   "query": "Erin Fetherston",
-   "condition": "used",
-   "item": "Erin Fetherston (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-17",
-   "query": "Eloquii Elements",
-   "condition": "used",
-   "item": "Eloquii Elements (E, Leave behind)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
    "id": "br-1220-18",
    "query": "East 5th",
    "condition": "used",
