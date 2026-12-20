@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1220-03",
-   "query": "Eberjey",
-   "condition": "used",
-   "item": "Eberjey (E, Clothing)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
    "id": "br-1220-04",
    "query": "Element skateboard hoodie",
    "condition": "used",
