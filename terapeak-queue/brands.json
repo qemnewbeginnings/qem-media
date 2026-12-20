@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1220-18",
-   "query": "East 5th",
-   "condition": "used",
-   "item": "East 5th (E, Leave behind)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-19",
-   "query": "Emily West",
-   "condition": "used",
-   "item": "Emily West (E, Leave behind)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-20",
-   "query": "Emma & Michele",
-   "condition": "used",
-   "item": "Emma & Michele (E, Leave behind)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
-   "id": "br-1220-21",
-   "query": "Erika & Co.",
-   "condition": "used",
-   "item": "Erika & Co. (E, Leave behind)",
-   "batch": "brands 12-20",
-   "days": 90
-  },
-  {
    "id": "br-1220-22",
    "query": "Exist shirt",
    "condition": "used",
