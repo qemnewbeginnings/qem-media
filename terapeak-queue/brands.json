@@ -1,3 +1,196 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1220-01",
+   "query": "ELOQUII",
+   "condition": "used",
+   "item": "ELOQUII (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-02",
+   "query": "Elomi",
+   "condition": "used",
+   "item": "Elomi (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-03",
+   "query": "Eberjey",
+   "condition": "used",
+   "item": "Eberjey (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-04",
+   "query": "Element skateboard hoodie",
+   "condition": "used",
+   "item": "Element (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-05",
+   "query": "Etonic",
+   "condition": "used",
+   "item": "Etonic (E, Shoes)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-06",
+   "query": "Elliatt",
+   "condition": "used",
+   "item": "Elliatt (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-07",
+   "query": "Eleven Paris",
+   "condition": "used",
+   "item": "Eleven Paris (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-08",
+   "query": "Eliza J",
+   "condition": "used",
+   "item": "Eliza J (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-09",
+   "query": "Edun dress",
+   "condition": "used",
+   "item": "Edun (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-10",
+   "query": "Everlast shirt",
+   "condition": "used",
+   "item": "Everlast (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-11",
+   "query": "Evereve",
+   "condition": "used",
+   "item": "Evereve (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-12",
+   "query": "Ettika necklace",
+   "condition": "used",
+   "item": "Ettika (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-13",
+   "query": "Escante lingerie",
+   "condition": "used",
+   "item": "Escante (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-14",
+   "query": "Enza Costa",
+   "condition": "used",
+   "item": "Enza Costa (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-15",
+   "query": "Eugenia Kim",
+   "condition": "used",
+   "item": "Eugenia Kim (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-16",
+   "query": "Erin Fetherston",
+   "condition": "used",
+   "item": "Erin Fetherston (E, Clothing)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-17",
+   "query": "Eloquii Elements",
+   "condition": "used",
+   "item": "Eloquii Elements (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-18",
+   "query": "East 5th",
+   "condition": "used",
+   "item": "East 5th (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-19",
+   "query": "Emily West",
+   "condition": "used",
+   "item": "Emily West (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-20",
+   "query": "Emma & Michele",
+   "condition": "used",
+   "item": "Emma & Michele (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-21",
+   "query": "Erika & Co.",
+   "condition": "used",
+   "item": "Erika & Co. (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-22",
+   "query": "Exist shirt",
+   "condition": "used",
+   "item": "Exist (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-23",
+   "query": "Expressions top",
+   "condition": "used",
+   "item": "Expressions (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  },
+  {
+   "id": "br-1220-24",
+   "query": "Edikted",
+   "condition": "used",
+   "item": "Edikted (E, Leave behind)",
+   "batch": "brands 12-20",
+   "days": 90
+  }
+ ]
 }
