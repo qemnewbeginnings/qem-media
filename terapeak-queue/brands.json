@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1221-01",
-   "query": "Faherty shirt",
-   "condition": "used",
-   "item": "Faherty (F, Clothing)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-02",
-   "query": "Filippa K",
-   "condition": "used",
-   "item": "Filippa K (F, Clothing)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-03",
-   "query": "Farm Rio dress",
-   "condition": "used",
-   "item": "Farm Rio (F, Clothing)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-04",
-   "query": "Frank & Eileen shirt",
-   "condition": "used",
-   "item": "Frank & Eileen (F, Clothing)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-05",
-   "query": "Folk clothing",
-   "condition": "used",
-   "item": "Folk (F, Clothing)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
    "id": "br-1221-06",
    "query": "Fairfax & Favor boots",
    "condition": "used",
@@ -199,6 +159,17 @@
    "item": "Free Country (F, Leave behind)",
    "batch": "brands 12-21",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Faherty (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90,
+   "id": "br-1221-01-t2",
+   "query": "Faherty shirt",
+   "condition": "used",
+   "firstQuery": "Faherty shirt",
+   "tries": 2
   }
  ]
 }
