@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1221-06",
-   "query": "Fairfax & Favor boots",
-   "condition": "used",
-   "item": "Fairfax & Favor (F, Shoes)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-07",
-   "query": "Fiorentini + Baker boots",
-   "condition": "used",
-   "item": "Fiorentini + Baker (F, Shoes)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
-   "id": "br-1221-08",
-   "query": "Frye boots",
-   "condition": "used",
-   "item": "Frye (F, Shoes)",
-   "batch": "brands 12-21",
-   "days": 90
-  },
-  {
    "id": "br-1221-09",
    "query": "Freda Salvador",
    "condition": "used",
