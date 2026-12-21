@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1221-01",
+   "query": "Faherty shirt",
+   "condition": "used",
+   "item": "Faherty (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-02",
+   "query": "Filippa K",
+   "condition": "used",
+   "item": "Filippa K (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-03",
+   "query": "Farm Rio dress",
+   "condition": "used",
+   "item": "Farm Rio (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-04",
+   "query": "Frank & Eileen shirt",
+   "condition": "used",
+   "item": "Frank & Eileen (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-05",
+   "query": "Folk clothing",
+   "condition": "used",
+   "item": "Folk (F, Clothing)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-06",
+   "query": "Fairfax & Favor boots",
+   "condition": "used",
+   "item": "Fairfax & Favor (F, Shoes)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-07",
+   "query": "Fiorentini + Baker boots",
+   "condition": "used",
+   "item": "Fiorentini + Baker (F, Shoes)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-08",
+   "query": "Frye boots",
+   "condition": "used",
+   "item": "Frye (F, Shoes)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-09",
+   "query": "Freda Salvador",
+   "condition": "used",
+   "item": "Freda Salvador (F, Shoes)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-10",
+   "query": "Fracap boots",
+   "condition": "used",
+   "item": "Fracap (F, Shoes)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-11",
+   "query": "Freitag bag",
+   "condition": "used",
+   "item": "Freitag (F, Handbags)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-12",
+   "query": "Frances Valentine bag",
+   "condition": "used",
+   "item": "Frances Valentine (F, Handbags)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-13",
+   "query": "Foley + Corinna bag",
+   "condition": "used",
+   "item": "Foley + Corinna (F, Handbags)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-14",
+   "query": "FRAME jeans",
+   "condition": "used",
+   "item": "FRAME (F, Jeans)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-15",
+   "query": "Fullcount jeans",
+   "condition": "used",
+   "item": "Fullcount (F, Jeans)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-16",
+   "query": "Freenote Cloth",
+   "condition": "used",
+   "item": "Freenote Cloth (F, Jeans)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-17",
+   "query": "Filson jacket",
+   "condition": "used",
+   "item": "Filson (F, Coats)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-18",
+   "query": "Fay jacket",
+   "condition": "used",
+   "item": "Fay (F, Coats)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-19",
+   "query": "Finisterre jacket",
+   "condition": "used",
+   "item": "Finisterre (F, Coats)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-20",
+   "query": "Fiorucci vintage",
+   "condition": "used",
+   "item": "Fiorucci (F, Vintage)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-21",
+   "query": "Faded Glory",
+   "condition": "used",
+   "item": "Faded Glory (F, Leave behind)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-22",
+   "query": "Free Assembly",
+   "condition": "used",
+   "item": "Free Assembly (F, Leave behind)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-23",
+   "query": "Fashion Bug",
+   "condition": "used",
+   "item": "Fashion Bug (F, Leave behind)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-24",
+   "query": "Forenza vintage",
+   "condition": "used",
+   "item": "Forenza (F, Leave behind)",
+   "batch": "brands 12-21",
+   "days": 90
+  },
+  {
+   "id": "br-1221-25",
+   "query": "Free Country jacket",
+   "condition": "used",
+   "item": "Free Country (F, Leave behind)",
+   "batch": "brands 12-21",
+   "days": 90
+  }
+ ]
 }
