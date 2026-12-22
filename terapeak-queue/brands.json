@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1222-01",
+   "query": "Faribault Woolen Mill blanket",
+   "condition": "used",
+   "item": "Faribault Woolen Mill Company (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-02",
+   "query": "Faconnable",
+   "condition": "used",
+   "item": "Faconnable (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-03",
+   "query": "FatFace",
+   "condition": "used",
+   "item": "FatFace (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-04",
+   "query": "Favorite Daughter",
+   "condition": "used",
+   "item": "Favorite Daughter (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-05",
+   "query": "For Love & Lemons",
+   "condition": "used",
+   "item": "For Love & Lemons (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-06",
+   "query": "Fair Harbor",
+   "condition": "used",
+   "item": "Fair Harbor (F, Clothing)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-07",
+   "query": "Finn Comfort shoes",
+   "condition": "used",
+   "item": "Finn Comfort (F, Shoes)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-08",
+   "query": "FLY London boots",
+   "condition": "used",
+   "item": "FLY London (F, Shoes)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-09",
+   "query": "Florsheim shoes",
+   "condition": "used",
+   "item": "Florsheim (F, Shoes)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-10",
+   "query": "Franco Sarto boots",
+   "condition": "used",
+   "item": "Franco Sarto (F, Shoes)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-11",
+   "query": "Fratelli Rossetti",
+   "condition": "used",
+   "item": "Fratelli Rossetti (F, Shoes)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-12",
+   "query": "Furla bag",
+   "condition": "used",
+   "item": "Furla (F, Handbags)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-13",
+   "query": "Francesco Biasia bag",
+   "condition": "used",
+   "item": "Francesco Biasia (F, Handbags)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-14",
+   "query": "Fjallraven Kanken",
+   "condition": "used",
+   "item": "Fj\u00e4llr\u00e4ven (F, Handbags)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-15",
+   "query": "FDMTL jeans",
+   "condition": "used",
+   "item": "FDMTL (F, Jeans)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-16",
+   "query": "Fidelity Denim jeans",
+   "condition": "used",
+   "item": "Fidelity Denim (F, Jeans)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-17",
+   "query": "French Dressing Jeans",
+   "condition": "used",
+   "item": "French Dressing Jeans (F, Jeans)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-18",
+   "query": "Fieldsheer jacket",
+   "condition": "used",
+   "item": "Fieldsheer (F, Coats)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-19",
+   "query": "Fusalp jacket",
+   "condition": "used",
+   "item": "Fusalp (F, Coats)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-20",
+   "query": "Flylow jacket",
+   "condition": "used",
+   "item": "Flylow (F, Coats)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-21",
+   "query": "Forecaster of Boston coat",
+   "condition": "used",
+   "item": "Forecaster of Boston (F, Vintage)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-22",
+   "query": "Famolare shoes vintage",
+   "condition": "used",
+   "item": "Famolare (F, Vintage)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-23",
+   "query": "Forever 21",
+   "condition": "used",
+   "item": "Forever 21 (F, Leave behind)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-24",
+   "query": "First Issue Liz Claiborne",
+   "condition": "used",
+   "item": "First Issue by Liz Claiborne (F, Leave behind)",
+   "batch": "brands 12-22",
+   "days": 90
+  },
+  {
+   "id": "br-1222-25",
+   "query": "Fashion To Figure",
+   "condition": "used",
+   "item": "Fashion To Figure (F, Leave behind)",
+   "batch": "brands 12-22",
+   "days": 90
+  }
+ ]
 }
