@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1222-10",
-   "query": "Franco Sarto boots",
-   "condition": "used",
-   "item": "Franco Sarto (F, Shoes)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-11",
-   "query": "Fratelli Rossetti",
-   "condition": "used",
-   "item": "Fratelli Rossetti (F, Shoes)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-12",
-   "query": "Furla bag",
-   "condition": "used",
-   "item": "Furla (F, Handbags)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-13",
-   "query": "Francesco Biasia bag",
-   "condition": "used",
-   "item": "Francesco Biasia (F, Handbags)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-14",
-   "query": "Fjallraven Kanken",
-   "condition": "used",
-   "item": "Fj\u00e4llr\u00e4ven (F, Handbags)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-15",
-   "query": "FDMTL jeans",
-   "condition": "used",
-   "item": "FDMTL (F, Jeans)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-16",
-   "query": "Fidelity Denim jeans",
-   "condition": "used",
-   "item": "Fidelity Denim (F, Jeans)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
    "id": "br-1222-17",
    "query": "French Dressing Jeans",
    "condition": "used",
