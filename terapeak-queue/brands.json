@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1222-01",
-   "query": "Faribault Woolen Mill blanket",
-   "condition": "used",
-   "item": "Faribault Woolen Mill Company (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-02",
-   "query": "Faconnable",
-   "condition": "used",
-   "item": "Faconnable (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-03",
-   "query": "FatFace",
-   "condition": "used",
-   "item": "FatFace (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-04",
-   "query": "Favorite Daughter",
-   "condition": "used",
-   "item": "Favorite Daughter (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-05",
-   "query": "For Love & Lemons",
-   "condition": "used",
-   "item": "For Love & Lemons (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-06",
-   "query": "Fair Harbor",
-   "condition": "used",
-   "item": "Fair Harbor (F, Clothing)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-07",
-   "query": "Finn Comfort shoes",
-   "condition": "used",
-   "item": "Finn Comfort (F, Shoes)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
    "id": "br-1222-08",
    "query": "FLY London boots",
    "condition": "used",
