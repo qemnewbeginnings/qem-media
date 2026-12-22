@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1222-08",
-   "query": "FLY London boots",
-   "condition": "used",
-   "item": "FLY London (F, Shoes)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-09",
-   "query": "Florsheim shoes",
-   "condition": "used",
-   "item": "Florsheim (F, Shoes)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
    "id": "br-1222-10",
    "query": "Franco Sarto boots",
    "condition": "used",
