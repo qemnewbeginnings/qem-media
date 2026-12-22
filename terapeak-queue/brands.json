@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1222-17",
-   "query": "French Dressing Jeans",
-   "condition": "used",
-   "item": "French Dressing Jeans (F, Jeans)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-18",
-   "query": "Fieldsheer jacket",
-   "condition": "used",
-   "item": "Fieldsheer (F, Coats)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-19",
-   "query": "Fusalp jacket",
-   "condition": "used",
-   "item": "Fusalp (F, Coats)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-20",
-   "query": "Flylow jacket",
-   "condition": "used",
-   "item": "Flylow (F, Coats)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-21",
-   "query": "Forecaster of Boston coat",
-   "condition": "used",
-   "item": "Forecaster of Boston (F, Vintage)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
-   "id": "br-1222-22",
-   "query": "Famolare shoes vintage",
-   "condition": "used",
-   "item": "Famolare (F, Vintage)",
-   "batch": "brands 12-22",
-   "days": 90
-  },
-  {
    "id": "br-1222-23",
    "query": "Forever 21",
    "condition": "used",
