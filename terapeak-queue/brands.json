@@ -1,12 +1,3 @@
 {
- "items": [
-  {
-   "id": "br-1223-25",
-   "query": "Fire Jeans",
-   "condition": "used",
-   "item": "Fire Jeans (F, Leave behind)",
-   "batch": "brands 12-23",
-   "days": 90
-  }
- ]
+ "items": []
 }
