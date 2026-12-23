@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1223-09",
-   "query": "Five Ten shoes",
-   "condition": "used",
-   "item": "Five Ten (F, Shoes)",
-   "batch": "brands 12-23",
-   "days": 90
-  },
-  {
    "id": "br-1223-10",
    "query": "Feit shoes",
    "condition": "used",
