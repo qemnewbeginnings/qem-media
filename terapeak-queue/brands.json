@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1224-16",
-   "query": "FOB Factory",
-   "condition": "used",
-   "item": "FOB Factory (F, Jeans)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-17",
-   "query": "Firstgear jacket",
-   "condition": "used",
-   "item": "Firstgear (F, Coats)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-18",
-   "query": "Frabill jacket",
-   "condition": "used",
-   "item": "Frabill (F, Coats)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-19",
-   "query": "Fred the Furrier coat",
-   "condition": "used",
-   "item": "Fred the Furrier (F, Coats)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-20",
-   "query": "Freaky Nation leather jacket",
-   "condition": "used",
-   "item": "Freaky Nation (F, Coats)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-21",
-   "query": "Ferdinando Sarmi",
-   "condition": "used",
-   "item": "Ferdinando Sarmi (F, Vintage)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-22",
-   "query": "Frost Brothers",
-   "condition": "used",
-   "item": "Frost Brothers (F, Vintage)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-23",
-   "query": "Florence Eiseman dress",
-   "condition": "used",
-   "item": "Florence Eiseman (F, Vintage)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
    "id": "br-1224-24",
    "query": "Felina bra",
    "condition": "used",
@@ -100,6 +36,28 @@
    "query": "Flattered shoes",
    "condition": "used",
    "firstQuery": "Flattered shoes",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fred the Furrier (F, Coats)",
+   "batch": "brands 12-24",
+   "days": 90,
+   "id": "br-1224-19-t2",
+   "query": "Fred the Furrier coat",
+   "condition": "used",
+   "firstQuery": "Fred the Furrier coat",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Ferdinando Sarmi (F, Vintage)",
+   "batch": "brands 12-24",
+   "days": 90,
+   "id": "br-1224-21-t2",
+   "query": "Ferdinando Sarmi",
+   "condition": "used",
+   "firstQuery": "Ferdinando Sarmi",
    "tries": 2
   }
  ]
