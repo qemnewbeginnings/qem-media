@@ -2,25 +2,14 @@
  "items": [
   {
    "sku": "",
-   "item": "Fred the Furrier (F, Coats)",
-   "batch": "brands 12-24",
-   "days": 90,
-   "id": "br-1224-19-t3",
-   "query": "Fred the Furrier",
-   "condition": "",
-   "firstQuery": "Fred the Furrier coat",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Ferdinando Sarmi (F, Vintage)",
    "batch": "brands 12-24",
    "days": 90,
-   "id": "br-1224-21-t3",
+   "id": "br-1224-21-t4",
    "query": "Ferdinando Sarmi",
    "condition": "",
    "firstQuery": "Ferdinando Sarmi",
-   "tries": 3
+   "tries": 4
   }
  ]
 }
