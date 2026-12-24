@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1224-11",
-   "query": "Frank Clegg bag",
-   "condition": "used",
-   "item": "Frank Clegg (F, Handbags)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-12",
-   "query": "Frost River bag",
-   "condition": "used",
-   "item": "Frost River (F, Handbags)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-13",
-   "query": "Fishpond bag",
-   "condition": "used",
-   "item": "Fishpond (F, Handbags)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-14",
-   "query": "Fairchild Baldwin",
-   "condition": "used",
-   "item": "Fairchild Baldwin (F, Handbags)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-15",
-   "query": "Flat Head jeans",
-   "condition": "used",
-   "item": "Flat Head (F, Jeans)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
    "id": "br-1224-16",
    "query": "FOB Factory",
    "condition": "used",
