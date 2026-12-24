@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1224-01",
+   "query": "Faithfull the Brand dress",
+   "condition": "used",
+   "item": "Faithfull the Brand (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-02",
+   "query": "Figue",
+   "condition": "used",
+   "item": "Figue (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-03",
+   "query": "Flynn Skye",
+   "condition": "used",
+   "item": "Flynn Skye (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-04",
+   "query": "Fabienne Chapot",
+   "condition": "used",
+   "item": "Fabienne Chapot (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-05",
+   "query": "Fame and Partners dress",
+   "condition": "used",
+   "item": "Fame and Partners (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-06",
+   "query": "FootJoy golf shoes",
+   "condition": "used",
+   "item": "FootJoy (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-07",
+   "query": "Flattered shoes",
+   "condition": "used",
+   "item": "Flattered (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-08",
+   "query": "Fausto Santini",
+   "condition": "used",
+   "item": "Fausto Santini (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-09",
+   "query": "Free Lance boots",
+   "condition": "used",
+   "item": "Free Lance (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-10",
+   "query": "Fabio Rusconi",
+   "condition": "used",
+   "item": "Fabio Rusconi (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-11",
+   "query": "Frank Clegg bag",
+   "condition": "used",
+   "item": "Frank Clegg (F, Handbags)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-12",
+   "query": "Frost River bag",
+   "condition": "used",
+   "item": "Frost River (F, Handbags)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-13",
+   "query": "Fishpond bag",
+   "condition": "used",
+   "item": "Fishpond (F, Handbags)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-14",
+   "query": "Fairchild Baldwin",
+   "condition": "used",
+   "item": "Fairchild Baldwin (F, Handbags)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-15",
+   "query": "Flat Head jeans",
+   "condition": "used",
+   "item": "Flat Head (F, Jeans)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-16",
+   "query": "FOB Factory",
+   "condition": "used",
+   "item": "FOB Factory (F, Jeans)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-17",
+   "query": "Firstgear jacket",
+   "condition": "used",
+   "item": "Firstgear (F, Coats)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-18",
+   "query": "Frabill jacket",
+   "condition": "used",
+   "item": "Frabill (F, Coats)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-19",
+   "query": "Fred the Furrier coat",
+   "condition": "used",
+   "item": "Fred the Furrier (F, Coats)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-20",
+   "query": "Freaky Nation leather jacket",
+   "condition": "used",
+   "item": "Freaky Nation (F, Coats)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-21",
+   "query": "Ferdinando Sarmi",
+   "condition": "used",
+   "item": "Ferdinando Sarmi (F, Vintage)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-22",
+   "query": "Frost Brothers",
+   "condition": "used",
+   "item": "Frost Brothers (F, Vintage)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-23",
+   "query": "Florence Eiseman dress",
+   "condition": "used",
+   "item": "Florence Eiseman (F, Vintage)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-24",
+   "query": "Felina bra",
+   "condition": "used",
+   "item": "Felina (F, Leave behind)",
+   "batch": "brands 12-24",
+   "days": 90
+  },
+  {
+   "id": "br-1224-25",
+   "query": "Fahrenheit jacket",
+   "condition": "used",
+   "item": "Fahrenheit (F, Leave behind)",
+   "batch": "brands 12-24",
+   "days": 90
+  }
+ ]
 }
