@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1224-09",
-   "query": "Free Lance boots",
-   "condition": "used",
-   "item": "Free Lance (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-10",
-   "query": "Fabio Rusconi",
-   "condition": "used",
-   "item": "Fabio Rusconi (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
    "id": "br-1224-11",
    "query": "Frank Clegg bag",
    "condition": "used",
