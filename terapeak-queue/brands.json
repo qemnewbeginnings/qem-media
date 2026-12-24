@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1224-01",
-   "query": "Faithfull the Brand dress",
-   "condition": "used",
-   "item": "Faithfull the Brand (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-02",
-   "query": "Figue",
-   "condition": "used",
-   "item": "Figue (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-03",
-   "query": "Flynn Skye",
-   "condition": "used",
-   "item": "Flynn Skye (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-04",
-   "query": "Fabienne Chapot",
-   "condition": "used",
-   "item": "Fabienne Chapot (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-05",
-   "query": "Fame and Partners dress",
-   "condition": "used",
-   "item": "Fame and Partners (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-06",
-   "query": "FootJoy golf shoes",
-   "condition": "used",
-   "item": "FootJoy (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-07",
-   "query": "Flattered shoes",
-   "condition": "used",
-   "item": "Flattered (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
-   "id": "br-1224-08",
-   "query": "Fausto Santini",
-   "condition": "used",
-   "item": "Fausto Santini (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90
-  },
-  {
    "id": "br-1224-09",
    "query": "Free Lance boots",
    "condition": "used",
@@ -199,6 +135,28 @@
    "item": "Fahrenheit (F, Leave behind)",
    "batch": "brands 12-24",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Fabienne Chapot (F, Clothing)",
+   "batch": "brands 12-24",
+   "days": 90,
+   "id": "br-1224-04-t2",
+   "query": "Fabienne Chapot",
+   "condition": "used",
+   "firstQuery": "Fabienne Chapot",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Flattered (F, Shoes)",
+   "batch": "brands 12-24",
+   "days": 90,
+   "id": "br-1224-07-t2",
+   "query": "Flattered shoes",
+   "condition": "used",
+   "firstQuery": "Flattered shoes",
+   "tries": 2
   }
  ]
 }
