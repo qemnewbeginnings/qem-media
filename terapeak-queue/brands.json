@@ -5,43 +5,21 @@
    "item": "Fred the Furrier (F, Coats)",
    "batch": "brands 12-24",
    "days": 90,
-   "id": "br-1224-19-t2",
-   "query": "Fred the Furrier coat",
-   "condition": "used",
+   "id": "br-1224-19-t3",
+   "query": "Fred the Furrier",
+   "condition": "",
    "firstQuery": "Fred the Furrier coat",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "",
    "item": "Ferdinando Sarmi (F, Vintage)",
    "batch": "brands 12-24",
    "days": 90,
-   "id": "br-1224-21-t2",
+   "id": "br-1224-21-t3",
    "query": "Ferdinando Sarmi",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Ferdinando Sarmi",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Fabienne Chapot (F, Clothing)",
-   "batch": "brands 12-24",
-   "days": 90,
-   "id": "br-1224-04-t3",
-   "query": "Fabienne Chapot",
-   "condition": "",
-   "firstQuery": "Fabienne Chapot",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Flattered (F, Shoes)",
-   "batch": "brands 12-24",
-   "days": 90,
-   "id": "br-1224-07-t3",
-   "query": "Flattered shoes",
-   "condition": "",
-   "firstQuery": "Flattered shoes",
    "tries": 3
   }
  ]
