@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:17Z",
+ "updatedAt": "2026-12-25T23:46Z",
  "items": [
   {
    "id": "6c0e1957-29a6-435a-9d5d-b5efc95f8d1f",
@@ -236,6 +236,97 @@
    "id": "fee8b44f-f237-4e0f-a57e-28d47ee62e3f",
    "sku": "M 758",
    "title": "plaid shirt",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "cfb1053f-4748-4326-b28a-6e68ead7a817",
+   "sku": "Kids 1118",
+   "title": "Nike kids crewneck",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "4163b358-1185-4aea-867b-d485e4e3c67f",
+   "sku": "Kids 1120",
+   "title": "adidas kids track jacket swirl",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "3b0c1bc2-9362-4513-8655-8f392e00bbde",
+   "sku": "Kids 1121",
+   "title": "adidas kids track jacket black",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "96fde6f9-9b33-45c0-9188-d9b744cd74f5",
+   "sku": "Kids 1124",
+   "title": "Jordan kids zip jacket",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "6ec6b7f8-332a-4723-b2f7-c1d02d78465d",
+   "sku": "Kids 1115",
+   "title": "Nike kids track jacket",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "7bae8da8-7b24-4da7-8a55-891a6761dd30",
+   "sku": "J 1058",
+   "title": "Banana Republic skinny jeans",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "3ee47d62-511a-4e7c-8a73-b1fc2f4cd0a8",
+   "sku": "J 1060",
+   "title": "men's jeans",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "637cd515-2f98-444a-bdd5-e0cbd73ceef2",
+   "sku": "1144",
+   "title": "Wrangler gray snap shirt",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "0cf8efdc-a1ea-49b9-879b-c83412444dfe",
+   "sku": "1145",
+   "title": "striped western snap shirt",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "ab570cb7-1cc0-4179-bc33-8b50b6ccfa00",
+   "sku": "1147",
+   "title": "black pinstripe shirt",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "186a4836-2a00-4da0-8d48-e5a46ca19f68",
+   "sku": "1183",
+   "title": "Polo Jeans kids tee",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "400a4bb8-b5a4-4d47-a6fe-4dc34635e1c8",
+   "sku": "J 1191",
+   "title": "tie-dye distressed jeans",
+   "mode": "ghost",
+   "count": 1
+  },
+  {
+   "id": "38869257-c63a-46ef-b7de-6435d69fefd7",
+   "sku": "Hanging 1188",
+   "title": "sequin denim jacket",
    "mode": "ghost",
    "count": 1
   }
