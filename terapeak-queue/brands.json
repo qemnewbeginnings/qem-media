@@ -1,15 +1,204 @@
 {
  "items": [
   {
-   "sku": "",
-   "item": "Ferdinando Sarmi (F, Vintage)",
-   "batch": "brands 12-24",
-   "days": 90,
-   "id": "br-1224-21-t4",
-   "query": "Ferdinando Sarmi",
-   "condition": "",
-   "firstQuery": "Ferdinando Sarmi",
-   "tries": 4
+   "id": "br-1225-01",
+   "query": "Fergie shoes",
+   "condition": "used",
+   "item": "Fergie (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-02",
+   "query": "Fergalicious shoes",
+   "condition": "used",
+   "item": "Fergalicious (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-03",
+   "query": "Fundamental Things handbag",
+   "condition": "used",
+   "item": "Fundamental Things (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-04",
+   "query": "Fiorelli handbag",
+   "condition": "used",
+   "item": "Fiorelli (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-05",
+   "query": "Fleet Street coat",
+   "condition": "used",
+   "item": "Fleet Street (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-06",
+   "query": "Foxcroft shirt",
+   "condition": "used",
+   "item": "Foxcroft (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-07",
+   "query": "Fabletics leggings",
+   "condition": "used",
+   "item": "Fabletics (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-08",
+   "query": "Freja New York bag",
+   "condition": "used",
+   "item": "Freja New York (F, Handbags)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-09",
+   "query": "Flagg Bros shoes",
+   "condition": "used",
+   "item": "Flagg Bros (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-10",
+   "query": "Fox Knapp jacket",
+   "condition": "used",
+   "item": "Fox Knapp (F, Coats)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-11",
+   "query": "Fat Moose jacket",
+   "condition": "used",
+   "item": "Fat Moose (F, Coats)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-12",
+   "query": "Felmini boots",
+   "condition": "used",
+   "item": "Felmini (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-13",
+   "query": "Ferracini shoes",
+   "condition": "used",
+   "item": "Ferracini (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-14",
+   "query": "Fiesso shoes",
+   "condition": "used",
+   "item": "Fiesso (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-15",
+   "query": "Fillyboo dress",
+   "condition": "used",
+   "item": "Fillyboo (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-16",
+   "query": "Frock and Frill dress",
+   "condition": "used",
+   "item": "Frock and Frill (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-17",
+   "query": "Freezy Freakies gloves",
+   "condition": "used",
+   "item": "Freezy Freakies (F, Vintage)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-18",
+   "query": "Fred Hayman Beverly Hills",
+   "condition": "used",
+   "item": "Fred Hayman Beverly Hills (F, Vintage)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-19",
+   "query": "FirstSpear",
+   "condition": "used",
+   "item": "FirstSpear (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-20",
+   "query": "Forma boots",
+   "condition": "used",
+   "item": "Forma (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-21",
+   "query": "Falco boots",
+   "condition": "used",
+   "item": "Falco (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-22",
+   "query": "Fynch-Hatton shirt",
+   "condition": "used",
+   "item": "Fynch-Hatton (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-23",
+   "query": "Frank Walder",
+   "condition": "used",
+   "item": "Frank Walder (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-24",
+   "query": "Freshly Picked moccasins",
+   "condition": "used",
+   "item": "Freshly Picked (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90
+  },
+  {
+   "id": "br-1225-25",
+   "query": "Fritzi aus Preussen bag",
+   "condition": "used",
+   "item": "Fritzi aus Preussen (F, Handbags)",
+   "batch": "brands 12-25",
+   "days": 90
   }
  ]
 }
