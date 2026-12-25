@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1225-01",
-   "query": "Fergie shoes",
-   "condition": "used",
-   "item": "Fergie (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-02",
-   "query": "Fergalicious shoes",
-   "condition": "used",
-   "item": "Fergalicious (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-03",
-   "query": "Fundamental Things handbag",
-   "condition": "used",
-   "item": "Fundamental Things (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-04",
-   "query": "Fiorelli handbag",
-   "condition": "used",
-   "item": "Fiorelli (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-05",
-   "query": "Fleet Street coat",
-   "condition": "used",
-   "item": "Fleet Street (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-06",
-   "query": "Foxcroft shirt",
-   "condition": "used",
-   "item": "Foxcroft (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-07",
-   "query": "Fabletics leggings",
-   "condition": "used",
-   "item": "Fabletics (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
    "id": "br-1225-08",
    "query": "Freja New York bag",
    "condition": "used",
@@ -199,6 +143,17 @@
    "item": "Fritzi aus Preussen (F, Handbags)",
    "batch": "brands 12-25",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Fundamental Things (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-03-t2",
+   "query": "Fundamental Things handbag",
+   "condition": "used",
+   "firstQuery": "Fundamental Things handbag",
+   "tries": 2
   }
  ]
 }
