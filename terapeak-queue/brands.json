@@ -1,41 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1225-23",
-   "query": "Frank Walder",
-   "condition": "used",
-   "item": "Frank Walder (F, Clothing)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-24",
-   "query": "Freshly Picked moccasins",
-   "condition": "used",
-   "item": "Freshly Picked (F, Shoes)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-25",
-   "query": "Fritzi aus Preussen bag",
-   "condition": "used",
-   "item": "Fritzi aus Preussen (F, Handbags)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Fundamental Things (F, Leave behind)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-03-t2",
-   "query": "Fundamental Things handbag",
-   "condition": "used",
-   "firstQuery": "Fundamental Things handbag",
-   "tries": 2
-  },
-  {
    "sku": "",
    "item": "Fat Moose (F, Coats)",
    "batch": "brands 12-25",
@@ -56,6 +21,39 @@
    "condition": "used",
    "firstQuery": "Ferracini shoes",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Frank Walder (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-23-t2",
+   "query": "Frank Walder",
+   "condition": "used",
+   "firstQuery": "Frank Walder",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fritzi aus Preussen (F, Handbags)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-25-t2",
+   "query": "Fritzi aus Preussen bag",
+   "condition": "used",
+   "firstQuery": "Fritzi aus Preussen bag",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fundamental Things (F, Leave behind)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-03-t3",
+   "query": "Fundamental Things handbag",
+   "condition": "",
+   "firstQuery": "Fundamental Things handbag",
+   "tries": 3
   }
  ]
 }
