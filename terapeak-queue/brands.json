@@ -2,50 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Fat Moose (F, Coats)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-11-t2",
-   "query": "Fat Moose jacket",
-   "condition": "used",
-   "firstQuery": "Fat Moose jacket",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Ferracini (F, Shoes)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-13-t2",
-   "query": "Ferracini shoes",
-   "condition": "used",
-   "firstQuery": "Ferracini shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Frank Walder (F, Clothing)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-23-t2",
-   "query": "Frank Walder",
-   "condition": "used",
-   "firstQuery": "Frank Walder",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Fritzi aus Preussen (F, Handbags)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-25-t2",
-   "query": "Fritzi aus Preussen bag",
-   "condition": "used",
-   "firstQuery": "Fritzi aus Preussen bag",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Fundamental Things (F, Leave behind)",
    "batch": "brands 12-25",
    "days": 90,
@@ -53,6 +9,50 @@
    "query": "Fundamental Things handbag",
    "condition": "",
    "firstQuery": "Fundamental Things handbag",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Fat Moose (F, Coats)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-11-t3",
+   "query": "Fat Moose jacket",
+   "condition": "",
+   "firstQuery": "Fat Moose jacket",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Ferracini (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-13-t3",
+   "query": "Ferracini shoes",
+   "condition": "",
+   "firstQuery": "Ferracini shoes",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Frank Walder (F, Clothing)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-23-t3",
+   "query": "Frank Walder",
+   "condition": "",
+   "firstQuery": "Frank Walder",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Fritzi aus Preussen (F, Handbags)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-25-t3",
+   "query": "Fritzi aus Preussen",
+   "condition": "",
+   "firstQuery": "Fritzi aus Preussen bag",
    "tries": 3
   }
  ]
