@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1225-11",
-   "query": "Fat Moose jacket",
-   "condition": "used",
-   "item": "Fat Moose (F, Coats)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-12",
-   "query": "Felmini boots",
-   "condition": "used",
-   "item": "Felmini (F, Shoes)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-13",
-   "query": "Ferracini shoes",
-   "condition": "used",
-   "item": "Ferracini (F, Shoes)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
-   "id": "br-1225-14",
-   "query": "Fiesso shoes",
-   "condition": "used",
-   "item": "Fiesso (F, Shoes)",
-   "batch": "brands 12-25",
-   "days": 90
-  },
-  {
    "id": "br-1225-15",
    "query": "Fillyboo dress",
    "condition": "used",
@@ -129,6 +97,28 @@
    "query": "Fundamental Things handbag",
    "condition": "used",
    "firstQuery": "Fundamental Things handbag",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fat Moose (F, Coats)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-11-t2",
+   "query": "Fat Moose jacket",
+   "condition": "used",
+   "firstQuery": "Fat Moose jacket",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Ferracini (F, Shoes)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-13-t2",
+   "query": "Ferracini shoes",
+   "condition": "used",
+   "firstQuery": "Ferracini shoes",
    "tries": 2
   }
  ]
