@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1226-16",
-   "query": "FR2 tee",
-   "condition": "used",
-   "item": "FR2 (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-17",
-   "query": "FrenchTrotters",
-   "condition": "used",
-   "item": "FrenchTrotters (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-18",
-   "query": "Frette robe",
-   "condition": "used",
-   "item": "Frette (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-19",
-   "query": "French Rags",
-   "condition": "used",
-   "item": "French Rags (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-20",
-   "query": "Forte cashmere sweater",
-   "condition": "used",
-   "item": "Forte Cashmere (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-21",
-   "query": "Foxford",
-   "condition": "used",
-   "item": "Foxford (F, Clothing)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-22",
-   "query": "Footprints Birkenstock",
-   "condition": "used",
-   "item": "Footprints by Birkenstock (F, Shoes)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
    "id": "br-1226-23",
    "query": "Francois Pinton",
    "condition": "used",
@@ -133,6 +77,17 @@
    "query": "Frances Brewster dress",
    "condition": "used",
    "firstQuery": "Frances Brewster dress",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "FrenchTrotters (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-17-t2",
+   "query": "FrenchTrotters",
+   "condition": "used",
+   "firstQuery": "FrenchTrotters",
    "tries": 2
   }
  ]
