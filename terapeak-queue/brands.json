@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1226-10",
-   "query": "Falcon Garments jacket",
-   "condition": "used",
-   "item": "Falcon Garments (F, Coats)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-11",
-   "query": "Fire+Ice Bogner jacket",
-   "condition": "used",
-   "item": "Fire+Ice (F, Coats)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-12",
-   "query": "Fendissime",
-   "condition": "used",
-   "item": "Fendissime (F, Vintage)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-13",
-   "query": "Falchi by Falchi bag",
-   "condition": "used",
-   "item": "Falchi by Falchi (F, Handbags)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-14",
-   "query": "Frank Olive hat",
-   "condition": "used",
-   "item": "Frank Olive (F, Vintage)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-15",
-   "query": "Frances Brewster dress",
-   "condition": "used",
-   "item": "Frances Brewster (F, Vintage)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
    "id": "br-1226-16",
    "query": "FR2 tee",
    "condition": "used",
@@ -170,6 +122,17 @@
    "query": "Forever Unique dress",
    "condition": "used",
    "firstQuery": "Forever Unique dress",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Frances Brewster (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-15-t2",
+   "query": "Frances Brewster dress",
+   "condition": "used",
+   "firstQuery": "Frances Brewster dress",
    "tries": 2
   }
  ]
