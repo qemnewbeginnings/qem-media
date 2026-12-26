@@ -1,41 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1226-23",
-   "query": "Francois Pinton",
-   "condition": "used",
-   "item": "Francois Pinton (F, Shoes)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-24",
-   "query": "Fashion Victim vintage",
-   "condition": "used",
-   "item": "Fashion Victim (F, Vintage)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-25",
-   "query": "Fred Braun shoes",
-   "condition": "used",
-   "item": "Fred Braun (F, Shoes)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Fritzi aus Preussen (F, Handbags)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-25-t4",
-   "query": "Fritzi aus Preussen",
-   "condition": "",
-   "firstQuery": "Fritzi aus Preussen",
-   "tries": 4
-  },
-  {
    "sku": "",
    "item": "Footglove (F, Leave behind)",
    "batch": "brands 12-26",
@@ -88,6 +53,17 @@
    "query": "FrenchTrotters",
    "condition": "used",
    "firstQuery": "FrenchTrotters",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fred Braun (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-25-t2",
+   "query": "Fred Braun shoes",
+   "condition": "used",
+   "firstQuery": "Fred Braun shoes",
    "tries": 2
   }
  ]
