@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1226-04",
-   "query": "Fur Story coat",
-   "condition": "used",
-   "item": "Fur Story (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-05",
-   "query": "Forever Unique dress",
-   "condition": "used",
-   "item": "Forever Unique (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
    "id": "br-1226-06",
    "query": "French Atmosphere top",
    "condition": "used",
@@ -207,6 +191,17 @@
    "query": "Fullbeauty dress",
    "condition": "used",
    "firstQuery": "Fullbeauty dress",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Forever Unique (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-05-t2",
+   "query": "Forever Unique dress",
+   "condition": "used",
+   "firstQuery": "Forever Unique dress",
    "tries": 2
   }
  ]
