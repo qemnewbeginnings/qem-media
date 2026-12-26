@@ -2,17 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Fritzi aus Preussen (F, Handbags)",
-   "batch": "brands 12-25",
-   "days": 90,
-   "id": "br-1225-25-t3",
-   "query": "Fritzi aus Preussen",
-   "condition": "",
-   "firstQuery": "Fritzi aus Preussen bag",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Fundamental Things (F, Leave behind)",
    "batch": "brands 12-25",
    "days": 90,
@@ -31,6 +20,217 @@
    "query": "Frank Walder",
    "condition": "",
    "firstQuery": "Frank Walder",
+   "tries": 4
+  },
+  {
+   "id": "br-1226-01",
+   "query": "Frye and Co. boots",
+   "condition": "used",
+   "item": "Frye and Co. (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-02",
+   "query": "Footglove shoes",
+   "condition": "used",
+   "item": "Footglove (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-03",
+   "query": "Fullbeauty dress",
+   "condition": "used",
+   "item": "Fullbeauty (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-04",
+   "query": "Fur Story coat",
+   "condition": "used",
+   "item": "Fur Story (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-05",
+   "query": "Forever Unique dress",
+   "condition": "used",
+   "item": "Forever Unique (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-06",
+   "query": "French Atmosphere top",
+   "condition": "used",
+   "item": "French Atmosphere (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-07",
+   "query": "Fox Outdoor jacket",
+   "condition": "used",
+   "item": "Fox Outdoor (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-08",
+   "query": "Fox Creek Leather jacket",
+   "condition": "used",
+   "item": "Fox Creek Leather (F, Coats)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-09",
+   "query": "Foxfire jacket",
+   "condition": "used",
+   "item": "Foxfire (F, Coats)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-10",
+   "query": "Falcon Garments jacket",
+   "condition": "used",
+   "item": "Falcon Garments (F, Coats)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-11",
+   "query": "Fire+Ice Bogner jacket",
+   "condition": "used",
+   "item": "Fire+Ice (F, Coats)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-12",
+   "query": "Fendissime",
+   "condition": "used",
+   "item": "Fendissime (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-13",
+   "query": "Falchi by Falchi bag",
+   "condition": "used",
+   "item": "Falchi by Falchi (F, Handbags)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-14",
+   "query": "Frank Olive hat",
+   "condition": "used",
+   "item": "Frank Olive (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-15",
+   "query": "Frances Brewster dress",
+   "condition": "used",
+   "item": "Frances Brewster (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-16",
+   "query": "FR2 tee",
+   "condition": "used",
+   "item": "FR2 (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-17",
+   "query": "FrenchTrotters",
+   "condition": "used",
+   "item": "FrenchTrotters (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-18",
+   "query": "Frette robe",
+   "condition": "used",
+   "item": "Frette (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-19",
+   "query": "French Rags",
+   "condition": "used",
+   "item": "French Rags (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-20",
+   "query": "Forte cashmere sweater",
+   "condition": "used",
+   "item": "Forte Cashmere (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-21",
+   "query": "Foxford",
+   "condition": "used",
+   "item": "Foxford (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-22",
+   "query": "Footprints Birkenstock",
+   "condition": "used",
+   "item": "Footprints by Birkenstock (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-23",
+   "query": "Francois Pinton",
+   "condition": "used",
+   "item": "Francois Pinton (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-24",
+   "query": "Fashion Victim vintage",
+   "condition": "used",
+   "item": "Fashion Victim (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "id": "br-1226-25",
+   "query": "Fred Braun shoes",
+   "condition": "used",
+   "item": "Fred Braun (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Fritzi aus Preussen (F, Handbags)",
+   "batch": "brands 12-25",
+   "days": 90,
+   "id": "br-1225-25-t4",
+   "query": "Fritzi aus Preussen",
+   "condition": "",
+   "firstQuery": "Fritzi aus Preussen",
    "tries": 4
   }
  ]
