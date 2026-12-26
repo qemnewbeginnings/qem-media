@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1226-06",
-   "query": "French Atmosphere top",
-   "condition": "used",
-   "item": "French Atmosphere (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-07",
-   "query": "Fox Outdoor jacket",
-   "condition": "used",
-   "item": "Fox Outdoor (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-08",
-   "query": "Fox Creek Leather jacket",
-   "condition": "used",
-   "item": "Fox Creek Leather (F, Coats)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
-   "id": "br-1226-09",
-   "query": "Foxfire jacket",
-   "condition": "used",
-   "item": "Foxfire (F, Coats)",
-   "batch": "brands 12-26",
-   "days": 90
-  },
-  {
    "id": "br-1226-10",
    "query": "Falcon Garments jacket",
    "condition": "used",
