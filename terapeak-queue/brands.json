@@ -2,50 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Footglove (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-02-t2",
-   "query": "Footglove shoes",
-   "condition": "used",
-   "firstQuery": "Footglove shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Fullbeauty (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-03-t2",
-   "query": "Fullbeauty dress",
-   "condition": "used",
-   "firstQuery": "Fullbeauty dress",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Forever Unique (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-05-t2",
-   "query": "Forever Unique dress",
-   "condition": "used",
-   "firstQuery": "Forever Unique dress",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Frances Brewster (F, Vintage)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-15-t2",
-   "query": "Frances Brewster dress",
-   "condition": "used",
-   "firstQuery": "Frances Brewster dress",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "FrenchTrotters (F, Clothing)",
    "batch": "brands 12-26",
    "days": 90,
@@ -65,6 +21,50 @@
    "condition": "used",
    "firstQuery": "Fred Braun shoes",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Footglove (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-02-t3",
+   "query": "Footglove shoes",
+   "condition": "",
+   "firstQuery": "Footglove shoes",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Fullbeauty (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-03-t3",
+   "query": "Fullbeauty dress",
+   "condition": "",
+   "firstQuery": "Fullbeauty dress",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Forever Unique (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-05-t3",
+   "query": "Forever Unique dress",
+   "condition": "",
+   "firstQuery": "Forever Unique dress",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Frances Brewster (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-15-t3",
+   "query": "Frances Brewster dress",
+   "condition": "",
+   "firstQuery": "Frances Brewster dress",
+   "tries": 3
   }
  ]
 }
