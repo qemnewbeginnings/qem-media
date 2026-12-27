@@ -1,3 +1,259 @@
 {
- "items": []
+ "items": [
+  {
+   "sku": "",
+   "item": "Fullbeauty (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-03-t4",
+   "query": "Fullbeauty dress",
+   "condition": "",
+   "firstQuery": "Fullbeauty dress",
+   "tries": 4
+  },
+  {
+   "id": "br-1227-01",
+   "query": "Foster Grant sunglasses",
+   "condition": "used",
+   "item": "Foster Grant (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-02",
+   "query": "Fairweather coat",
+   "condition": "used",
+   "item": "Fairweather (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-03",
+   "query": "Fade to Blue shirt",
+   "condition": "used",
+   "item": "Fade to Blue (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-04",
+   "query": "Final Touch dress",
+   "condition": "used",
+   "item": "Final Touch (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-05",
+   "query": "Foundry Big Tall shirt",
+   "condition": "used",
+   "item": "Foundry Big & Tall Supply Co. (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-06",
+   "query": "Fifth & Ocean shirt",
+   "condition": "used",
+   "item": "Fifth & Ocean (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-07",
+   "query": "Fresh Clean Threads tee",
+   "condition": "used",
+   "item": "Fresh Clean Threads (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-08",
+   "query": "Fenty Puma",
+   "condition": "used",
+   "item": "Fenty (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-09",
+   "query": "FOUNT leather bag",
+   "condition": "used",
+   "item": "FOUNT (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-10",
+   "query": "Furbo Design bag",
+   "condition": "used",
+   "item": "Furbo Design (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-11",
+   "query": "Fennec bag",
+   "condition": "used",
+   "item": "Fennec (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-12",
+   "query": "Frederic T Paris bag",
+   "condition": "used",
+   "item": "Frederic T Paris (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-13",
+   "query": "Foremost vintage jacket",
+   "condition": "used",
+   "item": "Foremost (F, Vintage)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-14",
+   "query": "Freya Rose shoes",
+   "condition": "used",
+   "item": "Freya Rose (F, Shoes)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-15",
+   "query": "French Shriner shoes",
+   "condition": "used",
+   "item": "French Shriner (F, Shoes)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-16",
+   "query": "Fausto Colato",
+   "condition": "used",
+   "item": "Fausto Colato (F, Shoes)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-17",
+   "query": "Francesco Murano dress",
+   "condition": "used",
+   "item": "Francesco Murano (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-18",
+   "query": "Fabric Frontline scarf",
+   "condition": "used",
+   "item": "Fabric Frontline (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-19",
+   "query": "Fornasetti tie",
+   "condition": "used",
+   "item": "Fornasetti (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-20",
+   "query": "Foxblood",
+   "condition": "used",
+   "item": "Foxblood (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-21",
+   "query": "Foot-So-Port shoes",
+   "condition": "used",
+   "item": "Foot-So-Port (F, Vintage)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-22",
+   "query": "Fishe sweater",
+   "condition": "used",
+   "item": "Fishe (F, Clothing)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-23",
+   "query": "Fox Racing jacket",
+   "condition": "used",
+   "item": "Fox Racing (F, Vintage)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-24",
+   "query": "FION bag",
+   "condition": "used",
+   "item": "FION (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "id": "br-1227-25",
+   "query": "Flight 001 bag",
+   "condition": "used",
+   "item": "Flight 001 (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Forever Unique (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-05-t4",
+   "query": "Forever Unique dress",
+   "condition": "",
+   "firstQuery": "Forever Unique dress",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Frances Brewster (F, Vintage)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-15-t4",
+   "query": "Frances Brewster dress",
+   "condition": "",
+   "firstQuery": "Frances Brewster dress",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "FrenchTrotters (F, Clothing)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-17-t4",
+   "query": "FrenchTrotters",
+   "condition": "",
+   "firstQuery": "FrenchTrotters",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Fred Braun (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-25-t4",
+   "query": "Fred Braun shoes",
+   "condition": "",
+   "firstQuery": "Fred Braun shoes",
+   "tries": 4
+  }
+ ]
 }
