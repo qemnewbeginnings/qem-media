@@ -2,28 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Fred Braun (F, Shoes)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-25-t3",
-   "query": "Fred Braun shoes",
-   "condition": "",
-   "firstQuery": "Fred Braun shoes",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Footglove (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-02-t4",
-   "query": "Footglove shoes",
-   "condition": "",
-   "firstQuery": "Footglove shoes",
-   "tries": 4
-  },
-  {
-   "sku": "",
    "item": "Fullbeauty (F, Leave behind)",
    "batch": "brands 12-26",
    "days": 90,
@@ -264,6 +242,17 @@
    "query": "FrenchTrotters",
    "condition": "",
    "firstQuery": "FrenchTrotters",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Fred Braun (F, Shoes)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-25-t4",
+   "query": "Fred Braun shoes",
+   "condition": "",
+   "firstQuery": "Fred Braun shoes",
    "tries": 4
   }
  ]
