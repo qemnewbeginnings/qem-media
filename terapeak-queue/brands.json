@@ -1,37 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "Freya Rose (F, Shoes)",
-   "batch": "brands 12-27",
-   "days": 90,
-   "id": "br-1227-14-t4",
-   "query": "Freya Rose shoes",
-   "condition": "",
-   "firstQuery": "Freya Rose shoes",
-   "tries": 4
-  },
-  {
-   "sku": "",
-   "item": "Fausto Colato (F, Shoes)",
-   "batch": "brands 12-27",
-   "days": 90,
-   "id": "br-1227-16-t4",
-   "query": "Fausto Colato",
-   "condition": "",
-   "firstQuery": "Fausto Colato",
-   "tries": 4
-  },
-  {
-   "sku": "",
-   "item": "Francesco Murano (F, Clothing)",
-   "batch": "brands 12-27",
-   "days": 90,
-   "id": "br-1227-17-t4",
-   "query": "Francesco Murano dress",
-   "condition": "",
-   "firstQuery": "Francesco Murano dress",
-   "tries": 4
-  }
- ]
+ "items": []
 }
