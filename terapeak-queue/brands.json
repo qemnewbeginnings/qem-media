@@ -2,28 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Fairweather (F, Leave behind)",
-   "batch": "brands 12-27",
-   "days": 90,
-   "id": "br-1227-02-t2",
-   "query": "Fairweather coat",
-   "condition": "used",
-   "firstQuery": "Fairweather coat",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Furbo Design (F, Handbags)",
-   "batch": "brands 12-27",
-   "days": 90,
-   "id": "br-1227-10-t2",
-   "query": "Furbo Design bag",
-   "condition": "used",
-   "firstQuery": "Furbo Design bag",
-   "tries": 2
-  },
-  {
-   "sku": "",
    "item": "Freya Rose (F, Shoes)",
    "batch": "brands 12-27",
    "days": 90,
@@ -54,6 +32,28 @@
    "condition": "used",
    "firstQuery": "Francesco Murano dress",
    "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Fairweather (F, Leave behind)",
+   "batch": "brands 12-27",
+   "days": 90,
+   "id": "br-1227-02-t3",
+   "query": "Fairweather coat",
+   "condition": "",
+   "firstQuery": "Fairweather coat",
+   "tries": 3
+  },
+  {
+   "sku": "",
+   "item": "Furbo Design (F, Handbags)",
+   "batch": "brands 12-27",
+   "days": 90,
+   "id": "br-1227-10-t3",
+   "query": "Furbo Design bag",
+   "condition": "",
+   "firstQuery": "Furbo Design bag",
+   "tries": 3
   }
  ]
 }
