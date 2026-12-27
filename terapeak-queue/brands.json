@@ -2,17 +2,6 @@
  "items": [
   {
    "sku": "",
-   "item": "Fullbeauty (F, Leave behind)",
-   "batch": "brands 12-26",
-   "days": 90,
-   "id": "br-1226-03-t3",
-   "query": "Fullbeauty dress",
-   "condition": "",
-   "firstQuery": "Fullbeauty dress",
-   "tries": 3
-  },
-  {
-   "sku": "",
    "item": "Forever Unique (F, Leave behind)",
    "batch": "brands 12-26",
    "days": 90,
@@ -64,6 +53,17 @@
    "query": "Footglove shoes",
    "condition": "",
    "firstQuery": "Footglove shoes",
+   "tries": 4
+  },
+  {
+   "sku": "",
+   "item": "Fullbeauty (F, Leave behind)",
+   "batch": "brands 12-26",
+   "days": 90,
+   "id": "br-1226-03-t4",
+   "query": "Fullbeauty dress",
+   "condition": "",
+   "firstQuery": "Fullbeauty dress",
    "tries": 4
   }
  ]
