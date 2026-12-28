@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1228-01",
+   "query": "Gunne Sax dress",
+   "condition": "used",
+   "item": "Gunne Sax (G, Vintage)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-02",
+   "query": "Golden Bear jacket",
+   "condition": "used",
+   "item": "Golden Bear (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-03",
+   "query": "Gloverall duffle coat",
+   "condition": "used",
+   "item": "Gloverall (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-04",
+   "query": "Ghurka bag",
+   "condition": "used",
+   "item": "Ghurka (G, Handbags)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-05",
+   "query": "Grenson shoes",
+   "condition": "used",
+   "item": "Grenson (G, Shoes)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-06",
+   "query": "Gitman Vintage shirt",
+   "condition": "used",
+   "item": "Gitman Bros. Vintage (G, Clothing)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-07",
+   "query": "Gramicci pants",
+   "condition": "used",
+   "item": "Gramicci (G, Clothing)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-08",
+   "query": "Goldwin jacket",
+   "condition": "used",
+   "item": "Goldwin (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-09",
+   "query": "Gorski fur coat",
+   "condition": "used",
+   "item": "Gorski (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-10",
+   "query": "Gravati shoes",
+   "condition": "used",
+   "item": "Gravati (G, Shoes)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-11",
+   "query": "Glerups slippers",
+   "condition": "used",
+   "item": "Glerups (G, Shoes)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-12",
+   "query": "Girbaud jeans",
+   "condition": "used",
+   "item": "Girbaud (G, Jeans)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-13",
+   "query": "Gamine jeans",
+   "condition": "used",
+   "item": "Gamine (G, Jeans)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-14",
+   "query": "Gherardini bag",
+   "condition": "used",
+   "item": "Gherardini (G, Handbags)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-15",
+   "query": "Geiger jacket",
+   "condition": "used",
+   "item": "Geiger of Austria (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-16",
+   "query": "Gal Meets Glam dress",
+   "condition": "used",
+   "item": "Gal Meets Glam (G, Clothing)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-17",
+   "query": "Genetic Denim jeans",
+   "condition": "used",
+   "item": "Genetic Denim (G, Jeans)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-18",
+   "query": "Georgia Boot boots",
+   "condition": "used",
+   "item": "Georgia Boot (G, Shoes)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-19",
+   "query": "Gap jeans",
+   "condition": "used",
+   "item": "Gap (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-20",
+   "query": "Gloria Vanderbilt jeans",
+   "condition": "used",
+   "item": "Gloria Vanderbilt (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-21",
+   "query": "Grunt Style shirt",
+   "condition": "used",
+   "item": "Grunt Style (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-22",
+   "query": "Gitano jeans",
+   "condition": "used",
+   "item": "Gitano (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-23",
+   "query": "George mens shirt",
+   "condition": "used",
+   "item": "George (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-24",
+   "query": "Goodfellow shirt",
+   "condition": "used",
+   "item": "Goodfellow & Co (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  },
+  {
+   "id": "br-1228-25",
+   "query": "Guy Harvey shirt",
+   "condition": "used",
+   "item": "Guy Harvey (G, Leave behind)",
+   "batch": "brands 12-28",
+   "days": 90
+  }
+ ]
 }
