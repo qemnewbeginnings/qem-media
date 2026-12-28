@@ -1,34 +1,15 @@
 {
  "items": [
   {
-   "id": "br-1228-25",
-   "query": "Guy Harvey shirt",
-   "condition": "used",
-   "item": "Guy Harvey (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "sku": "",
-   "item": "Gramicci (G, Clothing)",
-   "batch": "brands 12-28",
-   "days": 90,
-   "id": "br-1228-07-t2",
-   "query": "Gramicci pants",
-   "condition": "used",
-   "firstQuery": "Gramicci pants",
-   "tries": 2
-  },
-  {
    "sku": "",
    "item": "Gorski (G, Coats)",
    "batch": "brands 12-28",
    "days": 90,
-   "id": "br-1228-09-t2",
+   "id": "br-1228-09-t3",
    "query": "Gorski fur coat",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Gorski fur coat",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
