@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1228-13",
-   "query": "Gamine jeans",
-   "condition": "used",
-   "item": "Gamine (G, Jeans)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-14",
-   "query": "Gherardini bag",
-   "condition": "used",
-   "item": "Gherardini (G, Handbags)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-15",
-   "query": "Geiger jacket",
-   "condition": "used",
-   "item": "Geiger of Austria (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-16",
-   "query": "Gal Meets Glam dress",
-   "condition": "used",
-   "item": "Gal Meets Glam (G, Clothing)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-17",
-   "query": "Genetic Denim jeans",
-   "condition": "used",
-   "item": "Genetic Denim (G, Jeans)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
    "id": "br-1228-18",
    "query": "Georgia Boot boots",
    "condition": "used",
