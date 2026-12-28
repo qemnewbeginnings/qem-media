@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1228-18",
-   "query": "Georgia Boot boots",
-   "condition": "used",
-   "item": "Georgia Boot (G, Shoes)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-19",
-   "query": "Gap jeans",
-   "condition": "used",
-   "item": "Gap (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-20",
-   "query": "Gloria Vanderbilt jeans",
-   "condition": "used",
-   "item": "Gloria Vanderbilt (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-21",
-   "query": "Grunt Style shirt",
-   "condition": "used",
-   "item": "Grunt Style (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-22",
-   "query": "Gitano jeans",
-   "condition": "used",
-   "item": "Gitano (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-23",
-   "query": "George mens shirt",
-   "condition": "used",
-   "item": "George (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-24",
-   "query": "Goodfellow shirt",
-   "condition": "used",
-   "item": "Goodfellow & Co (G, Leave behind)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
    "id": "br-1228-25",
    "query": "Guy Harvey shirt",
    "condition": "used",
