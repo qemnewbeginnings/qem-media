@@ -1,15 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "Gorski (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90,
-   "id": "br-1228-09-t3",
-   "query": "Gorski fur coat",
-   "condition": "",
-   "firstQuery": "Gorski fur coat",
-   "tries": 3
-  }
- ]
+ "items": []
 }
