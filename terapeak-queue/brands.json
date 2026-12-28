@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1228-09",
-   "query": "Gorski fur coat",
-   "condition": "used",
-   "item": "Gorski (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-10",
-   "query": "Gravati shoes",
-   "condition": "used",
-   "item": "Gravati (G, Shoes)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
    "id": "br-1228-11",
    "query": "Glerups slippers",
    "condition": "used",
@@ -145,6 +129,17 @@
    "query": "Gramicci pants",
    "condition": "used",
    "firstQuery": "Gramicci pants",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Gorski (G, Coats)",
+   "batch": "brands 12-28",
+   "days": 90,
+   "id": "br-1228-09-t2",
+   "query": "Gorski fur coat",
+   "condition": "used",
+   "firstQuery": "Gorski fur coat",
    "tries": 2
   }
  ]
