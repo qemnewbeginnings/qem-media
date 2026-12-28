@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1228-11",
-   "query": "Glerups slippers",
-   "condition": "used",
-   "item": "Glerups (G, Shoes)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-12",
-   "query": "Girbaud jeans",
-   "condition": "used",
-   "item": "Girbaud (G, Jeans)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
    "id": "br-1228-13",
    "query": "Gamine jeans",
    "condition": "used",
