@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1228-01",
-   "query": "Gunne Sax dress",
-   "condition": "used",
-   "item": "Gunne Sax (G, Vintage)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-02",
-   "query": "Golden Bear jacket",
-   "condition": "used",
-   "item": "Golden Bear (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-03",
-   "query": "Gloverall duffle coat",
-   "condition": "used",
-   "item": "Gloverall (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-04",
-   "query": "Ghurka bag",
-   "condition": "used",
-   "item": "Ghurka (G, Handbags)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-05",
-   "query": "Grenson shoes",
-   "condition": "used",
-   "item": "Grenson (G, Shoes)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-06",
-   "query": "Gitman Vintage shirt",
-   "condition": "used",
-   "item": "Gitman Bros. Vintage (G, Clothing)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-07",
-   "query": "Gramicci pants",
-   "condition": "used",
-   "item": "Gramicci (G, Clothing)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
-   "id": "br-1228-08",
-   "query": "Goldwin jacket",
-   "condition": "used",
-   "item": "Goldwin (G, Coats)",
-   "batch": "brands 12-28",
-   "days": 90
-  },
-  {
    "id": "br-1228-09",
    "query": "Gorski fur coat",
    "condition": "used",
@@ -199,6 +135,17 @@
    "item": "Guy Harvey (G, Leave behind)",
    "batch": "brands 12-28",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Gramicci (G, Clothing)",
+   "batch": "brands 12-28",
+   "days": 90,
+   "id": "br-1228-07-t2",
+   "query": "Gramicci pants",
+   "condition": "used",
+   "firstQuery": "Gramicci pants",
+   "tries": 2
   }
  ]
 }
