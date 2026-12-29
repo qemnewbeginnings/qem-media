@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1229-14",
-   "query": "Generra vintage",
-   "condition": "used",
-   "item": "Generra (G, Vintage)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-15",
-   "query": "Gotcha vintage shirt",
-   "condition": "used",
-   "item": "Gotcha (G, Vintage)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-16",
-   "query": "Galvin Green jacket",
-   "condition": "used",
-   "item": "Galvin Green (G, Clothing)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-17",
-   "query": "Ganni dress",
-   "condition": "used",
-   "item": "Ganni (G, Clothing)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-18",
-   "query": "Gant shirt",
-   "condition": "used",
-   "item": "Gant (G, Clothing)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-19",
-   "query": "Giani Bernini handbag",
-   "condition": "used",
-   "item": "Giani Bernini (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-20",
-   "query": "Gander Mountain jacket",
-   "condition": "used",
-   "item": "Gander Mtn (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
    "id": "br-1229-21",
    "query": "GBX shoes",
    "condition": "used",
