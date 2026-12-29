@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1229-05",
-   "query": "Guidi boots",
-   "condition": "used",
-   "item": "Guidi (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
    "id": "br-1229-06",
    "query": "Gianfranco Lotti bag",
    "condition": "used",
