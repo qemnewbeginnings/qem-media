@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1229-09",
-   "query": "Gentle Souls shoes",
-   "condition": "used",
-   "item": "Gentle Souls (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-10",
-   "query": "Gabor shoes",
-   "condition": "used",
-   "item": "Gabor (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-11",
-   "query": "Garmont boots",
-   "condition": "used",
-   "item": "Garmont (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-12",
-   "query": "Golf le Fleur",
-   "condition": "used",
-   "item": "GOLF le FLEUR* (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-13",
-   "query": "Gerry vintage jacket",
-   "condition": "used",
-   "item": "Gerry (G, Vintage)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
    "id": "br-1229-14",
    "query": "Generra vintage",
    "condition": "used",
