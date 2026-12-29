@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1229-01",
-   "query": "Gorsuch ski jacket",
-   "condition": "used",
-   "item": "Gorsuch (G, Coats)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-02",
-   "query": "Grenfell jacket",
-   "condition": "used",
-   "item": "Grenfell (G, Coats)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-03",
-   "query": "Galanos vintage",
-   "condition": "used",
-   "item": "Galanos (G, Vintage)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-04",
-   "query": "Gaerne boots",
-   "condition": "used",
-   "item": "Gaerne (G, Shoes)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
    "id": "br-1229-05",
    "query": "Guidi boots",
    "condition": "used",
