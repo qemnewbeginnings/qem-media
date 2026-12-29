@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1229-01",
+   "query": "Gorsuch ski jacket",
+   "condition": "used",
+   "item": "Gorsuch (G, Coats)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-02",
+   "query": "Grenfell jacket",
+   "condition": "used",
+   "item": "Grenfell (G, Coats)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-03",
+   "query": "Galanos vintage",
+   "condition": "used",
+   "item": "Galanos (G, Vintage)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-04",
+   "query": "Gaerne boots",
+   "condition": "used",
+   "item": "Gaerne (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-05",
+   "query": "Guidi boots",
+   "condition": "used",
+   "item": "Guidi (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-06",
+   "query": "Gianfranco Lotti bag",
+   "condition": "used",
+   "item": "Gianfranco Lotti (G, Handbags)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-07",
+   "query": "Goldsign jeans",
+   "condition": "used",
+   "item": "Goldsign (G, Jeans)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-08",
+   "query": "G-Star RAW jeans",
+   "condition": "used",
+   "item": "G-Star RAW (G, Jeans)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-09",
+   "query": "Gentle Souls shoes",
+   "condition": "used",
+   "item": "Gentle Souls (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-10",
+   "query": "Gabor shoes",
+   "condition": "used",
+   "item": "Gabor (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-11",
+   "query": "Garmont boots",
+   "condition": "used",
+   "item": "Garmont (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-12",
+   "query": "Golf le Fleur",
+   "condition": "used",
+   "item": "GOLF le FLEUR* (G, Shoes)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-13",
+   "query": "Gerry vintage jacket",
+   "condition": "used",
+   "item": "Gerry (G, Vintage)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-14",
+   "query": "Generra vintage",
+   "condition": "used",
+   "item": "Generra (G, Vintage)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-15",
+   "query": "Gotcha vintage shirt",
+   "condition": "used",
+   "item": "Gotcha (G, Vintage)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-16",
+   "query": "Galvin Green jacket",
+   "condition": "used",
+   "item": "Galvin Green (G, Clothing)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-17",
+   "query": "Ganni dress",
+   "condition": "used",
+   "item": "Ganni (G, Clothing)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-18",
+   "query": "Gant shirt",
+   "condition": "used",
+   "item": "Gant (G, Clothing)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-19",
+   "query": "Giani Bernini handbag",
+   "condition": "used",
+   "item": "Giani Bernini (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-20",
+   "query": "Gander Mountain jacket",
+   "condition": "used",
+   "item": "Gander Mtn (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-21",
+   "query": "GBX shoes",
+   "condition": "used",
+   "item": "GBX (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-22",
+   "query": "Guide Gear jacket",
+   "condition": "used",
+   "item": "Guide Gear (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-23",
+   "query": "Gilda Marx",
+   "condition": "used",
+   "item": "Gilda Marx (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-24",
+   "query": "Glamour Kills shirt",
+   "condition": "used",
+   "item": "Glamour Kills (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  },
+  {
+   "id": "br-1229-25",
+   "query": "Gloria Jeans",
+   "condition": "used",
+   "item": "Gloria Jeans (G, Leave behind)",
+   "batch": "brands 12-29",
+   "days": 90
+  }
+ ]
 }
