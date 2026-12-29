@@ -1,55 +1,15 @@
 {
  "items": [
   {
-   "id": "br-1229-21",
-   "query": "GBX shoes",
-   "condition": "used",
-   "item": "GBX (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-22",
-   "query": "Guide Gear jacket",
-   "condition": "used",
-   "item": "Guide Gear (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-23",
-   "query": "Gilda Marx",
-   "condition": "used",
-   "item": "Gilda Marx (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-24",
-   "query": "Glamour Kills shirt",
-   "condition": "used",
-   "item": "Glamour Kills (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
-   "id": "br-1229-25",
-   "query": "Gloria Jeans",
-   "condition": "used",
-   "item": "Gloria Jeans (G, Leave behind)",
-   "batch": "brands 12-29",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "Gianfranco Lotti (G, Handbags)",
    "batch": "brands 12-29",
    "days": 90,
-   "id": "br-1229-06-t2",
+   "id": "br-1229-06-t3",
    "query": "Gianfranco Lotti bag",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Gianfranco Lotti bag",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
