@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1230-01",
-   "query": "Gran Sasso sweater",
-   "condition": "used",
-   "item": "Gran Sasso (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-02",
-   "query": "Greeley Hat Works",
-   "condition": "used",
-   "item": "Greeley Hat Works (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-03",
-   "query": "Gauge81 dress",
-   "condition": "used",
-   "item": "Gauge81 (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-04",
-   "query": "Grip Swany",
-   "condition": "used",
-   "item": "Grip Swany (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-05",
-   "query": "Glenmuir sweater",
-   "condition": "used",
-   "item": "Glenmuir (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
    "id": "br-1230-06",
    "query": "Guess vintage",
    "condition": "used",
