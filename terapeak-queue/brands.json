@@ -1,31 +1,26 @@
 {
  "items": [
   {
-   "id": "br-1230-24",
-   "query": "Greys Anatomy scrubs",
-   "condition": "used",
-   "item": "Grey's Anatomy (G, Leave behind)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-25",
-   "query": "Gibson Latimer shoes",
-   "condition": "used",
+   "sku": "",
    "item": "Gibson Latimer (G, Leave behind)",
    "batch": "brands 12-30",
-   "days": 90
+   "days": 90,
+   "id": "br-1230-25-t2",
+   "query": "Gibson Latimer shoes",
+   "condition": "used",
+   "firstQuery": "Gibson Latimer shoes",
+   "tries": 2
   },
   {
    "sku": "",
    "item": "Gil Rodriguez (G, Jeans)",
    "batch": "brands 12-30",
    "days": 90,
-   "id": "br-1230-11-t2",
+   "id": "br-1230-11-t3",
    "query": "Gil Rodriguez jeans",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Gil Rodriguez jeans",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
