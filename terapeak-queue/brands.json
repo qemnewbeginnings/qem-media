@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1230-06",
-   "query": "Guess vintage",
-   "condition": "used",
-   "item": "Guess (G, Clothing)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
    "id": "br-1230-07",
    "query": "Gill sailing jacket",
    "condition": "used",
