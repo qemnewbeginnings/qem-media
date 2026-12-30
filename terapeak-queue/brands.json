@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1230-10",
-   "query": "Gourmet Jeans",
-   "condition": "used",
-   "item": "Gourmet Jeans (G, Jeans)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-11",
-   "query": "Gil Rodriguez jeans",
-   "condition": "used",
-   "item": "Gil Rodriguez (G, Jeans)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-12",
-   "query": "Gaziano Girling shoes",
-   "condition": "used",
-   "item": "Gaziano & Girling (G, Shoes)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-13",
-   "query": "Gameday Boots",
-   "condition": "used",
-   "item": "Gameday Boots (G, Shoes)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-14",
-   "query": "Giant tag vintage concert tee",
-   "condition": "used",
-   "item": "Giant (G, Vintage)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
-   "id": "br-1230-15",
-   "query": "Garfinckels vintage",
-   "condition": "used",
-   "item": "Garfinckel's (G, Vintage)",
-   "batch": "brands 12-30",
-   "days": 90
-  },
-  {
    "id": "br-1230-16",
    "query": "Gecko Hawaii vintage",
    "condition": "used",
@@ -127,6 +79,17 @@
    "item": "Gibson Latimer (G, Leave behind)",
    "batch": "brands 12-30",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Gil Rodriguez (G, Jeans)",
+   "batch": "brands 12-30",
+   "days": 90,
+   "id": "br-1230-11-t2",
+   "query": "Gil Rodriguez jeans",
+   "condition": "used",
+   "firstQuery": "Gil Rodriguez jeans",
+   "tries": 2
   }
  ]
 }
