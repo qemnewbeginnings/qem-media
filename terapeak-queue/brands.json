@@ -5,21 +5,10 @@
    "item": "Gibson Latimer (G, Leave behind)",
    "batch": "brands 12-30",
    "days": 90,
-   "id": "br-1230-25-t2",
+   "id": "br-1230-25-t3",
    "query": "Gibson Latimer shoes",
-   "condition": "used",
-   "firstQuery": "Gibson Latimer shoes",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Gil Rodriguez (G, Jeans)",
-   "batch": "brands 12-30",
-   "days": 90,
-   "id": "br-1230-11-t3",
-   "query": "Gil Rodriguez jeans",
    "condition": "",
-   "firstQuery": "Gil Rodriguez jeans",
+   "firstQuery": "Gibson Latimer shoes",
    "tries": 3
   }
  ]
