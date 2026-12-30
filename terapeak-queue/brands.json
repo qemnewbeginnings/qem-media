@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-1230-01",
+   "query": "Gran Sasso sweater",
+   "condition": "used",
+   "item": "Gran Sasso (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-02",
+   "query": "Greeley Hat Works",
+   "condition": "used",
+   "item": "Greeley Hat Works (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-03",
+   "query": "Gauge81 dress",
+   "condition": "used",
+   "item": "Gauge81 (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-04",
+   "query": "Grip Swany",
+   "condition": "used",
+   "item": "Grip Swany (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-05",
+   "query": "Glenmuir sweater",
+   "condition": "used",
+   "item": "Glenmuir (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-06",
+   "query": "Guess vintage",
+   "condition": "used",
+   "item": "Guess (G, Clothing)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-07",
+   "query": "Gill sailing jacket",
+   "condition": "used",
+   "item": "Gill (G, Coats)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-08",
+   "query": "Gerbing heated jacket",
+   "condition": "used",
+   "item": "Gerbing (G, Coats)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-09",
+   "query": "Gamehide jacket",
+   "condition": "used",
+   "item": "Gamehide (G, Coats)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-10",
+   "query": "Gourmet Jeans",
+   "condition": "used",
+   "item": "Gourmet Jeans (G, Jeans)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-11",
+   "query": "Gil Rodriguez jeans",
+   "condition": "used",
+   "item": "Gil Rodriguez (G, Jeans)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-12",
+   "query": "Gaziano Girling shoes",
+   "condition": "used",
+   "item": "Gaziano & Girling (G, Shoes)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-13",
+   "query": "Gameday Boots",
+   "condition": "used",
+   "item": "Gameday Boots (G, Shoes)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-14",
+   "query": "Giant tag vintage concert tee",
+   "condition": "used",
+   "item": "Giant (G, Vintage)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-15",
+   "query": "Garfinckels vintage",
+   "condition": "used",
+   "item": "Garfinckel's (G, Vintage)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-16",
+   "query": "Gecko Hawaii vintage",
+   "condition": "used",
+   "item": "Gecko Hawaii (G, Vintage)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-17",
+   "query": "Gordon & Smith vintage",
+   "condition": "used",
+   "item": "Gordon & Smith (G, Vintage)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-18",
+   "query": "Gumps vintage",
+   "condition": "used",
+   "item": "Gump's (G, Vintage)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-19",
+   "query": "G-III jacket",
+   "condition": "used",
+   "item": "G-III (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-20",
+   "query": "G by Guess",
+   "condition": "used",
+   "item": "G by Guess (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-21",
+   "query": "Gold Toe",
+   "condition": "used",
+   "item": "Gold Toe (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-22",
+   "query": "Gioberti shirt",
+   "condition": "used",
+   "item": "Gioberti (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-23",
+   "query": "Galls jacket",
+   "condition": "used",
+   "item": "Galls (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-24",
+   "query": "Greys Anatomy scrubs",
+   "condition": "used",
+   "item": "Grey's Anatomy (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  },
+  {
+   "id": "br-1230-25",
+   "query": "Gibson Latimer shoes",
+   "condition": "used",
+   "item": "Gibson Latimer (G, Leave behind)",
+   "batch": "brands 12-30",
+   "days": 90
+  }
+ ]
 }
