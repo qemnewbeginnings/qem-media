@@ -1,15 +1,204 @@
 {
  "items": [
   {
-   "sku": "",
-   "item": "Gibson Latimer (G, Leave behind)",
-   "batch": "brands 12-30",
-   "days": 90,
-   "id": "br-1230-25-t4",
-   "query": "Gibson Latimer shoes",
-   "condition": "",
-   "firstQuery": "Gibson Latimer shoes",
-   "tries": 4
+   "id": "br-1231-01",
+   "query": "Goldtop leather jacket",
+   "condition": "used",
+   "item": "Goldtop (G, Coats)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-02",
+   "query": "Goosecraft jacket",
+   "condition": "used",
+   "item": "Goosecraft (G, Coats)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-03",
+   "query": "Grand Canyon leather jacket",
+   "condition": "used",
+   "item": "Grand Canyon (G, Coats)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-04",
+   "query": "Gleneagles coat",
+   "condition": "used",
+   "item": "Gleneagles (G, Coats)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-05",
+   "query": "Gieves Hawkes",
+   "condition": "used",
+   "item": "Gieves & Hawkes (G, Clothing)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-06",
+   "query": "Glad Hand shirt",
+   "condition": "used",
+   "item": "Glad Hand (G, Clothing)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-07",
+   "query": "General Research",
+   "condition": "used",
+   "item": "General Research (G, Clothing)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-08",
+   "query": "Ginew",
+   "condition": "used",
+   "item": "Ginew (G, Clothing)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-09",
+   "query": "Genten bag",
+   "condition": "used",
+   "item": "Genten (G, Handbags)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-10",
+   "query": "Ganzo wallet",
+   "condition": "used",
+   "item": "Ganzo (G, Handbags)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-11",
+   "query": "Gianni Barbato boots",
+   "condition": "used",
+   "item": "Gianni Barbato (G, Shoes)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-12",
+   "query": "Grisport boots",
+   "condition": "used",
+   "item": "Grisport (G, Shoes)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-13",
+   "query": "Gordon Rush shoes",
+   "condition": "used",
+   "item": "Gordon Rush (G, Shoes)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-14",
+   "query": "Gustave Tassell dress",
+   "condition": "used",
+   "item": "Gustave Tassell (G, Vintage)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-15",
+   "query": "Gabicci vintage",
+   "condition": "used",
+   "item": "Gabicci (G, Vintage)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-16",
+   "query": "Golds Gym vintage shirt",
+   "condition": "used",
+   "item": "Gold's Gym (G, Vintage)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-17",
+   "query": "Gene Shelly vintage",
+   "condition": "used",
+   "item": "Gene Shelly (G, Vintage)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-18",
+   "query": "Graphzero jeans",
+   "condition": "used",
+   "item": "Graphzero (G, Jeans)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-19",
+   "query": "Gravity Defyer shoes",
+   "condition": "used",
+   "item": "Gravity Defyer (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-20",
+   "query": "Giorgio Brutini shoes",
+   "condition": "used",
+   "item": "Giorgio Brutini (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-21",
+   "query": "Geographical Norway jacket",
+   "condition": "used",
+   "item": "Geographical Norway (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-22",
+   "query": "Genuine Dickies pants",
+   "condition": "used",
+   "item": "Genuine Dickies (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-23",
+   "query": "G2000 shirt",
+   "condition": "used",
+   "item": "G2000 (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-24",
+   "query": "Grandoe gloves",
+   "condition": "used",
+   "item": "Grandoe (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
+  },
+  {
+   "id": "br-1231-25",
+   "query": "Gingiss tuxedo",
+   "condition": "used",
+   "item": "Gingiss Formalwear (G, Leave behind)",
+   "batch": "brands 12-31",
+   "days": 90
   }
  ]
 }
