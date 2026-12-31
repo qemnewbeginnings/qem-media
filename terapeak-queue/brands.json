@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1231-01",
-   "query": "Goldtop leather jacket",
-   "condition": "used",
-   "item": "Goldtop (G, Coats)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-02",
-   "query": "Goosecraft jacket",
-   "condition": "used",
-   "item": "Goosecraft (G, Coats)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-03",
-   "query": "Grand Canyon leather jacket",
-   "condition": "used",
-   "item": "Grand Canyon (G, Coats)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-04",
-   "query": "Gleneagles coat",
-   "condition": "used",
-   "item": "Gleneagles (G, Coats)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-05",
-   "query": "Gieves Hawkes",
-   "condition": "used",
-   "item": "Gieves & Hawkes (G, Clothing)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-06",
-   "query": "Glad Hand shirt",
-   "condition": "used",
-   "item": "Glad Hand (G, Clothing)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-07",
-   "query": "General Research",
-   "condition": "used",
-   "item": "General Research (G, Clothing)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-08",
-   "query": "Ginew",
-   "condition": "used",
-   "item": "Ginew (G, Clothing)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
    "id": "br-1231-09",
    "query": "Genten bag",
    "condition": "used",
@@ -199,6 +135,17 @@
    "item": "Gingiss Formalwear (G, Leave behind)",
    "batch": "brands 12-31",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Grand Canyon (G, Coats)",
+   "batch": "brands 12-31",
+   "days": 90,
+   "id": "br-1231-03-t2",
+   "query": "Grand Canyon leather jacket",
+   "condition": "used",
+   "firstQuery": "Grand Canyon leather jacket",
+   "tries": 2
   }
  ]
 }
