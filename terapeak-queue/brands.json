@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1231-11",
-   "query": "Gianni Barbato boots",
-   "condition": "used",
-   "item": "Gianni Barbato (G, Shoes)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-12",
-   "query": "Grisport boots",
-   "condition": "used",
-   "item": "Grisport (G, Shoes)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-13",
-   "query": "Gordon Rush shoes",
-   "condition": "used",
-   "item": "Gordon Rush (G, Shoes)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-14",
-   "query": "Gustave Tassell dress",
-   "condition": "used",
-   "item": "Gustave Tassell (G, Vintage)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-15",
-   "query": "Gabicci vintage",
-   "condition": "used",
-   "item": "Gabicci (G, Vintage)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-16",
-   "query": "Golds Gym vintage shirt",
-   "condition": "used",
-   "item": "Gold's Gym (G, Vintage)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-17",
-   "query": "Gene Shelly vintage",
-   "condition": "used",
-   "item": "Gene Shelly (G, Vintage)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-18",
-   "query": "Graphzero jeans",
-   "condition": "used",
-   "item": "Graphzero (G, Jeans)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
    "id": "br-1231-19",
    "query": "Gravity Defyer shoes",
    "condition": "used",
@@ -129,6 +65,17 @@
    "query": "Grand Canyon leather jacket",
    "condition": "used",
    "firstQuery": "Grand Canyon leather jacket",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Gustave Tassell (G, Vintage)",
+   "batch": "brands 12-31",
+   "days": 90,
+   "id": "br-1231-14-t2",
+   "query": "Gustave Tassell dress",
+   "condition": "used",
+   "firstQuery": "Gustave Tassell dress",
    "tries": 2
   }
  ]
