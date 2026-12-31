@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "br-1231-19",
-   "query": "Gravity Defyer shoes",
-   "condition": "used",
-   "item": "Gravity Defyer (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-20",
-   "query": "Giorgio Brutini shoes",
-   "condition": "used",
-   "item": "Giorgio Brutini (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-21",
-   "query": "Geographical Norway jacket",
-   "condition": "used",
-   "item": "Geographical Norway (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-22",
-   "query": "Genuine Dickies pants",
-   "condition": "used",
-   "item": "Genuine Dickies (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-23",
-   "query": "G2000 shirt",
-   "condition": "used",
-   "item": "G2000 (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
-   "id": "br-1231-24",
-   "query": "Grandoe gloves",
-   "condition": "used",
-   "item": "Grandoe (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90
-  },
-  {
    "id": "br-1231-25",
    "query": "Gingiss tuxedo",
    "condition": "used",
