@@ -5,32 +5,10 @@
    "item": "Gingiss Formalwear (G, Leave behind)",
    "batch": "brands 12-31",
    "days": 90,
-   "id": "br-1231-25-t2",
+   "id": "br-1231-25-t3",
    "query": "Gingiss tuxedo",
-   "condition": "used",
+   "condition": "",
    "firstQuery": "Gingiss tuxedo",
-   "tries": 2
-  },
-  {
-   "sku": "",
-   "item": "Grand Canyon (G, Coats)",
-   "batch": "brands 12-31",
-   "days": 90,
-   "id": "br-1231-03-t3",
-   "query": "Grand Canyon leather",
-   "condition": "",
-   "firstQuery": "Grand Canyon leather jacket",
-   "tries": 3
-  },
-  {
-   "sku": "",
-   "item": "Gustave Tassell (G, Vintage)",
-   "batch": "brands 12-31",
-   "days": 90,
-   "id": "br-1231-14-t3",
-   "query": "Gustave Tassell dress",
-   "condition": "",
-   "firstQuery": "Gustave Tassell dress",
    "tries": 3
   }
  ]
