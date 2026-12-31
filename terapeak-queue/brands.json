@@ -1,15 +1,3 @@
 {
- "items": [
-  {
-   "sku": "",
-   "item": "Gingiss Formalwear (G, Leave behind)",
-   "batch": "brands 12-31",
-   "days": 90,
-   "id": "br-1231-25-t3",
-   "query": "Gingiss tuxedo",
-   "condition": "",
-   "firstQuery": "Gingiss tuxedo",
-   "tries": 3
-  }
- ]
+ "items": []
 }
