@@ -1,118 +1,6 @@
 {
  "items": [
   {
-   "id": "br-0101-08",
-   "query": "Grendha sandals",
-   "condition": "used",
-   "item": "Grendha (G, Leave behind)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-09",
-   "query": "George Walmart jacket coat",
-   "condition": "used",
-   "item": "George (G, Leave behind)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-10",
-   "query": "Gap jacket coat",
-   "condition": "used",
-   "item": "Gap (G, Leave behind)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-11",
-   "query": "Gilligan OMalley",
-   "condition": "used",
-   "item": "Gilligan & O'Malley (G, Leave behind)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-12",
-   "query": "Gudrun Sjoden",
-   "condition": "used",
-   "item": "Gudrun Sj\u00f6d\u00e9n (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-13",
-   "query": "Gorman dress",
-   "condition": "used",
-   "item": "Gorman (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-14",
-   "query": "Gianni Bini",
-   "condition": "used",
-   "item": "Gianni Bini (G, Shoes)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-15",
-   "query": "Geox shoes",
-   "condition": "used",
-   "item": "GEOX (G, Shoes)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-16",
-   "query": "Gola sneakers",
-   "condition": "used",
-   "item": "Gola (G, Shoes)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-17",
-   "query": "Goorin Bros hat",
-   "condition": "used",
-   "item": "Goorin Bros. (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-18",
-   "query": "Girlfriend Collective leggings",
-   "condition": "used",
-   "item": "Girlfriend Collective (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-19",
-   "query": "Gottex swimsuit",
-   "condition": "used",
-   "item": "Gottex (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-20",
-   "query": "Gymshark",
-   "condition": "used",
-   "item": "Gymshark (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-21",
-   "query": "Gentle Monster sunglasses",
-   "condition": "used",
-   "item": "Gentle Monster (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
    "id": "br-0101-22",
    "query": "Gore Wear jacket",
    "condition": "used",
@@ -143,6 +31,39 @@
    "item": "Gordon of Philadelphia (G, Vintage)",
    "batch": "brands 01-01",
    "days": 90
+  },
+  {
+   "sku": "",
+   "item": "Grendha (G, Leave behind)",
+   "batch": "brands 01-01",
+   "days": 90,
+   "id": "br-0101-08-t2",
+   "query": "Grendha sandals",
+   "condition": "used",
+   "firstQuery": "Grendha sandals",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "George (G, Leave behind)",
+   "batch": "brands 01-01",
+   "days": 90,
+   "id": "br-0101-09-t2",
+   "query": "George Walmart jacket coat",
+   "condition": "used",
+   "firstQuery": "George Walmart jacket coat",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Gorman (G, Clothing)",
+   "batch": "brands 01-01",
+   "days": 90,
+   "id": "br-0101-13-t2",
+   "query": "Gorman dress",
+   "condition": "used",
+   "firstQuery": "Gorman dress",
+   "tries": 2
   }
  ]
 }
