@@ -1,48 +1,15 @@
 {
  "items": [
   {
-   "sku": "WB2-010",
-   "item": "(tag cut out) red sheer chiffon open-front beaded cardigan/duster top, long slee",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-10-t3",
-   "query": "red beaded chiffon",
-   "condition": "",
-   "firstQuery": "red beaded chiffon cardigan",
-   "tries": 3
-  },
-  {
-   "sku": "WB2-014",
-   "item": "Girl Krazy red/pink plaid boyfriend-fit flannel button-up shirt",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-14-t3",
-   "query": "Girl Krazy plaid",
-   "condition": "",
-   "firstQuery": "Girl Krazy plaid shirt",
-   "tries": 3
-  },
-  {
-   "sku": "WB2-015",
-   "item": "Lani grey jersey hi-low cap-sleeve dress with ties",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-15-t3",
-   "query": "Lani hi low",
-   "condition": "",
-   "firstQuery": "Lani hi low dress",
-   "tries": 3
-  },
-  {
    "sku": "WB2-004",
    "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-04-t4",
+   "id": "tp-1231-04-t5",
    "query": "Metaphor white cami",
    "condition": "",
    "firstQuery": "Metaphor white cami",
-   "tries": 4
+   "tries": 5
   }
  ]
 }
