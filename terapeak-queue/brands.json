@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "id": "br-0101-22",
-   "query": "Gore Wear jacket",
-   "condition": "used",
-   "item": "GORE Wear (G, Clothing)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-23",
-   "query": "Gino Leathers jacket",
-   "condition": "used",
-   "item": "Gino Leathers (G, Coats)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-24",
-   "query": "Guy Cotten jacket",
-   "condition": "used",
-   "item": "Guy Cotten (G, Coats)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-25",
-   "query": "Gordon of Philadelphia coat",
-   "condition": "used",
-   "item": "Gordon of Philadelphia (G, Vintage)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
    "sku": "",
    "item": "Grendha (G, Leave behind)",
    "batch": "brands 01-01",
