@@ -1,51 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1231-01",
-   "query": "Kari New York organza shirt",
-   "condition": "used",
-   "sku": "WB2-001",
-   "item": "Kari New York sheer white organza button-front shirt, white leaf applique, style",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-02",
-   "query": "Akemi Kin smocked top",
-   "condition": "used",
-   "sku": "WB2-002",
-   "item": "Akemi + Kin pink/brown floral smocked textured knit top (Anthropologie label)",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-03",
-   "query": "Larry Levine snake blouse",
-   "condition": "used",
-   "sku": "WB2-003",
-   "item": "Larry Levine grey/black snakeskin print sheer keyhole blouse",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-04",
-   "query": "Metaphor white cami",
-   "condition": "used",
-   "sku": "WB2-004",
-   "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-05",
-   "query": "Peck Peck studded jacket",
-   "condition": "used",
-   "sku": "WB2-005",
-   "item": "Peck & Peck Weekend leopard/animal print studded jean-style jacket, 97% cotton 3",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
    "id": "tp-1231-06",
    "query": "cobalt blue glass canister",
    "condition": "used",
@@ -134,6 +89,50 @@
    "item": "Lani grey jersey hi-low cap-sleeve dress with ties",
    "batch": "Intake 12-31 #1",
    "days": 90
+  },
+  {
+   "sku": "WB2-001",
+   "item": "Kari New York sheer white organza button-front shirt, white leaf applique, style",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-01-t2",
+   "query": "Kari New York organza",
+   "condition": "used",
+   "firstQuery": "Kari New York organza shirt",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-003",
+   "item": "Larry Levine grey/black snakeskin print sheer keyhole blouse",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-03-t2",
+   "query": "Larry Levine snake blouse",
+   "condition": "used",
+   "firstQuery": "Larry Levine snake blouse",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-004",
+   "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-04-t2",
+   "query": "Metaphor white cami",
+   "condition": "used",
+   "firstQuery": "Metaphor white cami",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-005",
+   "item": "Peck & Peck Weekend leopard/animal print studded jean-style jacket, 97% cotton 3",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-05-t2",
+   "query": "Peck Peck studded jacket",
+   "condition": "used",
+   "firstQuery": "Peck Peck studded jacket",
+   "tries": 2
   }
  ]
 }
