@@ -5,54 +5,32 @@
    "item": "(tag cut out) red sheer chiffon open-front beaded cardigan/duster top, long slee",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-10-t2",
-   "query": "red beaded chiffon cardigan",
-   "condition": "used",
+   "id": "tp-1231-10-t3",
+   "query": "red beaded chiffon",
+   "condition": "",
    "firstQuery": "red beaded chiffon cardigan",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "WB2-014",
    "item": "Girl Krazy red/pink plaid boyfriend-fit flannel button-up shirt",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-14-t2",
-   "query": "Girl Krazy plaid shirt",
-   "condition": "used",
+   "id": "tp-1231-14-t3",
+   "query": "Girl Krazy plaid",
+   "condition": "",
    "firstQuery": "Girl Krazy plaid shirt",
-   "tries": 2
+   "tries": 3
   },
   {
    "sku": "WB2-015",
    "item": "Lani grey jersey hi-low cap-sleeve dress with ties",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-15-t2",
-   "query": "Lani hi low dress",
-   "condition": "used",
+   "id": "tp-1231-15-t3",
+   "query": "Lani hi low",
+   "condition": "",
    "firstQuery": "Lani hi low dress",
-   "tries": 2
-  },
-  {
-   "sku": "WB2-001",
-   "item": "Kari New York sheer white organza button-front shirt, white leaf applique, style",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-01-t3",
-   "query": "Kari New York",
-   "condition": "",
-   "firstQuery": "Kari New York organza",
-   "tries": 3
-  },
-  {
-   "sku": "WB2-003",
-   "item": "Larry Levine grey/black snakeskin print sheer keyhole blouse",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-03-t3",
-   "query": "Larry Levine snake",
-   "condition": "",
-   "firstQuery": "Larry Levine snake blouse",
    "tries": 3
   },
   {
@@ -60,22 +38,11 @@
    "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-04-t3",
+   "id": "tp-1231-04-t4",
    "query": "Metaphor white cami",
    "condition": "",
    "firstQuery": "Metaphor white cami",
-   "tries": 3
-  },
-  {
-   "sku": "WB2-005",
-   "item": "Peck & Peck Weekend leopard/animal print studded jean-style jacket, 97% cotton 3",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-05-t3",
-   "query": "Peck Peck studded",
-   "condition": "",
-   "firstQuery": "Peck Peck studded jacket",
-   "tries": 3
+   "tries": 4
   }
  ]
 }
