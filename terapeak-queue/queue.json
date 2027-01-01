@@ -1,96 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-1231-06",
-   "query": "cobalt blue glass canister",
-   "condition": "used",
-   "sku": "WB2-006",
-   "item": "(no maker mark) cobalt blue embossed glass apothecary canister jar with lid, scr",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-07",
-   "query": "Vince Camuto peep toe booties",
-   "condition": "used",
-   "sku": "WB2-007",
-   "item": "Vince Camuto black leather laser-cut peep-toe stiletto ankle booties, back zip",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-08",
-   "query": "Adiva crochet lace top",
-   "condition": "used",
-   "sku": "WB2-008",
-   "item": "Adiva light blush/taupe crochet lace short-sleeve top, lined, keyhole tie back",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-09",
-   "query": "Calvin Klein pleated blouse",
-   "condition": "used",
-   "sku": "WB2-009",
-   "item": "Calvin Klein blush pink pleated chiffon popover blouse, split neck, 3/4 sleeve",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-10",
-   "query": "red beaded chiffon cardigan",
-   "condition": "used",
-   "sku": "WB2-010",
-   "item": "(tag cut out) red sheer chiffon open-front beaded cardigan/duster top, long slee",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-11",
-   "query": "HD in Paris lace top",
-   "condition": "used",
-   "sku": "WB2-011",
-   "item": "HD in Paris teal/dark green floral lace peasant top, scalloped lace hem, button ",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-12",
-   "query": "Vince Camuto womens jacket",
-   "condition": "new",
-   "sku": "WB2-012",
-   "item": "Vince Camuto black Modern Voyage jacket, style 9124533, color 060 Rich Black, NW",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-13",
-   "query": "Zenergy Chicos nylon jacket",
-   "condition": "used",
-   "sku": "WB2-013",
-   "item": "Zenergy by Chico's red crinkle nylon zip-front jacket, zip pockets, drawcord wai",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-14",
-   "query": "Girl Krazy plaid shirt",
-   "condition": "used",
-   "sku": "WB2-014",
-   "item": "Girl Krazy red/pink plaid boyfriend-fit flannel button-up shirt",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-1231-15",
-   "query": "Lani hi low dress",
-   "condition": "used",
-   "sku": "WB2-015",
-   "item": "Lani grey jersey hi-low cap-sleeve dress with ties",
-   "batch": "Intake 12-31 #1",
-   "days": 90
-  },
-  {
    "sku": "WB2-001",
    "item": "Kari New York sheer white organza button-front shirt, white leaf applique, style",
    "batch": "Intake 12-31 #1",
@@ -132,6 +42,39 @@
    "query": "Peck Peck studded jacket",
    "condition": "used",
    "firstQuery": "Peck Peck studded jacket",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-010",
+   "item": "(tag cut out) red sheer chiffon open-front beaded cardigan/duster top, long slee",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-10-t2",
+   "query": "red beaded chiffon cardigan",
+   "condition": "used",
+   "firstQuery": "red beaded chiffon cardigan",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-014",
+   "item": "Girl Krazy red/pink plaid boyfriend-fit flannel button-up shirt",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-14-t2",
+   "query": "Girl Krazy plaid shirt",
+   "condition": "used",
+   "firstQuery": "Girl Krazy plaid shirt",
+   "tries": 2
+  },
+  {
+   "sku": "WB2-015",
+   "item": "Lani grey jersey hi-low cap-sleeve dress with ties",
+   "batch": "Intake 12-31 #1",
+   "days": 90,
+   "id": "tp-1231-15-t2",
+   "query": "Lani hi low dress",
+   "condition": "used",
+   "firstQuery": "Lani hi low dress",
    "tries": 2
   }
  ]

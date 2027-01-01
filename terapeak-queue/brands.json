@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "id": "br-0101-06",
-   "query": "GRLFRND jeans",
-   "condition": "used",
-   "item": "GRLFRND (G, Jeans)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
-   "id": "br-0101-07",
-   "query": "Grasshoppers shoes",
-   "condition": "used",
-   "item": "Grasshoppers (G, Leave behind)",
-   "batch": "brands 01-01",
-   "days": 90
-  },
-  {
    "id": "br-0101-08",
    "query": "Grendha sandals",
    "condition": "used",
