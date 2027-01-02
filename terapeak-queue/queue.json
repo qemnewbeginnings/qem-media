@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-0101-01",
-   "query": "Hot Wheels id Batmobile",
-   "condition": "",
-   "sku": "WB3-001",
-   "item": "Hot Wheels id Batman: Arkham Knight Batmobile, Limited Run Collectible, in box (",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-0101-02",
-   "query": "Hot Wheels Solid Muscle",
-   "condition": "",
-   "sku": "WB3-002",
-   "item": "Hot Wheels id Solid Muscle (Nightburnerz), purple, Limited Run Collectible, in b",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-0101-03",
-   "query": "Frost Cutlery trapper knife",
-   "condition": "used",
-   "sku": "WB3-003",
-   "item": "Frost Cutlery 2-blade trapper pocket knife, red/green pakkawood handle, brass-to",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-0101-04",
-   "query": "Winchester folding knife",
-   "condition": "used",
-   "sku": "WB3-004",
-   "item": "Winchester lockback folding knife, wood handle with embossed steel hunting-scene",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
    "id": "tp-0101-05",
    "query": "deer bowie hunting knife",
    "condition": "used",
