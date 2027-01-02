@@ -1,15 +1,150 @@
 {
  "items": [
   {
+   "id": "tp-0101-01",
+   "query": "Hot Wheels id Batmobile",
+   "condition": "",
+   "sku": "WB3-001",
+   "item": "Hot Wheels id Batman: Arkham Knight Batmobile, Limited Run Collectible, in box (",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-02",
+   "query": "Hot Wheels Solid Muscle",
+   "condition": "",
+   "sku": "WB3-002",
+   "item": "Hot Wheels id Solid Muscle (Nightburnerz), purple, Limited Run Collectible, in b",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-03",
+   "query": "Frost Cutlery trapper knife",
+   "condition": "used",
+   "sku": "WB3-003",
+   "item": "Frost Cutlery 2-blade trapper pocket knife, red/green pakkawood handle, brass-to",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-04",
+   "query": "Winchester folding knife",
+   "condition": "used",
+   "sku": "WB3-004",
+   "item": "Winchester lockback folding knife, wood handle with embossed steel hunting-scene",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-05",
+   "query": "deer bowie hunting knife",
+   "condition": "used",
+   "sku": "WB3-005",
+   "item": "Unbranded fixed-blade Bowie hunting knife, stag/deer head cut-out in the blade, ",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-06",
+   "query": "Van Heusen mens watch",
+   "condition": "used",
+   "sku": "WB3-006",
+   "item": "Van Heusen men's black chronograph-style watch, black dial, black stainless mesh",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-07",
+   "query": "golf multi tool knife",
+   "condition": "used",
+   "sku": "WB3-007",
+   "item": "Unbranded golf multi-tool pocket knife: blade, divot tool, cleat brush, stainles",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-08",
+   "query": "OLEVS automatic womens watch",
+   "condition": "",
+   "sku": "WB3-008",
+   "item": "OLEVS women's automatic watch, white dial, rose-gold tone with white ceramic lin",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-09",
+   "query": "zodiac rings set",
+   "condition": "used",
+   "sku": "WB3-009",
+   "item": "Unbranded zodiac signet rings display set in gold-tone framed black velvet case,",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-10",
+   "query": "Wolverine AirTag wallet",
+   "condition": "new",
+   "sku": "WB3-010",
+   "item": "The Wolverine Wallet AirTag wallet for men (AirTag not included), new in sealed ",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-11",
+   "query": "Kintion night light",
+   "condition": "",
+   "sku": "WB3-011",
+   "item": "Kintion LED night light, color-changing, in box (US plug)",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-12",
+   "query": "Gatling bubble gun",
+   "condition": "",
+   "sku": "WB3-012",
+   "item": "Justin Gatlin electric Gatling bubble gun toy (No. 3325B), in box",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-13",
+   "query": "VAVA USB-C hub",
+   "condition": "",
+   "sku": "WB3-013",
+   "item": "VAVA USB-C hub, in box",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-14",
+   "query": "mini car vacuum cleaner",
+   "condition": "",
+   "sku": "WB3-014",
+   "item": "Unbranded D-XC-129 portable mini vacuum cleaner, cordless, USB Type-C, home and ",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
+   "id": "tp-0101-15",
+   "query": "Animaniacs Wakko ornament",
+   "condition": "used",
+   "sku": "WB3-015",
+   "item": "Warner Bros Animaniacs Wakko Warner Christmas ornament figure, holding a gold st",
+   "batch": "Intake 01-01 #1",
+   "days": 90
+  },
+  {
    "sku": "WB2-004",
    "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
    "batch": "Intake 12-31 #1",
    "days": 90,
-   "id": "tp-1231-04-t8",
+   "id": "tp-1231-04-t9",
    "query": "Metaphor white cami",
    "condition": "",
    "firstQuery": "Metaphor white cami",
-   "tries": 8
+   "tries": 9
   }
  ]
 }

@@ -1,3 +1,204 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "br-0102-01",
+   "query": "George coat",
+   "condition": "used",
+   "item": "George (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-02",
+   "query": "Grand Sierra jacket",
+   "condition": "used",
+   "item": "Grand Sierra (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-03",
+   "query": "GSOU Snow jacket",
+   "condition": "used",
+   "item": "GSOU SNOW (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-04",
+   "query": "Gioberti jacket",
+   "condition": "used",
+   "item": "Gioberti (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-05",
+   "query": "The Game jacket",
+   "condition": "used",
+   "item": "Game Sportswear (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-06",
+   "query": "Georges Hobeika",
+   "condition": "used",
+   "item": "Georges Hobeika (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-07",
+   "query": "Galia Lahav",
+   "condition": "used",
+   "item": "Galia Lahav (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-08",
+   "query": "Gauri Nainika dress",
+   "condition": "used",
+   "item": "Gauri & Nainika (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-09",
+   "query": "Gai Mattiolo",
+   "condition": "used",
+   "item": "Gai Mattiolo (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-10",
+   "query": "Gertrude Gaston coat",
+   "condition": "used",
+   "item": "Gertrude + Gaston (G, Coats)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-11",
+   "query": "Gannex raincoat",
+   "condition": "used",
+   "item": "Gannex (G, Coats)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-12",
+   "query": "Goen J",
+   "condition": "used",
+   "item": "Goen.J (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-13",
+   "query": "Ground Y Yohji",
+   "condition": "used",
+   "item": "Ground Y (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-14",
+   "query": "Glomesh bag",
+   "condition": "used",
+   "item": "Glomesh (G, Handbags)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-15",
+   "query": "Pedrini bag",
+   "condition": "used",
+   "item": "GB Pedrini (G, Handbags)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-16",
+   "query": "Gap Dapper Dan",
+   "condition": "used",
+   "item": "Gap x Dap (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-17",
+   "query": "Good Good golf",
+   "condition": "used",
+   "item": "Good Good Golf (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-18",
+   "query": "Grown Sewn",
+   "condition": "used",
+   "item": "Grown & Sewn (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-19",
+   "query": "Gordon Ferguson",
+   "condition": "used",
+   "item": "Gordon & Ferguson (G, Coats)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-20",
+   "query": "Stavropoulos dress",
+   "condition": "used",
+   "item": "George Stavropoulos (G, Vintage)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-21",
+   "query": "Garolini shoes",
+   "condition": "used",
+   "item": "Garolini (G, Shoes)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-22",
+   "query": "Giampaolo Viozzi",
+   "condition": "used",
+   "item": "Giampaolo Viozzi (G, Shoes)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-23",
+   "query": "Girl with Curves",
+   "condition": "used",
+   "item": "Girl with Curves (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-24",
+   "query": "Gibson Look",
+   "condition": "used",
+   "item": "Gibson Look (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  },
+  {
+   "id": "br-0102-25",
+   "query": "Gabby Skye dress",
+   "condition": "used",
+   "item": "Gabby Skye (G, Leave behind)",
+   "batch": "brands 01-02",
+   "days": 90
+  }
+ ]
 }
