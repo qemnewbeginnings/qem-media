@@ -1,35 +1,15 @@
 {
  "items": [
   {
-   "id": "tp-0101-15",
-   "query": "Animaniacs Wakko ornament",
-   "condition": "used",
-   "sku": "WB3-015",
-   "item": "Warner Bros Animaniacs Wakko Warner Christmas ornament figure, holding a gold st",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "sku": "WB2-004",
-   "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
-   "batch": "Intake 12-31 #1",
-   "days": 90,
-   "id": "tp-1231-04-t9",
-   "query": "Metaphor white cami",
-   "condition": "",
-   "firstQuery": "Metaphor white cami",
-   "tries": 9
-  },
-  {
    "sku": "WB3-010",
    "item": "The Wolverine Wallet AirTag wallet for men (AirTag not included), new in sealed ",
    "batch": "Intake 01-01 #1",
    "days": 90,
-   "id": "tp-0101-10-t2",
+   "id": "tp-0101-10-t3",
    "query": "Wolverine AirTag wallet",
-   "condition": "new",
+   "condition": "",
    "firstQuery": "Wolverine AirTag wallet",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
