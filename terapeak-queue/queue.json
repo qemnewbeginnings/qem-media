@@ -1,15 +1,24 @@
 {
  "items": [
   {
+   "id": "tp-1231-04r",
+   "query": "white chiffon layered cami",
+   "condition": "",
+   "sku": "WB2-004",
+   "item": "Metaphor white layered sheer chiffon cami, spaghetti straps, style 7895, Made in",
+   "batch": "Intake 12-31 #1",
+   "days": 90
+  },
+  {
    "sku": "WB3-010",
    "item": "The Wolverine Wallet AirTag wallet for men (AirTag not included), new in sealed ",
    "batch": "Intake 01-01 #1",
    "days": 90,
-   "id": "tp-0101-10-t3",
+   "id": "tp-0101-10-t4",
    "query": "Wolverine AirTag wallet",
    "condition": "",
    "firstQuery": "Wolverine AirTag wallet",
-   "tries": 3
+   "tries": 4
   }
  ]
 }

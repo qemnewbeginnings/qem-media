@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "id": "br-0102-04",
-   "query": "Gioberti jacket",
-   "condition": "used",
-   "item": "Gioberti (G, Leave behind)",
-   "batch": "brands 01-02",
-   "days": 90
-  },
-  {
-   "id": "br-0102-05",
-   "query": "The Game jacket",
-   "condition": "used",
-   "item": "Game Sportswear (G, Leave behind)",
-   "batch": "brands 01-02",
-   "days": 90
-  },
-  {
-   "id": "br-0102-06",
-   "query": "Georges Hobeika",
-   "condition": "used",
-   "item": "Georges Hobeika (G, Clothing)",
-   "batch": "brands 01-02",
-   "days": 90
-  },
-  {
    "id": "br-0102-07",
    "query": "Galia Lahav",
    "condition": "used",
@@ -185,6 +161,17 @@
    "query": "Grand Sierra jacket",
    "condition": "used",
    "firstQuery": "Grand Sierra jacket",
+   "tries": 2
+  },
+  {
+   "sku": "",
+   "item": "Georges Hobeika (G, Clothing)",
+   "batch": "brands 01-02",
+   "days": 90,
+   "id": "br-0102-06-t2",
+   "query": "Georges Hobeika",
+   "condition": "used",
+   "firstQuery": "Georges Hobeika",
    "tries": 2
   }
  ]
