@@ -1,33 +1,6 @@
 {
  "items": [
   {
-   "id": "tp-0101-05",
-   "query": "deer bowie hunting knife",
-   "condition": "used",
-   "sku": "WB3-005",
-   "item": "Unbranded fixed-blade Bowie hunting knife, stag/deer head cut-out in the blade, ",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-0101-06",
-   "query": "Van Heusen mens watch",
-   "condition": "used",
-   "sku": "WB3-006",
-   "item": "Van Heusen men's black chronograph-style watch, black dial, black stainless mesh",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
-   "id": "tp-0101-07",
-   "query": "golf multi tool knife",
-   "condition": "used",
-   "sku": "WB3-007",
-   "item": "Unbranded golf multi-tool pocket knife: blade, divot tool, cleat brush, stainles",
-   "batch": "Intake 01-01 #1",
-   "days": 90
-  },
-  {
    "id": "tp-0101-08",
    "query": "OLEVS automatic womens watch",
    "condition": "",
